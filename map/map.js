@@ -16,7 +16,7 @@
   map.createPane('labels');
   map.getPane('labels').style.zIndex = 390;          // above the base, below the dots
   map.getPane('labels').style.pointerEvents = 'none';
-  L.tileLayer(ESRI + 'World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}', { maxZoom: 16, pane: 'labels', opacity: 0.8 }).addTo(map);
+  L.tileLayer(ESRI + 'World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}', { maxZoom: 16, pane: 'labels' }).addTo(map);
 
   const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -49,11 +49,11 @@
       const meta = [s.publication, s.date].filter(Boolean).map(esc).join(' · ');
       const head = esc(s.headline || `Source ${s.id}`);
       const link = s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${head}</a>` : `<span class="pp-src-head">${head}</span> <span class="pp-src-meta">(no working link)</span>`;
-      return `<li>${link}<div class="pp-src-meta">${meta}${meta ? ' · ' : ''}#${esc(s.id)}</div></li>`;
+      return `<li>${link.replace('rel="noopener">', 'rel="noopener" aria-label="' + head + ' (opens scan in a new tab)">')}<div class="pp-src-meta">${meta}${meta ? ' · ' : ''}#${esc(s.id)}</div></li>`;
     }).join('');
     return `
       <div class="pp-date">${esc(formatRange(p.date_start, p.date_end))}</div>
-      <div class="pp-place">${esc(place)}</div>
+      <h2 class="pp-place" id="pp-title">${esc(place)}</h2>
       <div class="pp-tags">
         <span class="pp-tag${known ? ' known' : ''}">${esc(p.certainty)}</span>
         ${p.date_basis ? `<span class="pp-tag">${esc(p.date_basis)}</span>` : ''}
@@ -66,7 +66,15 @@
   }
 
   const base = { radius: 5, color: '#ffffff', weight: 1.2, fillColor: DOT, fillOpacity: 0.85 };
+  // Keep popups clear of the intro panel: on wide screens reserve its width on the left, on narrow screens its height at the top
+  function panelPadding() {
+    const r = document.getElementById('intro').getBoundingClientRect();
+    return window.innerWidth >= 760 ? L.point(r.right + 16, 24) : L.point(24, r.bottom + 16);
+  }
+
   let selected = null;
+  let openedByKeyboard = false;
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') map.closePopup(); });
 
   fetch(DATA_URL)
     .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
@@ -75,11 +83,34 @@
       L.geoJSON(data, {
         pointToLayer: (f, latlng) => L.circleMarker(latlng, base),
         onEachFeature: (f, layer) => {
-          layer.bindPopup(popupHtml(f.properties), { maxWidth: 340, autoPanPadding: [40, 40] });
+          const p = f.properties;
+          layer.bindPopup(popupHtml(p), { maxWidth: 340, autoPanPadding: [24, 24] });
+          layer.on('popupopen', e => { e.popup.options.autoPanPaddingTopLeft = panelPadding(); e.popup.update(); });
           layer.on('mouseover', () => { if (layer !== selected) layer.setStyle({ fillColor: ACCENT }); });
           layer.on('mouseout', () => { if (layer !== selected) layer.setStyle({ fillColor: DOT }); });
-          layer.on('popupopen', () => { selected = layer; layer.setStyle({ fillColor: ACCENT, radius: 7 }); layer.bringToFront(); });
-          layer.on('popupclose', () => { if (selected === layer) selected = null; layer.setStyle({ fillColor: DOT, radius: 5 }); });
+          layer.on('popupopen', e => {
+            selected = layer; layer.setStyle({ fillColor: ACCENT, radius: 7 }); layer.bringToFront();
+            const box = e.popup.getElement();
+            box.setAttribute('role', 'dialog'); box.setAttribute('aria-labelledby', 'pp-title');
+            const close = box.querySelector('.leaflet-popup-close-button');
+            if (close) { close.setAttribute('aria-label', 'Close details'); close.setAttribute('role', 'button'); }
+            if (openedByKeyboard) { const c = box.querySelector('.leaflet-popup-content'); c.tabIndex = -1; c.focus(); }
+          });
+          layer.on('popupclose', () => {
+            if (selected === layer) selected = null;
+            layer.setStyle({ fillColor: DOT, radius: 5 });
+            if (openedByKeyboard) { openedByKeyboard = false; const el = layer.getElement(); if (el) el.focus(); }
+          });
+          layer.on('add', () => {
+            // Make each dot reachable and operable from the keyboard
+            const el = layer.getElement();
+            el.setAttribute('tabindex', '0');
+            el.setAttribute('role', 'button');
+            el.setAttribute('aria-label', `${formatRange(p.date_start, p.date_end)}, ${[p.city, p.state_province].filter(Boolean).join(', ')}. ${p.certainty}. Open details.`);
+            el.addEventListener('keydown', ev => {
+              if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); openedByKeyboard = true; layer.openPopup(); }
+            });
+          });
         }
       }).addTo(map);
     })
