@@ -3,18 +3,52 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Peace Pilgrim, 1952–1981 · Documented locations</title>
+<title>Peace Pilgrim, 1952–1981 · A map of her life's journey</title>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <link rel="stylesheet" href="map.css">
 </head>
 <body>
-<header class="panel" id="intro">
-  <p class="eyebrow">Peace Pilgrim · 1952–1981</p>
-  <h1>A map of her life's journey</h1>
-  <p class="lede"><span id="count">—</span> documented locations from newspaper clippings. Click a dot for details and sources.</p>
-  <p class="sr-only">Keyboard: press Tab to move through the locations in date order, Enter to open details, and Escape to close them.</p>
+<aside class="panel" id="intro" aria-label="About this map, filters and event list">
+  <header class="side-head">
+    <p class="eyebrow">Peace Pilgrim · 1952–1981</p>
+    <h1>A map of her life's journey</h1>
+    <p class="lede"><span id="count">—</span> documented locations from newspaper clippings. Click a dot or an entry below for details and sources.</p>
+    <p class="sr-only">Keyboard: use the filters and the event list below, or press Tab to move through the dots in date order. Enter opens details and Escape closes them.</p>
+  </header>
+
+  <section class="side-time" aria-labelledby="time-h">
+    <h2 id="time-h" class="side-h">Time</h2>
+    <div class="range-row">
+      <output id="range-label" class="range-label" aria-live="polite">1952 – 1981</output>
+      <button type="button" id="play" class="btn-play" aria-pressed="false" aria-label="Play through the years">
+        <span class="play-icon" aria-hidden="true"></span><span class="play-text">Play</span>
+      </button>
+    </div>
+    <div class="range" id="range">
+      <div class="range-track" aria-hidden="true"><div class="range-fill" id="range-fill"></div></div>
+      <label class="sr-only" for="from">From year</label>
+      <input type="range" id="from" min="1952" max="1981" step="1" value="1952">
+      <label class="sr-only" for="to">To year</label>
+      <input type="range" id="to" min="1952" max="1981" step="1" value="1981">
+    </div>
+    <div class="range-ticks" aria-hidden="true"><span>1952</span><span>1960</span><span>1970</span><span>1981</span></div>
+
+    <fieldset class="chips">
+      <legend class="side-h-sub">Pilgrimages <span class="hint">(approximate dates)</span></legend>
+      <div id="chips" class="chip-row"></div>
+    </fieldset>
+  </section>
+
+  <section class="side-list" aria-labelledby="list-h">
+    <div class="list-head">
+      <h2 id="list-h" class="side-h">Events</h2>
+      <span id="list-count" class="list-count" aria-live="polite"></span>
+    </div>
+    <ol id="event-list" class="event-list"></ol>
+  </section>
+
   <p class="credit">Clippings: <a href="https://www.peacepilgrim.org/articles-about-peace-pilgrim" target="_blank" rel="noopener">Friends of Peace Pilgrim archive<span class="sr-only"> (opens in a new tab)</span></a></p>
-</header>
+</aside>
 
 <main id="map" role="region" aria-label="Map of Peace Pilgrim's documented locations"></main>
 

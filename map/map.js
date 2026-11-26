@@ -1,8 +1,9 @@
-// Peace Pilgrim map, step 2: dots styled by evidence quality, events at one place grouped, legend.
+// Peace Pilgrim map, step 3: evidence-styled dots, grouped places, legend, time filters, event list, play.
 (function () {
   const DATA_URL = '../peace-pilgrim-events.geojson';
 
-  const map = L.map('map', { zoomControl: true, worldCopyJump: true }).setView([39.5, -97], 4);
+  const map = L.map('map', { zoomControl: false, worldCopyJump: true }).setView([39.5, -97], 4);
+  L.control.zoom({ position: 'topright' }).addTo(map);
 
   // Light grey basemap: Esri World Light Gray Canvas (base + reference labels), no API key needed
   const ESRI = 'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/';
@@ -135,6 +136,13 @@
     return window.innerWidth >= 760 ? L.point(r.right + 16, 24) : L.point(24, r.bottom + 16);
   }
 
+  // keep the sidebar list in step with the open event
+  function highlightInList(id) {
+    document.querySelectorAll('.ev.is-current').forEach(b => { b.classList.remove('is-current'); b.removeAttribute('aria-current'); });
+    const b = id && document.querySelector(`.ev[data-id="${CSS.escape(id)}"]`);
+    if (b) { b.classList.add('is-current'); b.setAttribute('aria-current', 'true'); b.scrollIntoView({ block: 'nearest' }); }
+  }
+
   function focusIn(box, selector) {
     setTimeout(() => {
       let target = selector && box.querySelector(selector);
@@ -144,6 +152,9 @@
   }
 
   let openedByKeyboard = false;
+  let returnFocusTo = null;          // list entry to return to after closing a popup opened from the list
+  const markerLayer = L.layerGroup().addTo(map);
+  let index = new Map();             // event_id -> { marker, i }
   document.addEventListener('keydown', e => { if (e.key === 'Escape') map.closePopup(); });
 
   function addGroup(group) {
@@ -154,9 +165,13 @@
     marker.bindPopup(popup);
 
     const showList = () => popup.setContent(listHtml(group));
-    const showDetail = i => popup.setContent(detailHtml(group[i], group.length > 1 ? group.length : 0));
+    const showDetail = i => { popup.setContent(detailHtml(group[i], group.length > 1 ? group.length : 0)); highlightInList(group[i].event_id); };
     marker.on('popupopen', e => {
-      if (!e.popup._ppShown) { group.length > 1 ? showList() : showDetail(0); e.popup._ppShown = true; }
+      if (!e.popup._ppShown) {
+        if (marker._ppNext != null) { showDetail(marker._ppNext); marker._ppNext = null; }
+        else if (group.length > 1) showList(); else showDetail(0);
+        e.popup._ppShown = true;
+      }
       e.popup.options.autoPanPaddingTopLeft = panelPadding(); e.popup.update();
       marker.getElement().classList.add('is-selected');
       const box = e.popup.getElement();
@@ -175,13 +190,17 @@
           else { showList(); focusIn(box, '.pp-item'); }
         }, 0);
       };
-      if (openedByKeyboard) focusIn(box, group.length > 1 ? '.pp-item' : null);
+      if (openedByKeyboard) focusIn(box, box.querySelector('.pp-back') ? '.pp-back' : (group.length > 1 ? '.pp-item' : null));
     });
     marker.on('popupclose', e => {
       e.popup._ppShown = false;
       const el = marker.getElement();
       if (el) el.classList.remove('is-selected');
-      if (openedByKeyboard) { openedByKeyboard = false; if (el) el.focus(); }
+      if (openedByKeyboard) {
+        openedByKeyboard = false;
+        const back = returnFocusTo || el; returnFocusTo = null;
+        if (back && document.body.contains(back)) back.focus();
+      }
     });
     marker.on('add', () => {
       // Make each dot reachable and operable from the keyboard
@@ -193,7 +212,8 @@
         if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); openedByKeyboard = true; marker.openPopup(); }
       });
     });
-    marker.addTo(map);
+    group.forEach((p, i) => index.set(p.event_id, { marker, i }));
+    marker.addTo(markerLayer);
   }
 
   // ---------- legend ----------
@@ -230,23 +250,150 @@
   legend.addTo(map);
   if (window.innerWidth < 760) document.querySelector('.pp-legend details').removeAttribute('open');
 
+  // ---------- time: pilgrimages, range, play ----------
+  // Periods follow what she said about her pilgrimages in the clippings; boundaries are approximate.
+  const PILGRIMAGES = [
+    { label: '1st', title: 'First pilgrimage: Los Angeles to New York, 1953', start: '1953-01-01', end: '1954-03-31' },
+    { label: '2nd', title: 'Second: 100 miles in every state, plus Canada and Mexico, 1955–56', start: '1955-01-01', end: '1956-12-31' },
+    { label: 'Canada', title: 'Canadian provinces and Florida, 1957–58', start: '1957-01-01', end: '1958-06-30' },
+    { label: '3rd', title: 'Third: every city over 25,000 people, ending at 25,000 miles in October 1964', start: '1958-07-01', end: '1964-10-31' },
+    { label: '4th', title: 'Fourth, 1964–68', start: '1964-11-01', end: '1968-12-31' },
+    { label: '5th', title: 'Fifth, 1969–72', start: '1969-01-01', end: '1972-11-30' },
+    { label: '6th', title: 'Sixth, 1972–78', start: '1972-12-01', end: '1978-02-28' },
+    { label: '7th', title: 'Seventh, 1978 until her death on July 7, 1981', start: '1978-03-01', end: '1981-07-31' }
+  ];
+  const MIN_Y = 1952, MAX_Y = 1981;
+  const state = { start: `${MIN_Y}-01-01`, end: `${MAX_Y}-12-31`, chip: 'all' };
+  let allEvents = [];
+
+  const fromEl = document.getElementById('from'), toEl = document.getElementById('to');
+  const rangeLabel = document.getElementById('range-label'), rangeFill = document.getElementById('range-fill');
+  const chipsEl = document.getElementById('chips'), listEl = document.getElementById('event-list');
+  const listCount = document.getElementById('list-count'), playBtn = document.getElementById('play');
+
+  chipsEl.innerHTML = [{ label: 'All', title: 'All years, 1952–1981', id: 'all' }, ...PILGRIMAGES.map((p, i) => ({ ...p, id: String(i) }))]
+    .map(c => `<button type="button" class="chip" data-chip="${c.id}" title="${esc(c.title)}" aria-pressed="false">${esc(c.label)}<span class="sr-only">: ${esc(c.title)}</span></button>`).join('');
+
+  function setRange(start, end, chip) {
+    state.start = start; state.end = end; state.chip = chip || null;
+    render();
+  }
+
+  function syncControls() {
+    const y1 = +state.start.slice(0, 4), y2 = +state.end.slice(0, 4);
+    fromEl.value = y1; toEl.value = y2;
+    const pct = y => ((y - MIN_Y) / (MAX_Y - MIN_Y)) * 100;
+    rangeFill.style.left = pct(y1) + '%'; rangeFill.style.width = (pct(y2) - pct(y1)) + '%';
+    const chip = state.chip != null && state.chip !== 'all' ? PILGRIMAGES[+state.chip] : null;
+    rangeLabel.textContent = chip ? `${chip.label === 'Canada' ? 'Canada & Florida' : chip.label + ' pilgrimage'} · ${formatRange(state.start, state.end)}`
+      : (y1 === y2 ? String(y1) : `${y1} – ${y2}`);
+    chipsEl.querySelectorAll('.chip').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.chip === state.chip)));
+  }
+
+  fromEl.addEventListener('input', () => {
+    if (+fromEl.value > +toEl.value) toEl.value = fromEl.value;
+    stopPlay(); setRange(`${fromEl.value}-01-01`, `${toEl.value}-12-31`, +fromEl.value === MIN_Y && +toEl.value === MAX_Y ? 'all' : null);
+  });
+  toEl.addEventListener('input', () => {
+    if (+toEl.value < +fromEl.value) fromEl.value = toEl.value;
+    stopPlay(); setRange(`${fromEl.value}-01-01`, `${toEl.value}-12-31`, +fromEl.value === MIN_Y && +toEl.value === MAX_Y ? 'all' : null);
+  });
+  chipsEl.addEventListener('click', e => {
+    const b = e.target.closest('.chip'); if (!b) return;
+    stopPlay();
+    if (b.dataset.chip === 'all') setRange(`${MIN_Y}-01-01`, `${MAX_Y}-12-31`, 'all');
+    else { const p = PILGRIMAGES[+b.dataset.chip]; setRange(p.start, p.end, b.dataset.chip); }
+  });
+
+  // Play: step through one year at a time
+  let playTimer = null;
+  function stopPlay() {
+    if (!playTimer) return;
+    clearInterval(playTimer); playTimer = null;
+    playBtn.setAttribute('aria-pressed', 'false'); playBtn.classList.remove('is-playing');
+    playBtn.querySelector('.play-text').textContent = 'Play';
+    playBtn.setAttribute('aria-label', 'Play through the years');
+  }
+  playBtn.addEventListener('click', () => {
+    if (playTimer) { stopPlay(); return; }
+    let y = +state.start.slice(0, 4);
+    if (state.start.slice(0, 4) !== state.end.slice(0, 4) || y >= MAX_Y) y = MIN_Y; else y += 1;
+    map.closePopup();
+    playBtn.setAttribute('aria-pressed', 'true'); playBtn.classList.add('is-playing');
+    playBtn.querySelector('.play-text').textContent = 'Pause';
+    playBtn.setAttribute('aria-label', 'Pause');
+    const step = () => {
+      setRange(`${y}-01-01`, `${y}-12-31`, null);
+      y += 1;
+      if (y > MAX_Y) stopPlay();
+    };
+    step();
+    playTimer = setInterval(step, 1400);
+  });
+
+  // ---------- render: filter, regroup, redraw, list ----------
+  const overlaps = p => p.date_start <= state.end && (p.date_end || p.date_start) >= state.start;
+
+  function render() {
+    syncControls();
+    map.closePopup();
+    markerLayer.clearLayers();
+    index = new Map();
+    const shown = allEvents.filter(overlaps);
+
+    // group events that share a map point, keep each group in date order
+    const groups = new Map();
+    for (const p of shown) {
+      const key = p.__coords.join(',');
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key).push(p);
+    }
+    [...groups.values()]
+      .sort((a, b) => a[0].date_start.localeCompare(b[0].date_start))   // tab order follows time
+      .forEach(addGroup);
+
+    listCount.textContent = `${shown.length} of ${allEvents.length}`;
+    listEl.innerHTML = shown.map(p => {
+      const cert = certOf(p);
+      return `<li><button type="button" class="ev" data-id="${esc(p.event_id)}">
+          <span class="pp-swatch ${cert.cls} ${isApproxPlace(p) ? 'ring' : ''}" aria-hidden="true"></span>
+          <span class="ev-body">
+            <span class="ev-date">${esc(formatRange(p.date_start, p.date_end))}</span>
+            <span class="ev-place">${esc(placeOf(p))}</span>
+            <span class="ev-text">${esc(p.activity || '')}</span>
+          </span>
+          <span class="sr-only">. ${esc(cert.label)}</span>
+        </button></li>`;
+    }).join('') || '<li class="ev-empty">No documented events in this period.</li>';
+  }
+
+  // open an event from the list: centre its dot and show its details
+  listEl.addEventListener('click', e => {
+    const b = e.target.closest('.ev'); if (!b) return;
+    const hit = index.get(b.dataset.id); if (!hit) return;
+    stopPlay();
+    const ll = hit.marker.getLatLng();
+    const z = Math.max(map.getZoom(), 6);
+    hit.marker._ppNext = hit.i;
+    openedByKeyboard = e.detail === 0;      // keyboard "click" has detail 0
+    returnFocusTo = openedByKeyboard ? b : null;
+    map.closePopup();
+    map.flyTo(ll, z, { duration: 0.6 });
+    map.once('moveend', () => hit.marker.openPopup());
+  });
+
   // ---------- load ----------
   fetch(DATA_URL)
     .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(data => {
       document.getElementById('count').textContent = data.features.length;
-      // group events that share a map point, keep each group in date order
-      const groups = new Map();
-      for (const f of data.features) {
-        const key = f.geometry.coordinates.join(',');
-        const p = Object.assign({ __coords: f.geometry.coordinates }, f.properties);
-        if (!groups.has(key)) groups.set(key, []);
-        groups.get(key).push(p);
-      }
-      [...groups.values()]
-        .map(g => g.sort((a, b) => a.date_start.localeCompare(b.date_start)))
-        .sort((a, b) => a[0].date_start.localeCompare(b[0].date_start))   // tab order follows time
-        .forEach(addGroup);
+      allEvents = data.features
+        .map(f => Object.assign({ __coords: f.geometry.coordinates }, f.properties))
+        .sort((a, b) => a.date_start.localeCompare(b.date_start) || a.event_id.localeCompare(b.event_id));
+      render();
+      // first view: the lower 48 states, framed in the part of the map not covered by the sidebar
+      const pad = panelPadding();
+      map.fitBounds([[25, -124], [49, -67]], { paddingTopLeft: [pad.x, pad.y], paddingBottomRight: [24, 24] });
     })
     .catch(err => {
       document.getElementById('count').textContent = '0';
