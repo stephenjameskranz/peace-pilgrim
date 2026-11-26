@@ -154,6 +154,11 @@
   let openedByKeyboard = false;
   let returnFocusTo = null;          // list entry to return to after closing a popup opened from the list
   const markerLayer = L.layerGroup().addTo(map);
+  // path sits above the basemap labels and below the dots
+  map.createPane('paths');
+  map.getPane('paths').style.zIndex = 395;
+  map.getPane('paths').style.pointerEvents = 'none';
+  const pathLayer = L.layerGroup().addTo(map);
   let index = new Map();             // event_id -> { marker, i }
   document.addEventListener('keydown', e => { if (e.key === 'Escape') map.closePopup(); });
 
@@ -242,7 +247,12 @@
           <li><span class="pp-dot c-approx s-week ring"></span>State or region only (approximate)</li>
           <li><span class="pp-dot pp-count c-approx">3</span>Several events at one place</li>
         </ul>
-      </details>`;
+        <div class="lg-h">Path: in date order</div>
+        <ul>
+          <li><span class="lg-line solid" aria-hidden="true"></span>Two Known points, within two weeks</li>
+          <li><span class="lg-line dashed" aria-hidden="true"></span>An approximate end, or a gap of up to four months</li>
+          <li><span class="lg-line none" aria-hidden="true"></span>No line across longer gaps</li>
+        </ul>      </details>`;
     L.DomEvent.disableClickPropagation(div);
     L.DomEvent.disableScrollPropagation(div);
     return div;
@@ -331,6 +341,38 @@
     playTimer = setInterval(step, 1400);
   });
 
+  // ---------- straight-line path ----------
+  // Uses events dated to within about a month at a named town or site, ordered by the middle of their date window.
+  const PATH_MAX_SPAN = 45, SOLID_GAP = 14, BREAK_GAP = 120;
+  const showPathEl = document.getElementById('show-path'), knownOnlyEl = document.getElementById('known-only');
+  const mid = p => (Date.parse(p.date_start) + Date.parse(p.date_end || p.date_start)) / 2;
+
+  function drawPath(shown) {
+    pathLayer.clearLayers();
+    if (!showPathEl.checked) return;
+    const pts = shown
+      .filter(p => days(p.date_start, p.date_end) <= PATH_MAX_SPAN && !isApproxPlace(p))
+      .filter(p => !knownOnlyEl.checked || p.certainty === 'Known')
+      .sort((a, b) => mid(a) - mid(b));
+    for (let i = 1; i < pts.length; i++) {
+      const a = pts[i - 1], b = pts[i];
+      if (a.__coords.join() === b.__coords.join()) continue;           // same place: nothing to draw
+      const gap = (mid(b) - mid(a)) / 86400000;
+      if (gap > BREAK_GAP) continue;                                   // long silence: leave a break
+      const solid = gap <= SOLID_GAP && a.certainty === 'Known' && b.certainty === 'Known';
+      L.polyline([[a.__coords[1], a.__coords[0]], [b.__coords[1], b.__coords[0]]], {
+        pane: 'paths', interactive: false,
+        color: solid ? '#3d3d3d' : '#6b6b6b',
+        weight: solid ? 2 : 1.6,
+        opacity: solid ? 0.75 : 0.7,
+        dashArray: solid ? null : '5 6',
+        lineCap: 'round'
+      }).addTo(pathLayer);
+    }
+  }
+  showPathEl.addEventListener('change', () => { knownOnlyEl.disabled = !showPathEl.checked; render(); });
+  knownOnlyEl.addEventListener('change', () => render());
+
   // ---------- render: filter, regroup, redraw, list ----------
   const overlaps = p => p.date_start <= state.end && (p.date_end || p.date_start) >= state.start;
 
@@ -351,6 +393,7 @@
     [...groups.values()]
       .sort((a, b) => a[0].date_start.localeCompare(b[0].date_start))   // tab order follows time
       .forEach(addGroup);
+    drawPath(shown);
 
     listCount.textContent = `${shown.length} of ${allEvents.length}`;
     listEl.innerHTML = shown.map(p => {

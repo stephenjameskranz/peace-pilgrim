@@ -1,4 +1,4 @@
-# Geocodes the places in peace-pilgrim-location-events.csv using OpenStreetMap Nominatim.
+﻿# Geocodes the places in peace-pilgrim-location-events.csv using OpenStreetMap Nominatim.
 # Results are cached in data\geocode_cache.csv so each place is looked up only once.
 # Usage: scripts\geocode.ps1 [-root <project folder>]
 param($root = (Split-Path $PSScriptRoot -Parent))
@@ -18,7 +18,14 @@ foreach ($e in $events) {
 
 $headers = @{ 'User-Agent' = 'peace-pilgrim-itinerary-research/1.0'; 'Accept-Language' = 'en' }
 foreach ($p in $todo.Values) {
-  $url = 'https://nominatim.openstreetmap.org/search?format=jsonv2&limit=1&q=' + [uri]::EscapeDataString($p.query)
+  $base = 'https://nominatim.openstreetmap.org/search?format=jsonv2&limit=1'
+  $parts = $p.query -split ', '
+  if ($p.level -like 'city*' -and $parts.Count -eq 3) {
+    # structured search so a town matches the town, not the county of the same name (Knox, Indiana vs Knox County)
+    $url = "$base&city=$([uri]::EscapeDataString($parts[0]))&state=$([uri]::EscapeDataString($parts[1]))&country=$([uri]::EscapeDataString($parts[2]))"
+  } else {
+    $url = "$base&q=$([uri]::EscapeDataString($p.query))"
+  }
   $r = $null
   try { $r = Invoke-RestMethod -Uri $url -Headers $headers -TimeoutSec 30 } catch { Write-Warning "failed: $($p.query)" }
   $hit = @($r)[0]
