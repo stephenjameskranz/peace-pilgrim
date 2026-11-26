@@ -1,0 +1,56 @@
+:root {
+  --ink: #1b1b1b;        /* primary text */
+  --ink-2: #5f5f5f;      /* secondary text */
+  --ink-3: #9a9a9a;      /* tertiary / labels */
+  --rule: #e4e4e4;       /* hairlines */
+  --paper: #ffffff;
+  --accent: #2563eb;     /* the one blue */
+  --dot: #3a3a3a;        /* default marker */
+  --font: "Helvetica Neue", Helvetica, Arial, system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; font-family: var(--font); color: var(--ink); }
+#map { position: fixed; inset: 0; background: #f2f2f2; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* Intro panel */
+.panel {
+  position: absolute; top: 16px; left: 16px; z-index: 1000;
+  width: min(340px, calc(100vw - 32px));
+  background: var(--paper); padding: 18px 20px 16px;
+  border: 1px solid var(--rule); box-shadow: 0 1px 3px rgba(0,0,0,.06);
+}
+.eyebrow { margin: 0 0 6px; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
+.panel h1 { margin: 0 0 8px; font-size: 20px; line-height: 1.2; font-weight: 600; letter-spacing: -.01em; }
+.lede { margin: 0 0 10px; font-size: 14px; line-height: 1.45; color: var(--ink-2); }
+.credit { margin: 0; font-size: 12px; color: var(--ink-3); }
+#count { color: var(--ink); font-weight: 600; }
+
+/* Leaflet zoom control: move out from under the panel, greyscale */
+.leaflet-top.leaflet-left { top: auto; bottom: 24px; }
+.leaflet-bar a { color: var(--ink); }
+.leaflet-control-attribution { font-size: 10px; color: var(--ink-3); }
+.leaflet-control-attribution a { color: var(--ink-2); }
+
+/* Popup */
+.leaflet-popup-content-wrapper { border-radius: 0; box-shadow: 0 2px 10px rgba(0,0,0,.12); border: 1px solid var(--rule); }
+.leaflet-popup-tip { box-shadow: none; border: 1px solid var(--rule); }
+.leaflet-popup-content { margin: 16px 18px 14px; width: 300px !important; font-family: var(--font); }
+.leaflet-container a.leaflet-popup-close-button { color: var(--ink-3); }
+
+.pp-date { font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 4px; }
+.pp-place { font-size: 17px; font-weight: 600; line-height: 1.25; margin-bottom: 8px; }
+.pp-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+.pp-tag { font-size: 11px; padding: 2px 7px; border: 1px solid var(--rule); color: var(--ink-2); }
+.pp-tag.known { border-color: var(--accent); color: var(--accent); }
+.pp-activity { font-size: 14px; line-height: 1.45; margin: 0 0 8px; }
+.pp-note { font-size: 12.5px; line-height: 1.45; color: var(--ink-2); margin: 0 0 10px; }
+.pp-sources-h { font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); border-top: 1px solid var(--rule); padding-top: 10px; margin: 4px 0 6px; }
+.pp-sources { list-style: none; margin: 0; padding: 0; max-height: 180px; overflow-y: auto; }
+.pp-sources li { font-size: 12.5px; line-height: 1.4; padding: 5px 0; border-bottom: 1px solid #f1f1f1; }
+.pp-sources li:last-child { border-bottom: 0; }
+.pp-src-head { color: var(--ink); }
+.pp-src-meta { color: var(--ink-3); font-size: 11.5px; }
+.pp-geo { font-size: 11px; color: var(--ink-3); margin-top: 8px; }

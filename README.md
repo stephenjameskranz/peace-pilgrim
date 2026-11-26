@@ -43,6 +43,16 @@ To get the clipping scans on a new computer (they are not stored in the repo):
 scripts\download-clippings.ps1
 ```
 
+## The map
+
+`map/` holds the interactive map (Leaflet). It reads `peace-pilgrim-events.geojson`, so rebuild first after data changes. To preview it locally:
+
+```powershell
+scripts\serve.ps1
+```
+
+then open http://localhost:8642/map/ . Online it is served by GitHub Pages at `https://<your-user>.github.io/<repo>/map/`. The build plan is in `docs/map-plan.md`.
+
 ## How to read the data
 
 - **certainty**: `Known` = a source places her there on that date (or within a day or two). `Known place / approx. date` = the place is documented but the date is only a month, year or window. `Probable` = a place she said she passed through or planned to visit, with the date estimated from route order.
