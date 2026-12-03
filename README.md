@@ -51,7 +51,7 @@ scripts\download-clippings.ps1
 scripts\serve.ps1
 ```
 
-then open http://localhost:8642/map/ . Online it is served by GitHub Pages (Settings → Pages → Deploy from branch → main, / root) at https://stephenjameskranz.github.io/peace-pilgrim/map/ . moop.earth's custom domain belongs to the separate `moop-earth` repo, so it does not cover this one. The root `index.html` redirects to the map. The build plan is in `docs/map-plan.md`.
+then open http://localhost:8642/map/ . Online it is served by GitHub Pages (Settings → Pages → Deploy from branch → main, / root) at https://peace-pilgrim.moop.earth/map/ (custom domain: a CNAME record `peace-pilgrim` → `stephenjameskranz.github.io` at Namecheap, plus the `CNAME` file in this repo; keep that file). The root `index.html` redirects to the map. The build plan is in `docs/map-plan.md`.
 
 ## Checking the data
 
