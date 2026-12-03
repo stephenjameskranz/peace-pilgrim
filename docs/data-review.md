@@ -46,6 +46,10 @@ The clippings themselves explain these, so they stay as they are:
 - **Knox → Elkhart → Knox (July 6–7, 1981).** She was being driven to talks.
 - **Goerke's Corners → Madison (August 1955).** It's 51 km/day, but Madison is only a planned arrival.
 
+## Changed since the first review
+
+- **Florida walk, Pensacola → Gainesville (E0194, E0195, [clipping 124](https://www.peacepilgrim.org/s/PPclip_1957GainesvilleFL-w-photo.pdf)).** Narrowed from Oct 1957–June 1958 to **Nov 1957–Mar 1958** using the mileage. The clipping reports 11,350 miles with all provinces done, and she was at about 11,000 in late August 1957. Pensacola to Gainesville is about 350 miles. *Still unverified:* check the clipping for a masthead date, or the Gainesville Sun archive. On the map, the Canada button now ends October 31, 1957, so the Florida walk falls under the 3rd pilgrimage.
+
 ## Patterns worth knowing
 
 - **Most false alarms come from wide date windows.** When two events' windows overlap, the map orders them by the middle date, which can be a guess. Narrowing estimated windows (items 4, 7 and 9) is the cheapest way to clean up the path.
