@@ -252,6 +252,7 @@
           <li><span class="lg-line solid" aria-hidden="true"></span>Two Known points, within two weeks</li>
           <li><span class="lg-line dashed" aria-hidden="true"></span>An approximate end, or a gap of up to four months</li>
           <li><span class="lg-line none" aria-hidden="true"></span>No line across longer gaps</li>
+          <li><span class="lg-line dotted" aria-hidden="true"></span>Longer gaps, with "Connect every point" on</li>
         </ul>      </details>`;
     L.DomEvent.disableClickPropagation(div);
     L.DomEvent.disableScrollPropagation(div);
@@ -345,6 +346,7 @@
   // Uses events dated to within about a month at a named town or site, ordered by the middle of their date window.
   const PATH_MAX_SPAN = 45, SOLID_GAP = 14, BREAK_GAP = 120;
   const showPathEl = document.getElementById('show-path'), knownOnlyEl = document.getElementById('known-only');
+  const connectAllEl = document.getElementById('connect-all');
   const mid = p => (Date.parse(p.date_start) + Date.parse(p.date_end || p.date_start)) / 2;
 
   function drawPath(shown) {
@@ -358,9 +360,15 @@
       const a = pts[i - 1], b = pts[i];
       if (a.__coords.join() === b.__coords.join()) continue;           // same place: nothing to draw
       const gap = (mid(b) - mid(a)) / 86400000;
-      if (gap > BREAK_GAP) continue;                                   // long silence: leave a break
+      const latlngs = [[a.__coords[1], a.__coords[0]], [b.__coords[1], b.__coords[0]]];
+      if (gap > BREAK_GAP) {                                           // long silence: a break, unless "connect every point" is on
+        if (connectAllEl.checked) L.polyline(latlngs, {
+          pane: 'paths', interactive: false, color: '#8a8a8a', weight: 1.2, opacity: 0.8, dashArray: '1 5', lineCap: 'round'
+        }).addTo(pathLayer);
+        continue;
+      }
       const solid = gap <= SOLID_GAP && a.certainty === 'Known' && b.certainty === 'Known';
-      L.polyline([[a.__coords[1], a.__coords[0]], [b.__coords[1], b.__coords[0]]], {
+      L.polyline(latlngs, {
         pane: 'paths', interactive: false,
         color: solid ? '#3d3d3d' : '#6b6b6b',
         weight: solid ? 2 : 1.6,
@@ -370,8 +378,9 @@
       }).addTo(pathLayer);
     }
   }
-  showPathEl.addEventListener('change', () => { knownOnlyEl.disabled = !showPathEl.checked; render(); });
+  showPathEl.addEventListener('change', () => { knownOnlyEl.disabled = connectAllEl.disabled = !showPathEl.checked; render(); });
   knownOnlyEl.addEventListener('change', () => render());
+  connectAllEl.addEventListener('change', () => render());
 
   // ---------- render: filter, regroup, redraw, list ----------
   const overlaps = p => p.date_start <= state.end && (p.date_end || p.date_start) >= state.start;

@@ -254,3 +254,4 @@ p, li, .pp-item-text, .pp-src-meta, .pp-note, .pp-activity, .lede, .credit { tex
 .lg-line.none { border-top: 2px dotted transparent; position: relative; }
 .lg-line.none::before, .lg-line.none::after { content: ""; position: absolute; top: -4px; width: 6px; height: 6px; border-radius: 50%; background: #5f5f5f; }
 .lg-line.none::before { left: 0; } .lg-line.none::after { right: 0; }
+.lg-line.dotted { border-top: 2px dotted #6b6b6b; }

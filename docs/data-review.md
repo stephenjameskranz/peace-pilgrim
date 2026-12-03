@@ -1,0 +1,57 @@
+# Data review: where to verify
+
+*December 2026. Generated flags: `docs/data-review-flags.csv` (rerun with `scripts\review.ps1`).*
+
+This review checks the points the map path uses: events dated to within about 45 days at a named town or site, ordered by date (350 points). A script looked for three patterns:
+
+- **Doubles back.** She goes out to a place and comes back toward where she started, within four months, at least 60 km each way.
+- **Too fast to walk.** The distance is more than 45 km (about 28 miles) a day, even with the most generous timing the dates allow. That points to a ride, or to a date or place that is off.
+- **Date clash.** Two tight date windows (three days or less) overlap at places more than 80 km apart.
+
+There are 30 flags. Most of them are real rides or travel, which the clippings explain. The rest are below, ranked by how likely they are to be errors in our data. **No data has been changed yet.**
+
+## 1. Probably wrong: worth checking first
+
+| # | Where and when | What looks off | What to check | Suggested fix |
+|---|---|---|---|---|
+| 1 | **Stamps, AR**: "April 1962" (E0262, [clipping 167](https://www.peacepilgrim.org/s/PPclip_1962-LewisvilleARK-w-photo.pdf)) | 1,132 km to Fort Wayne, IN in at most 18 days. The clipping says she has crossed Arkansas twice, "first time through Stamps." So Stamps was on an *earlier* crossing, not the week of the article. The clipping date is also only partly legible, and Arkansas doesn't fit the index's April–May 1962 sequence. | Read the date on the clipping again. Check whether "Monday" refers to the 1962 visit or the first crossing. | Re-date Stamps to her first crossing of southern Arkansas (probably 1955–56), or widen it to "before 1962" and mark it Probable. Fix the clipping's own date once it's read. |
+| 2 | **Alice, TX**: January 16–21, 1976 (E0345, [clipping 220](https://www.peacepilgrim.org/s/PPclip_1976-AliceTX-w-photo.pdf)) | She goes Alice → Edinburg/McAllen → back up toward Corpus Christi, passing near Alice twice. The month was *inferred* from route order, because the clipping is undated. Alice sits on the road from the Valley to Corpus Christi, so the visit more likely came **after** Edinburg. | Look for a masthead date or a weekday on the clipping. The Rotary Club talk on a Wednesday helps. | Move Alice to early February 1976 (around Feb 2–11), after Edinburg (Jan 29–Feb 1). That removes the doubling back. |
+| 3 | **Yankton and other SD towns**: June–July 1980 (E0384, [clipping 269](https://www.peacepilgrim.org/s/PPclip_1981Aug15_YanktonSD-3acf.jpg)) | The date comes from "a year ago" in an August 1981 article. She was in Hawaii in mid-August 1980 and planned to resume in Bismarck, ND. South Dakota fits better **after** Bismarck than before Hawaii. | Check whether the 1981 article gives a month, and whether any 1980 clipping places her in the Dakotas before Hawaii. | Move it to about August 20–October 1980, after Bismarck. |
+| 4 | **Cumberland, MD**: all of November 1953 (E0050, [clipping 031](https://www.peacepilgrim.org/s/PPclip_1953-Cumberland.pdf)) | The month-long window places her in western Maryland *between* Laurel and Baltimore, which zigzags across the state. By our own notes, Cumberland lies between Pittsburgh and Washington, so it must come first. The state isn't named in the clipping either. | Check that the clipping is Cumberland, MD (not Cumberland County, PA or NJ). | Narrow the window to about November 1–8, 1953, between Pittsburgh (left around November 5) and Washington. |
+| 5 | **Natchez → Vicksburg, MS**: January 7, 1956 (E0125/E0126, [clipping 095](https://www.peacepilgrim.org/s/PPclip_1956Jan8-NatchezMISS-Times-w-photo.pdf), [097](https://www.peacepilgrim.org/s/PPclip_1956Jan11_JacksonMI-w-photo.pdf)) | She left Natchez Saturday morning and spent that night in Vicksburg, 101 km away. That's a hard day's walk, so it was a ride or a later night. Vicksburg came from a stated *plan* but is marked Known. | Check whether the Jackson clipping says which night she was in Vicksburg. | Change Vicksburg to Probable with a window of January 7–9. |
+| 6 | **Lethbridge → Medicine Hat → Calgary**: June 4–7, 1957 (E0180/E0181, [clipping 117](https://www.peacepilgrim.org/s/PPclip_1957June7CalgaryAlbertanCAN-w-photo.pdf)) | Tuesday night near Lethbridge, Wednesday night in the Medicine Hat jail (160 km east), then Calgary by Friday (260 km back northwest). Walking that isn't possible. We already flagged this order as doubtful. | Re-read clipping 117 for the exact days, and check whether "Medicine Hat" might be a different town. | Leave Medicine Hat undated within the week, or mark it Probable, unless the clipping settles it. |
+
+## 2. Possible: small adjustments
+
+| # | Where and when | What looks off | Suggested check |
+|---|---|---|---|
+| 7 | **Tacoma, WA**: June 1–20, 1955 (E0089) | Shows as a zigzag Helena → Tacoma → Bozeman. Tacoma's window was estimated from mileage, but the Missoula clipping says she rode from Tacoma to Missoula and *then* walked to Helena (Monday to Thursday). So Tacoma comes before Helena. | Narrow Tacoma to about June 1–5. No new reading needed. |
+| 8 | **Waterloo → Mason City, IA**: May 24, 1961 (E0244/E0245) | She left Waterloo Wednesday and spent Wednesday afternoon in Mason City, 102 km away. | Check clipping 155 for the day she left Waterloo. If it was Tuesday, change it. |
+| 9 | **Fort Dodge → Sioux City, IA**: May 26–27, 1961 (E0247) | 182 km in at most four days. Fort Dodge's window was assumed, not stated. | Widen Fort Dodge to about May 24–27. |
+| 10 | **Fayetteville and Clarksville, AR**: same Wednesday, 1955 (E0115/E0116) | A talk in Fayetteville and a night in Clarksville, 91 km apart, on the same day. Our note already assumes a ride. | Low priority. Check the day in clipping 089. |
+| 11 | **Houston → El Paso, TX**: March 1961 | 1,069 km in about two weeks after leaving Houston. The El Paso clipping says she "finished the Texas walk." | Check whether the El Paso or Houston clipping mentions rides. Otherwise it's fine as is. |
+| 12 | **Mitchell, SD → Omaha, NE**: August 1960 | 322 km between a Friday talk and a Monday interview. It must have been a ride. | Nothing needed unless a clipping says she walked it. |
+
+## 3. Real travel: no change needed
+
+The clippings themselves explain these, so they stay as they are:
+
+- **Pasadena → Golden Gate Bridge (January 1955).** She started the 1955 walk at the bridge.
+- **Mexico trip (spring 1955).** She rode to within 100 miles of Mexico City.
+- **Norman, OK → Shreveport, LA (December 1955).** She left for Louisiana; it was a ride.
+- **Canada 1957:** Vancouver → Alberta; Winnipeg → Prince Edward Island; Newfoundland → Montreal.
+- **Helena → Billings → Butte (August 1959).** These were speaking stops, so she rode.
+- **Washington, DC → Los Angeles (winter 1968–69).**
+- **South Dakota → Honolulu → Bismarck (August 1980).** She flew.
+- **Knox → Elkhart → Knox (July 6–7, 1981).** She was being driven to talks.
+- **Goerke's Corners → Madison (August 1955).** It's 51 km/day, but Madison is only a planned arrival.
+
+## Patterns worth knowing
+
+- **Most false alarms come from wide date windows.** When two events' windows overlap, the map orders them by the middle date, which can be a guess. Narrowing estimated windows (items 4, 7 and 9) is the cheapest way to clean up the path.
+- **"Plan" events marked Known** (item 5) are a recurring risk. Where a clipping only says she *expected* to be somewhere, Probable is the safer label.
+- **Undated clippings whose month was inferred from route order** (items 2 and 4) are where doubling back shows up. Each of those has a note in `date_basis`.
+
+## Next step
+
+If you agree with a fix, it goes into `data/events_manual.csv` (or into `reads.csv` / `build.ps1` for a clipping's own date). Then run `scripts\build-all.ps1` and `scripts\review.ps1` again to confirm the flag is gone. Items 4, 7 and 9 need no new reading and can be applied straight away.
