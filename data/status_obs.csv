@@ -1,0 +1,182 @@
+source_id,obs_date,date_basis,place,metric,value,unit,qualifier,context
+001,1952-12-01,Approx. broadcast date (autumn 1952),Philadelphia PA,trail_miles,2050,miles,stated (interviewer),Length of the Appalachian Trail she walked in summer 1952
+001,1952-12-01,Approx. broadcast date (autumn 1952),Philadelphia PA,planned_route,Los Angeles to New York then Washington DC,,plan,Peace pilgrimage to start Jan 1
+002,1952-12-06,Newsletter date,Cologne NJ,mailing_list,50,people,stated,Her mailing list of low-income pacifist correspondents
+002,1952-12-06,Newsletter date,Cologne NJ,address,2672 White Horse Pike Cologne NJ,,stated,Mailing address given
+003,1953-01-04,Publication date,Los Angeles CA,age_stated,30-40,years,claimed,She said she is between 30 and 40 (actually 44)
+003,1953-01-04,Publication date,Los Angeles CA,miles_1952,2500,miles,approx,Walked about 2500 miles in summer 1952 incl. Appalachian Trail
+003,1953-01-04,Publication date,Los Angeles CA,money,donated by friends,,stated,Friends donated money for her expenses
+003,1953-01-04,Publication date,Los Angeles CA,start_date,1953-01-05,,plan,Plans to leave Los Angeles tomorrow morning
+004,1953-01-05,Dateline,Los Angeles CA,age_stated,44,years,stated,Mrs. Mildred Ryder 44
+004,1953-01-05,Dateline,Los Angeles CA,miles_goal,3000,miles,plan,3000-mile trek coast to coast
+004,1953-01-05,Dateline,Los Angeles CA,miles_1952,2500,miles,approx,About 2500 miles in the East last summer
+004,1953-01-05,Dateline,Los Angeles CA,possessions,small handbag,,photo,Carrying a small bag in the photo
+005,1953-01-05,Hand date,Los Angeles CA,possessions,small handbag,,photo,Carrying a small bag in the photo
+006,1953-01-06,Publication date,Los Angeles to San Diego CA,age_stated,39,years,stated,Mrs. Mildred Ryder 39 (third age given in a week)
+006,1953-01-06,Publication date,Los Angeles to San Diego CA,clothing,blue slacks; blue tunic; rubber-soled canvas shoes,,stated,
+006,1953-01-06,Publication date,Los Angeles to San Diego CA,marital_status,divorcee,,stated (paper),Called a New Jersey divorcee
+007,1953-01-10,Stated in article (Saturday),Fullerton CA,miles_per_day,15,miles/day,claimed max,Can't make more than about 15 miles a day because so many people stop to talk
+007,1953-01-10,Stated in article (Saturday),Fullerton CA,duration_expected,1,years,estimate,About a year
+007,1953-01-10,Stated in article (Saturday),Fullerton CA,clothing,canvas shoes with rubber soles; dark blue slacks; shirt; sleeveless tunic,,stated,
+007,1953-01-10,Stated in article (Saturday),Fullerton CA,hair,grey,,description,Slightly built grey-haired woman
+008,1953-01-10,Stated in article,Fullerton CA,start_date,1953-01-01,,stated,Began at the Rose Parade site Jan 1; delayed about a week in LA by press
+008,1953-01-10,Stated in article,Fullerton CA,voluntary_poverty_years,15,years,stated,Voluntary poverty for the past 15 years
+008,1953-01-10,Stated in article,Fullerton CA,petitions,3,petitions,stated,Korea; Peace Department; UN disarmament
+009,1953-01-20,Estimated (Tuesday after San Diego Jan 16),El Cajon CA,money,none,,stated,Carries no money and no food
+009,1953-01-20,Estimated (Tuesday after San Diego Jan 16),El Cajon CA,possessions,clothes worn; typewritten copies of message; three petitions,,stated,
+009,1953-01-20,Estimated (Tuesday after San Diego Jan 16),El Cajon CA,clothing,dark blue slacks; shirt; tunic; canvas shoes with rubber soles,,stated,
+009,1953-01-20,Estimated (Tuesday after San Diego Jan 16),El Cajon CA,duration_expected,1,years,estimate,A good year
+011,1953-01-16,Publication date (arrived today),San Diego CA,start_date,1953-01-01,,stated,Started New Year's Day in Pasadena
+012,1953-01-08,Stated in article (Thursday noon),Los Angeles to Whittier CA,walk_start_date,1953-01-08,,stated,Set out on foot Thursday noon in the rain after a week of press in LA
+012,1953-01-08,Stated in article,Whittier CA,miles_goal,4000,miles,stated,4000-mile hike
+012,1953-01-08,Stated in article,Whittier CA,possessions,leaflets; light sweater,,stated,Carrying nothing except leaflets and a light sweater
+012,1953-01-08,Stated in article,Whittier CA,tv_appearances,2,shows,stated,Two live television shows in LA plus newsreel/radio recordings
+012,1953-01-08,Stated in article,Whittier CA,host,Mr. and Mrs. Runcorn (First Friends Church),,stated,Stayed overnight
+015,1953-01-31,Approx. (letter written after Tijuana),San Diego CA,miles_goal,3000,miles,stated,
+015,1953-01-31,Approx.,San Diego CA,radio_tv_san_diego,1 TV + 4 radio,programmes,stated,In San Diego
+015,1953-01-31,Approx.,Tijuana Mexico,messages_carried,Tijuana mayor to NYC mayor; California Indians to Arizona Indians,,stated,
+016,1953-01-27,Estimated (Tuesday after El Cajon),El Centro CA,possessions,no food or clothing beyond what she wears,,stated,
+016,1953-01-27,Estimated (Tuesday after El Cajon),El Centro CA,eyes,blue,,description,Gray-haired blue-eyed
+016,1953-01-27,Estimated (Tuesday after El Cajon),El Centro CA,duration_expected,1,years,estimate,One year of continuous walking
+018,1953-05-30,Estimated (a Saturday between OKC and Wichita),Guthrie OK,shoes_worn_out,2,pairs,stated,Had worn out two pairs of shoes
+019,1953-05-30,Estimated (a Saturday),Guthrie OK,miles_per_day,25,miles/day,claimed avg,Can average about 25 miles per day
+020,1953-05-30,Estimated (a Saturday),Guthrie OK,miles_total,1900,miles,stated (more than),Had walked more than 1900 miles on reaching Guthrie
+020,1953-05-30,Estimated (a Saturday),Guthrie OK,miles_goal,5000,miles,plan,Intends to walk 5000 miles before the year is over
+020,1953-05-30,Estimated (a Saturday),Guthrie OK,age_judged,45,years,reporter's estimate,Appeared to be about 45
+020,1953-05-30,Estimated (a Saturday),Guthrie OK,clothing,blue tunic; blue slacks; blue canvas shoes,,stated,
+021,1953-05-14,Estimated (arrived on a Thursday),Oklahoma City OK,miles_total,1900,miles,stated,1900 miles since January 1
+021,1953-05-14,Estimated,Oklahoma City OK,steps_total,3344000,steps,reporter's calculation,At a yard-long stride
+021,1953-05-14,Estimated,Oklahoma City OK,shoes_worn_out,2,pairs,stated,Worn out two pairs and well through the third
+021,1953-05-14,Estimated,Oklahoma City OK,shoes_current_pair,3,pair number,stated,
+021,1953-05-14,Estimated,Oklahoma City OK,miles_per_day,25,miles/day,stated,
+021,1953-05-14,Estimated,Oklahoma City OK,walking_speed,4,miles/hour,stated,
+021,1953-05-14,Estimated,Oklahoma City OK,money,none,,stated,Left without a cent; never asks for money
+021,1953-05-14,Estimated,Oklahoma City OK,possessions,clothes worn; three petitions; copies of message (in tunic pocket),,stated,
+022,1953-05-14,Estimated,Oklahoma City OK,miles_total,1900,miles,stated,
+022,1953-05-14,Estimated,Oklahoma City OK,nights_walking,many (in the desert),,stated,Walked many times all night across the desert
+281,1953-05-15,Estimated (Friday after Thursday arrival),Oklahoma City OK,shoes_current_pair,3,pair number,stated (caption),Canvas shoes the third pair since the trip began
+026,1953-07-10,Estimated (same article as 035),St. Louis MO,shoes_worn_out,3,pairs,stated,Duplicate of 035
+027,1953-03-01,Stated in article (weekend of March 1),Tucson AZ,arrests,1,,stated,Booked for vagrancy in Tucson; jailed overnight; dismissed next morning
+027,1953-04-13,Newsletter date,Texas,miles_goal,5000,miles,estimate,She has estimated about 5000 miles
+027,1953-04-13,Newsletter date,Texas,miles_per_day,25,miles/day,stated avg,Averages about 25 miles a day between towns
+032,1953-03-22,Estimated (Sunday; 40 walking days),El Paso TX,miles_total,1000,miles,stated,1000 miles from Los Angeles
+032,1953-03-22,Estimated,El Paso TX,shoes_worn_out,2,pairs,stated,Two pairs of shoes away from Los Angeles
+032,1953-03-01,Stated in article (by Tucson),Tucson AZ,shoes_worn_out,1,pairs,stated,Had worn out her first pair by Tucson
+032,1953-03-01,Stated in article,Tucson AZ,money_received,10,dollars,stated,Anonymous $10 at general delivery earmarked for clothing
+032,1953-03-22,Estimated,El Paso TX,money_received,5,dollars,stated,Betty Fleissner gave $5 for a steak
+032,1953-03-22,Estimated,El Paso TX,companion,male hiker from Deming NM (Batona Hiking Club),,stated,Walked with her Deming to El Paso
+033,1953-03-22,Estimated,El Paso TX,miles_total,1000,miles,stated,Ending a 1000-mile lap
+033,1953-03-22,Estimated,El Paso TX,walking_days,40,days,stated,Averaged 25 miles daily for 40 walking days
+033,1953-03-22,Estimated,El Paso TX,miles_per_day,25,miles/day,stated avg,
+033,1953-03-22,Estimated,El Paso TX,end_date_expected,1953-12,,plan,Expects to reach New York City in December
+034,1953-04-16,Stated in article (Thursday),Abilene TX,walking_days,58,days,stated,Days actually spent walking
+034,1953-04-16,Stated in article,Abilene TX,miles_per_day,25,miles/day,stated avg,
+034,1953-04-16,Stated in article,Abilene TX,miles_total,1450,miles,derived (58 x 25),Not stated directly
+034,1953-04-16,Stated in article,Abilene TX,nights_walking,2,nights,stated,Only twice had to keep walking all night
+035,1953-07-10,Estimated (route order),St. Louis MO,shoes_worn_out,3,pairs,stated,Worn out three pairs of canvas and rubber sneakers
+035,1953-07-10,Estimated,St. Louis MO,miles_goal,5000,miles,plan,
+036,1953-07-10,Estimated,St. Louis MO,miles_goal,5000,miles,plan,Hopes to end late this year
+037,1953-06-16,Publication date,Wichita KS,miles_total,2100,miles,claimed,
+037,1953-06-16,Publication date,Wichita KS,shoes_worn_out,3,pairs,stated,
+037,1953-06-16,Publication date,Wichita KS,shoes_current_pair,4,pair number,stated,Thick rubber soles with canvas tops
+037,1953-06-16,Publication date,Wichita KS,arrests,2,,stated,Arrested twice for vagrancy; freed after a night in a cell
+037,1953-06-16,Publication date,Wichita KS,age_judged,30-45,years,reporter's estimate,
+037,1953-06-16,Publication date,Wichita KS,money_policy,sends each $5 to a college professor who prints petitions,,stated,
+037,1953-06-14,Stated in article (Sunday),Wellington KS,night_outdoors,1,nights,stated,Slept under a tree near Wellington
+039,1953-06-26,Stated in article (Friday),Topeka KS,miles_total,2500,miles,stated (almost),Almost 2500 miles since Jan 1
+039,1953-06-26,Stated in article,Topeka KS,shoes_worn_out,4,pairs,stated,Conflicts with 040 (on fourth pair) and 037 (three worn out)
+039,1953-06-26,Stated in article,Topeka KS,nights_walking,2,nights,stated,Only two nights walking for lack of a place to sleep
+039,1953-06-26,Stated in article,Topeka KS,money,none,,stated,Carried no money or supplies
+039,1953-06-26,Stated in article,Topeka KS,clothing,blue slacks; blue blouse; lettered jacket,,stated,
+040,1953-06-26,Stated in article (Friday),Topeka KS,shoes_current_pair,4,pair number,stated,Now on her fourth pair
+040,1953-06-26,Stated in article,Topeka KS,miles_per_day,25,miles/day,stated avg,
+040,1953-06-26,Stated in article,Topeka KS,miles_goal,5000,miles,plan,Allowing herself a year
+041,1953-08-05,Publication date,Chicago IL,dedicated_to_god_years,15,years,stated,Dedicated her life to God 15 years ago
+041,1953-08-05,Publication date,Chicago IL,ride_rule,rides in vehicles only in cities,,stated,Refuses lifts on the open road
+043,1953-07-27,Estimated (a Monday before Chicago),Bloomington IL,miles_total,3000,miles,stated,3000 miles since New Year's Day
+043,1953-07-27,Estimated,Bloomington IL,miles_that_day,20,miles,stated,Barely 20 miles in the heat
+043,1953-07-27,Estimated,Bloomington IL,miles_per_day,25,miles/day,stated (at least),
+043,1953-07-01,Stated (this summer),southern Kansas,heat_halt,112,degrees F,stated,Halted by heat
+043,1953-07-01,Stated (this summer),northern Oklahoma,heat_halt,115,degrees F,stated,Halted by heat
+046,1953-07-30,Estimated (last Thursday),Dwight IL,shoes_current_pair,4,pair number,stated,Canvas shoes now on her fourth pair
+046,1953-07-30,Estimated,Dwight IL,miles_goal,5000,miles,plan (nearly),By end of year
+046,1953-07-30,Estimated,Dwight IL,miles_per_day,25,miles/day,stated avg,
+047,1953-08-25,Publication date,Kalamazoo MI,miles_goal,5000,miles,plan,
+048,1953-08-26,Dateline,Kalamazoo MI,weight,115,pounds,stated,The slim 115-pound woman
+048,1953-08-26,Dateline,Kalamazoo MI,possessions,no baggage; no blankets; no food,,stated,
+048,1953-08-26,Dateline,Kalamazoo MI,family,none (claimed),,stated,I have no family (contradicts 037)
+048,1953-08-26,Dateline,Kalamazoo MI,miles_per_day,25,miles/day,stated avg,
+048,1953-08-26,Dateline,Kalamazoo MI,end_date_expected,1953-12-25,,plan,New York by Christmas
+050,1953-09-17,Publication date,Toledo OH,money_at_start,0,dollars,stated,Started without a penny
+050,1953-09-17,Publication date,Toledo OH,marital_status,unmarried,,stated (her words),Contradicts divorcee in 006
+050,1953-09-17,Publication date,Toledo OH,diet,vegetarian,,stated,Often eats wayside fruit nuts and vegetables
+050,1953-09-17,Publication date,Toledo OH,money_policy,accepts small amounts for socks and shoes,,stated,
+050,1953-09-17,Publication date,Toledo OH,host,Mrs. Orville G. Knoke (Toledo FOR),,stated,
+051,1953-09-16,Stated in article (yesterday),Toledo OH,miles_total,4000,miles,stated,
+051,1953-09-16,Stated in article,Toledo OH,shoes_worn_out,4,pairs,stated,
+051,1953-09-16,Stated in article,Toledo OH,slacks_worn_out,2,pairs,stated,
+051,1953-09-16,Stated in article,Toledo OH,tunics_worn_out,1,,stated,
+051,1953-09-16,Stated in article,Toledo OH,clothing,blue cloth shoes with crepe soles; dark blue slacks; blue blouse; tunic,,stated,
+052,1953-05-15,Estimated (before Wichita),Camps Farthest Out camp AR,rest_break,7,days,stated,A week's vacation at a CFO camp in Arkansas
+052,1953-08-05,Stated (ten days),Chicago IL,days_in_city,10,days,stated,Ten very full days in Chicago
+052,1953-09-15,Newsletter (Sept-Oct),,petitions,2 (Korea dropped after armistice),petitions,stated,
+052,1953-09-15,Newsletter (Sept-Oct),,petition_signatures_first_return,44,signatures,stated,Elizabeth M. Bringhurst of Felton DE
+053,1953-10-14,Stated in article (Wednesday),Canton OH,shoes_current_pair,5,pair number,stated,Broken soles of the fifth pair
+053,1953-10-14,Stated in article,Canton OH,miles_goal,5000,miles,plan,Finish late this year
+053,1953-10-14,Stated in article,Canton OH,host,Rev. and Mrs. Curtis Dubble,,stated,
+054,1953-10-20,Estimated (advance notice; before Pennsylvania),Wayne PA,miles_total,5000,miles,stated (doubtful),Probably the goal mistaken for the total
+054,1953-10-20,Estimated,Wayne PA,shoes_worn_out,5,pairs,stated,
+054,1953-10-20,Estimated,Wayne PA,petitions,2,petitions,stated,UN disarmament and Peace Department
+055,1953-10-26,Estimated (this week; after Canton Oct 14),Pittsburgh PA,miles_total,4500,miles,derived (last 500 of 5000),
+055,1953-10-26,Estimated,Pittsburgh PA,shoes_current_pair,6,pair number,stated,Acquired sixth pair of sneakers in Pittsburgh
+055,1953-10-26,Estimated,Pittsburgh PA,tunics_replaced,3,,stated,First replacement waiting in Dallas; two more since
+055,1953-10-26,Estimated,Pittsburgh PA,hair,brown bleached gold by the desert sun,,description,
+055,1953-10-26,Estimated,Pittsburgh PA,days_answering_mail,7,days,stated,A full week answering mail
+055,1953-10-26,Estimated,Pittsburgh PA,ride_rule,uses transport within cities for radio/TV then resumes on foot,,stated,
+055,1953-10-26,Estimated,Pittsburgh PA,host,Mr. and Mrs. Willard Mead,,stated,
+031,1953-11-04,Estimated (route order),Cumberland MD,miles_per_day,25,miles/day,stated avg,
+031,1953-11-04,Estimated,Cumberland MD,age_judged,30s,years,reporter's estimate,A thirtyish California woman
+061,1953-11-10,Estimated (route order),Laurel MD,clothing,dark blue woolen slacks; shirt; pocketed tunic,,stated,
+061,1953-11-10,Estimated,Laurel MD,longest_fast,36,hours,stated,
+056,1953-11-30,Stated in article (yesterday),Chester PA,miles_remaining,100,miles,stated,Beginning the last 100 miles of 5000
+056,1953-11-30,Stated,Chester PA,shoes_worn_out,5,pairs,stated,
+056,1953-11-30,Stated,Chester PA,shoes_current_pair,6,pair number,stated,Sixth pair is cracking
+056,1953-11-30,Stated,Chester PA,family,parents brothers and sisters in Cologne NJ,,stated (slip),
+057,1953-11-26,Newsletter date,near Washington DC,shoes_worn_out,4,pairs,stated,Replaced by friends along the way (probably out of date)
+057,1953-11-26,Newsletter date,near Washington DC,miles_per_day,25,miles/day,stated avg,
+058,1953-11-30,Publication date (today),Wilmington DE,money_at_start,0,dollars,stated,Without a cent
+058,1953-11-30,Publication date,Wilmington DE,longest_fast,36,hours,stated,
+058,1953-11-30,Publication date,Wilmington DE,miles_per_day,25,miles/day,stated avg,
+058,1953-11-30,Publication date,Wilmington DE,possessions,brown paper bag of unanswered mail,,stated,Only luggage
+060,1953-11-29,Stated in article (last night),Wilmington DE,miles_remaining,100,miles,stated,Only 100 miles from her 5000-mile goal
+060,1953-11-29,Stated,Wilmington DE,shoes_current_pair,6,pair number,stated,Sixth pair since Jan 1
+060,1953-11-29,Stated,Wilmington DE,height,5 ft 4 in,,stated,
+060,1953-11-29,Stated,Wilmington DE,weight,115,pounds,stated,Hasn't lost a pound since starting
+060,1953-11-29,Stated,Wilmington DE,miles_per_day,25,miles/day,stated avg,Sometimes as high as 40
+060,1953-11-29,Stated,Wilmington DE,miles_per_day_max,40,miles/day,stated,
+060,1953-11-29,Stated,Wilmington DE,longest_fast,36,hours,stated,
+060,1953-11-29,Stated,Wilmington DE,clothing,waterproof windbreaker with sewn lettering; dark blue slacks; shirt; canvas rubber-soled shoes; no hat,,stated,
+060,1953-11-29,Stated,Wilmington DE,hair,blonde flecked with gray; upsweep,,description,
+060,1953-11-29,Stated,Wilmington DE,eyes,blue,,description,
+060,1953-11-29,Stated,Wilmington DE,shelter,Bus Center Second and French Streets,,stated,
+062,1953-11-28,Stated in article (Saturday hand-corrected),Elkton MD,miles_per_day,29,miles/day,stated (possible misprint),
+065,1953-12-05,Estimated (yesterday; publication Dec 6),Atlantic City NJ,miles_total,5000,miles,stated (nearly),
+065,1953-12-05,Estimated,Atlantic City NJ,shoes_worn_out,6,pairs,stated,Sixth gave out in Atlantic City; money given for a new pair
+065,1953-12-05,Estimated,Atlantic City NJ,shoes_current_pair,7,pair number,derived,New pair bought in Atlantic City
+065,1953-12-05,Estimated,Atlantic City NJ,age_judged,36-52,years,reporter's estimate,
+065,1953-12-05,Estimated,Atlantic City NJ,peace_work_years,12,years,stated,Working for the cause of peace for over 12 years
+065,1953-12-05,Estimated,Atlantic City NJ,petitions_policy,not circulating for signatures,,stated,Only spreading the message
+066,1953-12-04,Stated in article (last Friday),Egg Harbor City NJ,miles_remaining,100,miles,stated,
+066,1953-12-04,Stated,Egg Harbor City NJ,walking_speed,4,miles/hour,stated,
+066,1953-12-04,Stated,Egg Harbor City NJ,miles_per_day,25,miles/day,stated avg,
+067,1953-12-16,Publication date (this morning),Newark NJ,money_on_hand,1.57,dollars,stated,Arrived with $1.57
+067,1953-12-16,Publication date,Newark NJ,miles_total,5000,miles,stated (some),
+067,1953-12-16,Publication date,Newark NJ,shoes_worn_out,6,pairs,stated,Six pairs of canvas shoes
+067,1953-12-16,Publication date,Newark NJ,weight,115,pounds,stated,
+067,1953-12-16,Publication date,Newark NJ,arrests,2,,stated,Arizona and Texas; vagrancy
+067,1953-12-16,Publication date,Newark NJ,possessions_at_start,mimeographed message copies; dark blue slacks; shirt; tunic; a couple of sweaters,,stated,
+067,1953-12-13,Stated (night before Monday),Trenton NJ,shelter,bench in the Trenton railroad station,,stated,
+067,1953-12-14,Stated (Monday),Princeton NJ,shelter,locked in a gas station washroom overnight,,stated,
+068,1953-12-20,Estimated (last week; after Dec 17),New York NY,miles_total,5000,miles,stated,Just completed
+068,1953-12-20,Estimated,New York NY,clothing,blue jeans; blue sneakers; lettered blue shirt,,stated,
+068,1953-12-20,Estimated,New York NY,work_policy,only salaried jobs below the income-tax threshold,,stated,

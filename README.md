@@ -53,6 +53,14 @@ scripts\serve.ps1
 
 then open http://localhost:8642/map/ . Online it is served by GitHub Pages (Settings → Pages → Deploy from branch → main, / root) at https://peace-pilgrim.moop.earth/map/ (custom domain: a CNAME record `peace-pilgrim` → `stephenjameskranz.github.io` at Namecheap, plus the `CNAME` file in this repo; keep that file). The root `index.html` redirects to the map. The build plan is in `docs/map-plan.md`.
 
+## Close reading (in progress)
+
+The clippings are being re-read year by year for her status over time (miles, shoes, clothing, money, health, hosts):
+
+- `notes/clippings-<years>.md`: detailed notes in our own words, one entry per clipping, with a status summary at the end. 1952–1953 is done.
+- `data/status_obs.csv`: one row per figure (source_id, obs_date, date_basis, place, metric, value, unit, qualifier, context), ready to chart.
+- `transcripts/`: verbatim text of each clipping, for our own analysis only. It is **gitignored** because the articles are copyrighted, so it exists only on the computer where it was made. Copy it across by hand if you need it elsewhere.
+
 ## Checking the data
 
 `scripts\review.ps1` flags places where the path doubles back, moves faster than walking pace, or has two clashing dates. It writes `docs/data-review-flags.csv`. The recommendations, sorted into errors, possible fixes and real travel, are in `docs/data-review.md`.
