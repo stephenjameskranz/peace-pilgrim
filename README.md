@@ -1,6 +1,6 @@
-# Peace Pilgrim itinerary
+﻿# Peace Pilgrim itinerary
 
-A documented record of where and when Peace Pilgrim (Mildred Norman, 1908–1981) was during her pilgrimage, 1953–1981, built to drive a map on moop.earth.
+A documented record of where and when Peace Pilgrim (Mildred Norman, 1908â€“1981) was during her pilgrimage, 1953â€“1981, built to drive a map on moop.earth.
 
 The primary source is the newspaper clipping archive kept by Friends of Peace Pilgrim:
 https://www.peacepilgrim.org/articles-about-peace-pilgrim
@@ -9,7 +9,7 @@ https://www.peacepilgrim.org/articles-about-peace-pilgrim
 
 | File | What it is |
 |---|---|
-| `peace-pilgrim-itinerary.xlsx` | Workbook with three tabs: About, Location events, Sources. This is what gets imported into the Google Sheet (File → Import → Replace spreadsheet). |
+| `peace-pilgrim-itinerary.xlsx` | Workbook with three tabs: About, Location events, Sources. This is what gets imported into the Google Sheet (File â†’ Import â†’ Replace spreadsheet). |
 | `peace-pilgrim-location-events.csv` | One row per claim about where she was and when, with dates, certainty, coordinates and source ids. This is the map dataset. |
 | `peace-pilgrim-sources.csv` | One row per clipping on the archive page: date, place, headline, newspaper, link, and notes read from the clipping. |
 | `peace-pilgrim-events.geojson` | The located events as GeoJSON points, ready for a web map. |
@@ -51,13 +51,13 @@ scripts\download-clippings.ps1
 scripts\serve.ps1
 ```
 
-then open http://localhost:8642/map/ . Online it is served by GitHub Pages (Settings → Pages → Deploy from branch → main, / root) at https://peace-pilgrim.moop.earth/map/ (custom domain: a CNAME record `peace-pilgrim` → `stephenjameskranz.github.io` at Namecheap, plus the `CNAME` file in this repo; keep that file). The root `index.html` redirects to the map. The build plan is in `docs/map-plan.md`.
+then open http://localhost:8642/map/ . Online it is served by GitHub Pages (Settings â†’ Pages â†’ Deploy from branch â†’ main, / root) at https://peace-pilgrim.moop.earth/map/ (custom domain: a CNAME record `peace-pilgrim` â†’ `stephenjameskranz.github.io` at Namecheap, plus the `CNAME` file in this repo; keep that file). The root `index.html` redirects to the map. The build plan is in `docs/map-plan.md`.
 
 ## Close reading (in progress)
 
 The clippings are being re-read year by year for her status over time (miles, shoes, clothing, money, health, hosts):
 
-- `notes/clippings-<years>.md`: detailed notes in our own words, one entry per clipping, with a status summary at the end. 1952–1953 is done.
+- `notes/clippings-<years>.md`: detailed notes in our own words, one entry per clipping, with a status summary at the end. 1952â€“1953 is done.
 - `data/status_obs.csv`: one row per figure (source_id, obs_date, date_basis, place, metric, value, unit, qualifier, context), ready to chart.
 - `transcripts/`: verbatim text of each clipping, for our own analysis only. It is **gitignored** because the articles are copyrighted, so it exists only on the computer where it was made. Copy it across by hand if you need it elsewhere.
 

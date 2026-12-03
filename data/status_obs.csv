@@ -180,3 +180,233 @@ source_id,obs_date,date_basis,place,metric,value,unit,qualifier,context
 068,1953-12-20,Estimated (last week; after Dec 17),New York NY,miles_total,5000,miles,stated,Just completed
 068,1953-12-20,Estimated,New York NY,clothing,blue jeans; blue sneakers; lettered blue shirt,,stated,
 068,1953-12-20,Estimated,New York NY,work_policy,only salaried jobs below the income-tax threshold,,stated,
+070,1953-12-15,Stated (last days before Dec 17),Princeton NJ,shelter,locked 13 hours in an icy gas station rest room,,stated (her letter),
+070,1953-12-16,Stated (last days),Newark NJ,shoe_repair,sixth pair came apart; repaired with airplane tape,,stated (her letter),
+070,1953-12-17,Stated in article,New York NY,completion_date,1953-12-17,,stated,Completed 5000-mile trek
+072,1954-02-27,Stated (recent meeting),Horsham PA,walking_days_total,200,days,stated (a good 200 days),5000 miles in about 200 walking days = 25/day
+073,1954-12-06,Newsletter date,,miles_goal,5000,miles,plan,Second pilgrimage: at least 100 miles in each state from Jan 1 1955
+073,1954-12-06,Newsletter date,,start_date,1955-01-01,,plan,Begin in California
+074,1955-01-01,Publication date,Pasadena CA,miles_goal,10000,miles,plan (cumulative),Tunic back: Walking 10000 Miles for World Disarmament
+074,1955-01-01,Publication date,Pasadena CA,possessions,clothes; light jacket; folding toothbrush; comb; notebook and pencil,,stated,
+074,1955-01-01,Publication date,Pasadena CA,hair,white,,description,White-haired woman
+074,1955-01-01,Publication date,Pasadena CA,tunic_text,front PEACE PILGRIM; back WALKING 10000 MILES FOR WORLD DISARMAMENT,,photo,
+075,1955-01-08,Publication date,Los Angeles CA,shoes_worn_out,7,pairs,stated,Cumulative through the first pilgrimage
+075,1955-01-08,Publication date,Los Angeles CA,travel_method,walks at least 100 miles in each state and hitchhikes between them,,stated,
+075,1955-01-08,Publication date,Los Angeles CA,possessions,comb; folding toothbrush,,stated,
+075,1955-01-08,Publication date,Los Angeles CA,longest_fast_ever,45,days,stated,A 45-day fast after her conversion night (before the pilgrimage)
+075,1955-01-08,Publication date,Los Angeles CA,canada_refused,1953 (not self-supporting),,stated,Tried to enter Canada in 1953 and was turned back
+075,1955-01-08,Publication date,Los Angeles CA,age_stated,50+,years,stated (born 50 or more years ago),
+075,1955-01-08,Publication date,Los Angeles CA,quaker_work_years,15,years,stated,Worked for the Friends 15 years mostly office work
+076,1955-01-10,Stated (Monday),San Francisco CA,money_on_hand,0,dollars,stated,Paid a dime at the Golden Gate turnstile and had no money left
+076,1955-01-11,Stated (yesterday),Vallejo CA,leg_miles,100,miles,stated,San Francisco to Sacramento state-capital leg
+076,1955-01-11,Stated,Vallejo CA,possessions,toothbrush; comb; no food; no knapsack,,stated,
+076,1955-01-11,Stated,Vallejo CA,clothing,navy blue slacks; shirt; lettered jerkin,,stated,
+076,1955-01-10,Stated (Monday night),Ignacio CA,shelter,night in Ignacio,,stated,
+077,1955-01-13,Stated (yesterday),Sacramento CA,weight,115,pounds,stated,
+077,1955-01-13,Stated,Sacramento CA,age_judged,early 50s,years,reporter's estimate,
+077,1955-01-13,Stated,Sacramento CA,leg_miles,100,miles,stated,California leg complete (San Francisco to Sacramento in 3.5 days)
+077,1955-01-13,Stated,Sacramento CA,capitals_reached,1,of 48,derived,Sacramento; Phoenix to be the second
+077,1955-01-13,Stated,Sacramento CA,meals_offered_per_day,5,meals,stated (up to),
+077,1955-01-13,Stated,Sacramento CA,possessions,folding toothbrush,,stated,
+077,1955-01-13,Stated,Sacramento CA,clothing,blue slacks; shirt; jacket,,stated,
+077,1955-01-13,Stated,Sacramento CA,health,never suffered illness,,stated,
+077,1955-01-11,Stated (second night),Cordelia-Fairfield CA,shelter,slept in a restaurant,,stated,
+077,1955-01-12,Stated (Wednesday night),Davis CA,shelter,in a car beside an all-night gas station,,stated,
+093,1955-03-12,Estimated (a Saturday; before Mexico),Austin TX,shoes_current_pair,8,pair number,stated,Walked into Austin on her eighth pair of canvas shoes
+093,1955-03-12,Estimated,Austin TX,leg_miles,104,miles,stated,Waco city hall to Austin in 3.5 days
+093,1955-03-12,Estimated,Austin TX,capitals_reached,4,of 48,derived,CA AZ NM done; Texas leg ending
+093,1955-03-12,Estimated,Austin TX,weight,115,pounds,stated,
+093,1955-03-12,Estimated,Austin TX,hair,silver,,description,
+093,1955-03-12,Estimated,Austin TX,possessions,folding toothbrush; comb; correspondence; copies of message,,stated,
+093,1955-03-12,Estimated,Austin TX,clothing,blue tunic and slacks,,stated,
+093,1955-03-12,Estimated,Austin TX,dedicated_to_service_years,17,years,stated,
+079,1955-04-25,Stated (Monday),Denver CO,miles_walked_since_jan,800,miles,stated,Walked since leaving San Francisco in January
+079,1955-04-25,Stated,Denver CO,shoes_worn_out,8,pairs,stated,
+079,1955-04-25,Stated,Denver CO,weight,115,pounds,stated,
+079,1955-04-25,Stated,Denver CO,clothing,navy blue slacks; shirt; sweater,,stated,
+079,1955-04-25,Stated,Denver CO,possessions,toothbrush; comb; copies of message,,stated,
+079,1955-04-25,Stated,Denver CO,longest_fast_ever,45,days,stated,45 days in North Carolina; water only after day 3
+079,1955-02-15,Stated (earlier in trip),Tucson AZ,shelter,front seat of a fire engine,,stated,
+094,1955-06-03,Estimated (arrived Thursday; early June),Missoula MT,miles_total,6200,miles,stated,Cumulative since 1953
+094,1955-06-03,Estimated,Missoula MT,states_1953,18,states,stated,1953 walk visited 18 states
+094,1955-06-03,Estimated,Missoula MT,longest_fast,about 36 (one morning to the following night),hours,stated,On this trip
+094,1955-06-03,Estimated,Missoula MT,host,Dr. Deane Ferm (510 McLeod Ave.),,stated,
+078,1955-07-11,Estimated (Monday; before Mitchell),Pierre SD,legs_completed,14 states and Mexico,,stated,
+078,1955-07-11,Estimated,Pierre SD,miles_walked_since_jan,1500,miles,stated,Second-pilgrimage legs
+078,1955-07-11,Estimated,Pierre SD,miles_remaining,3700,miles,stated,
+078,1955-07-11,Estimated,Pierre SD,miles_total,6300,miles,derived (10000 - 3700),
+078,1955-07-11,Estimated,Pierre SD,shoe_pair_miles,1300,miles,stated,Current pair had carried her over 1300 miles
+078,1955-07-11,Estimated,Pierre SD,shoes_gift,new pair from a Pierre woman,,stated,
+078,1955-07-11,Estimated,Pierre SD,miles_per_day_max,50,miles in 24 h,stated,
+078,1955-07-11,Estimated,Pierre SD,possessions,only what fits in sleeveless-jacket pockets; no canteen,,stated,
+080,1955-07-26,Estimated (Tuesday; masthead Wed Jul 2x),Mitchell SD,miles_total,6500,miles,stated,
+080,1955-07-26,Estimated,Mitchell SD,shoes_worn_out,9,pairs,stated,Ninth pair worn out during 1955
+080,1955-07-26,Estimated,Mitchell SD,age_judged,about 50,years,reporter's estimate,
+080,1955-07-26,Estimated,Mitchell SD,message_supply,printed by friends and forwarded to each capital,,stated,
+081,1955-08-18,Stated (Thursday),Milwaukee WI,miles_total,6625,miles,stated (her words),
+081,1955-08-18,Stated,Milwaukee WI,age_judged,about 48,years,reporter's estimate,
+081,1955-08-18,Stated,Milwaukee WI,clothing,blue slacks; slipover jacket with pockets,,stated,
+081,1955-08-18,Stated,Milwaukee WI,money_on_hand,a few cents,,stated,
+081,1955-08-18,Stated,Milwaukee WI,miles_per_day,25-50,miles/day,stated,
+081,1955-08-18,Stated,Milwaukee WI,glasses,wears glasses,,photo,First photo with glasses
+082,1955-08-18,Stated,Milwaukee WI,jail_hours,24,hours,stated,After an FBI investigation
+083,1955-08-23,Stated (Tuesday),Waukesha WI,miles_per_day,20,miles/day,stated,When actually on the road
+083,1955-08-23,Stated,Waukesha WI,speaking_days_per_fortnight,10,days,stated,About 10 days of every two weeks addressing groups
+083,1955-08-23,Stated,Waukesha WI,miles_first_journey,6500,miles,stated (conflicts with 5000),First journey 1953-1954
+083,1955-08-23,Stated,Waukesha WI,possessions,clothes; copies of message; petitions,,stated,
+083,1954-06-29,Stated (in 1954; ended with Eisenhower-Churchill talks),North Carolina,fast_days,45,days,stated,45-day prayer fast in 1954 (place from 079)
+083,1955-08-23,Stated,Waukesha WI,tunic_text,Walking 10000 miles for World Disarmament,,stated,
+084,1955-09-30,Publication date (this week),Ames IA,miles_total,6900,miles,stated,
+084,1955-09-30,Publication date,Ames IA,miles_per_day,25,miles/day,stated avg,
+084,1955-09-30,Publication date,Ames IA,host,Rev. G. S. Nichols,,stated,
+085,1955-10-13,Publication date (arrived at Capitol),Lincoln NE,miles_total,7000,miles,stated,
+085,1955-10-13,Publication date,Lincoln NE,nights_outdoors_in_state,2,nights,stated,Nebraska
+085,1955-10-13,Publication date,Lincoln NE,meals_per_day,3+,meals,stated,In Nebraska
+085,1955-10-13,Publication date,Lincoln NE,shoe_pair_life,under 1000,miles,stated,A pair of canvas rubber-soled shoes won't last 1000 miles
+085,1955-10-13,Publication date,Lincoln NE,clothing,blue slacks and tunic,,stated,
+280,1955-10-18,Stated (Tuesday),Hutchinson KS,changes_of_clothes,0,,stated,Washes what she wears and puts it on to dry
+280,1955-10-18,Stated,Hutchinson KS,possessions,comb; toothbrush; copies of message; unanswered correspondence (in tunic pockets),,stated,
+280,1955-10-18,Stated,Hutchinson KS,shoes_worn_out,8,pairs,stated (crepe-soled),
+280,1955-10-18,Stated,Hutchinson KS,miles_1954,negligible,,stated,Walked so little in 1954 she doesn't count it
+280,1955-10-18,Stated,Hutchinson KS,children,none,,stated,Some relatives but no children
+280,1955-10-18,Stated,Hutchinson KS,money_policy,never accepts money for talks,,stated,
+280,1955-10-18,Stated,Hutchinson KS,ride,truck driver and his son,,stated,Rode into Hutchinson
+088,1955-11-01,Stated (yesterday),Kansas City MO,miles_total,7100,miles,stated,
+088,1955-11-01,Stated,Kansas City MO,clothing,blue slacks; blouse; lettered tunic,,stated,
+086,1955-11-08,Stated (yesterday),Jefferson City MO,miles_total,7200,miles,stated,In less than two years
+086,1955-11-08,Stated,Jefferson City MO,miles_that_day,25,miles,stated,California MO to Jefferson City 9 am to 6 pm
+086,1955-11-08,Stated,Jefferson City MO,leg_miles,200,miles,stated (doubtful; usually 100),Missouri leg
+086,1955-11-06,Stated (Sunday),Syracuse MO,shelter,slept on a pool table,,stated,
+086,1955-11-08,Stated,Jefferson City MO,host,Mr. and Mrs. James Keefe,,stated,
+086,1955-11-08,Stated,Jefferson City MO,clothing,blue jersey (lettered); blue slacks,,stated,
+087,1955-11-12,Estimated (this weekend),Springfield MO,host,the Gary Adamsons (1349 Washington),,stated,
+089,1955-11-27,Stated (early last night),North Little Rock AR,miles_total,7300,miles,stated,
+089,1955-11-27,Stated,North Little Rock AR,miles_per_day,25-50,miles/day,stated,
+089,1955-11-27,Stated,North Little Rock AR,clothing,tight-fitting blue walking suit,,stated,
+089,1955-11-27,Stated,North Little Rock AR,possessions,only the clothing she wears,,stated,
+089,1955-11-23,Stated (Wednesday night),Clarksville AR,shelter,sitting in a chair with her head on a table,,stated,
+089,1955-11-24,Stated (Thursday night),Russellville AR,shelter,cement floor of the courthouse,,stated,
+089,1955-11-25,Stated (Friday),Morrilton AR,shelter,parked car,,stated,
+089,1955-11-26,Stated (Saturday),Conway AR,shelter,a home,,stated,
+089,1955-11-27,Stated,North Little Rock AR,host,Dr. and Mrs. Johan Eliot (204 East C Street),,stated,
+090,1955-12-05,Newsletter date,,end_date_expected,1956-12-25,,plan,Second pilgrimage to finish about Christmas 1956
+091,1955-12-20,Publication date (left today),Norman OK,miles_total,7400,miles,stated,
+091,1955-12-20,Publication date,Norman OK,possessions,comb; toothbrush; unanswered mail (in pockets),,stated,
+092,1955-12-20,Publication date,Norman OK,miles_total,7400,miles,stated,
+092,1955-12-20,Publication date,Norman OK,miles_second_pilgrimage,2400,miles,stated,
+092,1955-12-20,Publication date,Norman OK,states_second_pilgrimage,23 states and Mexico,,stated,
+092,1955-12-20,Publication date,Norman OK,shoes_worn_out,9,pairs,stated,Blue camel foam-rubber-soled shoes
+092,1955-12-20,Publication date,Norman OK,miles_per_day,25,miles/day,stated avg,
+092,1955-12-20,Publication date,Norman OK,miles_per_day_max,50,miles/day,stated,
+092,1955-12-20,Publication date,Norman OK,clothing,navy blue uniform: slacks and tunic,,stated,
+092,1955-12-19,Stated (last night),Norman OK,host,Dr. and Mrs. Henry S. Robinson (1027 Berry Road),,stated,
+095,1956-01-07,Publication Jan 8 (left Saturday morning),Natchez MS,miles_total,7500,miles,stated,
+095,1956-01-07,Publication,Natchez MS,states_count,25,state number,stated,Mississippi is the 25th state
+095,1956-01-07,Publication,Natchez MS,days_per_state,14,days,stated,Spends two weeks in each state
+095,1956-01-07,Publication,Natchez MS,clothing,all blue: shirt; trousers; shoes; socks,,stated,
+095,1956-01-07,Publication,Natchez MS,money,penniless,,stated,
+095,1956-01-06,Stated (Friday night),Natchez MS,shelter,hotel lobby,,stated (097),
+097,1956-01-10,Stated (last night),Jackson MS,miles_total,7500,miles,stated,
+097,1956-01-10,Stated,Jackson MS,capitals_reached,25,of 48,stated,Jackson the 25th state capital
+097,1956-01-10,Stated,Jackson MS,leg_days,4,days,stated,Natchez to Jackson via Vicksburg
+097,1956-01-10,Stated,Jackson MS,wardrobe,blue costume is her entire wardrobe,,stated,
+097,1956-01-10,Stated,Jackson MS,food,grocery stores; homes; restaurants; roadside pecans,,stated,
+097,1953-07-27,Stated (read Korean truce on teletype),Illinois,location_on_date,an Illinois newspaper office,,stated,Day of the Korean armistice
+096,1956-01-11,Stated (Wednesday),Jackson MS,shoes_worn_out,9,pairs,stated,Canvas-top crepe-sole
+096,1956-01-11,Stated,Jackson MS,shoes_current_pair,10,pair number,stated,
+096,1956-01-11,Stated,Jackson MS,shoe_pair_miles,300,miles,stated,About 300 miles on the 10th pair so far
+098,1956-01-24,Stated (last night),Montgomery AL,miles_total,7700,miles,stated,
+098,1956-01-24,Stated,Montgomery AL,miles_per_day_max,50,miles/day,stated,
+098,1956-01-24,Stated,Montgomery AL,longest_fast,36,hours,stated,
+098,1956-01-24,Stated,Montgomery AL,dedicated_to_service_years,18,years,stated,
+098,1956-01-24,Stated,Montgomery AL,host,architect C. H. Lancaster Jr. (115 S. McDonough St.),,stated,
+098,1956-01-24,Stated,Montgomery AL,possessions,only the uniform she designed,,stated,
+099,1956-02-10,Stated (Friday night),Nashville TN,miles_total,7800,miles,stated,
+099,1956-02-11,Stated,Nashville TN,shoes_worn_out,10,pairs,stated,Rubber-soled canvas
+099,1956-02-11,Stated,Nashville TN,possessions,clothes; pad and pencil,,stated,
+099,1956-02-11,Stated,Nashville TN,health,not sick since journeys began,,stated,
+099,1956-02-11,Stated,Nashville TN,hair,grey-blonde,,description,
+100,1956-03-01,Stated (late yesterday),Owensboro KY,miles_total_claimed,10000+,miles,stated (actually walked more than 10000),
+100,1956-03-01,Stated,Owensboro KY,miles_tabulated,7900,miles,stated,Since she began tabulating two years ago
+100,1956-03-01,Stated,Owensboro KY,longest_fast,4 meals,,stated,Longest skip on this trip
+100,1956-02-26,Stated (last Sunday),Owensboro KY,meals_that_day,1,meals,stated,
+100,1956-03-01,Stated,Owensboro KY,clothing,dark blue windbreaker; navy slacks; sneakers,,stated,
+100,1956-03-01,Stated,Owensboro KY,dedicated_to_service_years,18,years,stated,
+100,1956-03-01,Stated,Owensboro KY,end_date_expected,1957-03,,plan,Another year; Canada; finish in Florida
+102,1956-03-24,Estimated (yesterday; two-day visit; late March),Indianapolis IN,miles_total,8000+,miles,stated (more than),
+102,1956-03-24,Estimated,Indianapolis IN,states_count,29,state number,stated,Indiana the 29th state
+102,1956-03-24,Estimated,Indianapolis IN,shoes_current_pair,11,pair number,stated,Canvas rubber-soled
+102,1956-03-24,Estimated,Indianapolis IN,possessions,walking attire; comb; toothbrush,,stated,
+102,1956-03-24,Estimated,Indianapolis IN,dedicated_to_service_years,18,years,stated,
+101,1956-04-16,Publication date (today),Columbus OH,miles_total,8200,miles,stated,
+101,1956-04-16,Publication,Columbus OH,capitals_reached,32,incl. Mexico City,stated,Columbus the 32nd capital
+101,1956-04-16,Publication,Columbus OH,states_count,31,state number,stated,Ohio the 31st state
+101,1956-04-16,Publication,Columbus OH,shoes_current_pair,11,pair number,stated,
+101,1956-04-16,Publication,Columbus OH,health,perfect; not even a cold,,stated,
+101,1956-04-16,Publication,Columbus OH,leg_route,Cincinnati - Dayton - Springfield - Columbus,,stated,Ohio 100 miles
+103,1956-05-09,Stated (last night),Philadelphia PA,miles_total,8400,miles,stated,
+103,1956-05-09,Stated,Philadelphia PA,miles_remaining,600,miles,stated (implies 9000 goal),
+103,1956-05-09,Stated,Philadelphia PA,clothing,navy blue costume; slacks; sneakers,,stated,
+103,1956-05-09,Stated,Philadelphia PA,host,Miss Bertha Faust (709 N. 8th St.),,stated,
+104,1956-06-09,Stated (Saturday),Ottawa ON Canada,miles_total,8600,miles,stated,
+104,1956-06-09,Stated,Ottawa ON Canada,shoes_worn_out,11,pairs,stated,
+104,1956-06-09,Stated,Ottawa ON Canada,leg_miles,100,miles,stated,Kingston to Ottawa on foot (248-mile trip from Toronto)
+104,1956-06-09,Stated,Ottawa ON Canada,longest_fast,4 meals,,stated,Never more than four in a row; none skipped in Canada
+104,1956-06-09,Stated,Ottawa ON Canada,newsletter_recipients,10000,people,stated,Newsletter about every six months
+104,1956-06-09,Stated,Ottawa ON Canada,clothing,navy blue tunic with numerous pockets,,stated,
+104,1956-06-09,Stated,Ottawa ON Canada,canada_entry,entered at Niagara Falls,,stated,
+105,1956-07-09,Stated (Monday),Augusta ME,miles_total,8900,miles,stated,
+105,1956-07-09,Stated,Augusta ME,states_count,37,state number,stated,Maine the 37th state with 100 miles walked
+105,1956-07-09,Stated,Augusta ME,shoe_condition,thick rubber soles worn through; inner-tube insoles,,stated,
+105,1956-07-09,Stated,Augusta ME,walking_speed,4,miles/hour,stated,
+105,1956-07-09,Stated,Augusta ME,miles_per_day,25 (min) to 50,miles/day,stated,
+105,1956-07-09,Stated,Augusta ME,nights_outdoors_in_state,1,nights,stated,Maine
+105,1956-07-09,Stated,Augusta ME,longest_fast,4 meals,,stated,
+105,1956-07-09,Stated,Augusta ME,clothing,navy tunic; navy slacks; blue kerchief,,stated,
+105,1956-07-09,Stated,Augusta ME,glasses,wears glasses,,photo,
+106,1956-07-29,Stated (yesterday),Boston MA,miles_total,8900,miles,stated,
+106,1956-07-29,Stated,Boston MA,states_count,37,states,stated,
+107,1956-08-02,Estimated (between Boston Jul 29 and Bridgeport Aug 14),Mt. Greylock MA,miles_second_pilgrimage,3900,miles,stated,
+107,1956-08-02,Estimated,Mt. Greylock MA,states_count,37,states,stated,Plus Mexico and Canada
+107,1956-08-02,Estimated,Mt. Greylock MA,shoes_worn_out,12,pairs,stated,People give her new ones as they wear out
+107,1956-08-02,Estimated,Mt. Greylock MA,petition_signatures,about 10000 each,signatures,stated,Petitions presented to Eisenhower and the UN Disarmament Commission
+107,1956-08-02,Estimated,Mt. Greylock MA,clothing,blue slacks; blue blouse; lettered jumper; stout-soled blue canvas shoes,,stated,
+107,1956-08-01,Estimated (last night),Williamstown MA,host,Rev. and Mrs. Newell Davis (First Methodist),,stated,
+108,1956-08-15,Publication date (today),Bridgeport CT,miles_total,9100,miles,stated,
+108,1956-08-15,Publication,Bridgeport CT,states_remaining,9,states,stated,All but nine states
+108,1956-08-15,Publication,Bridgeport CT,tunics_total,5,,stated,This is the fifth of the blue jerkins
+108,1956-08-15,Publication,Bridgeport CT,shoes_worn_out,12,pairs,stated,
+108,1956-08-15,Publication,Bridgeport CT,possessions,sweater; scarf; road maps; printed messages (in hem pockets),,stated,
+108,1956-08-15,Publication,Bridgeport CT,clothing,blue slacks; long-sleeved blue sport shirt; sleeveless light blue tunic (her design),,stated,
+108,1956-08-14,Stated (last night),Bridgeport CT,host,Mr. and Mrs. Donald A. Gaines (42 Bancroft Ave.),,stated,
+109,1956-08-21,Stated (last night),Waterbury CT,places_visited,41 of 50,,stated,
+109,1956-08-21,Stated,Waterbury CT,states_count,40,states,stated,States with 100-mile treks so far
+109,1956-08-21,Stated,Waterbury CT,miles_remaining,800,miles,stated (at Hartford),
+109,1956-08-21,Stated,Waterbury CT,miles_total,9200,miles,derived (10000 - 800),
+109,1956-08-21,Stated,Waterbury CT,shoe_pair_life,about 1000,miles,stated,Sometimes less
+109,1956-08-21,Stated,Waterbury CT,shoes_worn_out,about 12,pairs,stated,
+109,1956-08-21,Stated,Waterbury CT,mileage_method,road-map distances between towns (pedometers inaccurate),,stated,
+109,1956-08-21,Stated,Waterbury CT,companion_record,33,miles,stated,Skeptical walking-club member kept up for 33 miles
+109,1956-08-21,Stated,Waterbury CT,governors_known,20+,governors,stated,At least half the 40 states
+109,1956-08-21,Stated,Waterbury CT,health,not even a headache,,stated,
+109,1956-08-21,Stated,Waterbury CT,food_wild,blueberries; apples; peaches (Connecticut),,stated,
+110,1956-09-08,Stated (yesterday),Mount Holly NJ,miles_total,9250,miles,stated,
+110,1956-09-08,Stated,Mount Holly NJ,possessions,comb; toothbrush; pencils; papers (in an apron tied at the waist),,stated,
+110,1956-09-07,Stated (Friday night),Princeton NJ,host,Dr. and Mrs. Thomas Harvey,,stated,
+110,1956-09-08,Stated,Mount Holly NJ,miles_1954,not counted (walked many),,stated,
+111,1956-11-12,Publication date (today),Durham NC,miles_total,9675,miles,stated,Highway miles only; not counting miles within municipalities
+111,1956-11-12,Publication,Durham NC,weight,115,pounds,stated,
+111,1956-11-12,Publication,Durham NC,shoes_current_pair,12,pair number,stated,
+111,1956-11-12,Publication,Durham NC,states_remaining,3,states,stated,South Carolina; Georgia; Florida
+111,1956-11-12,Publication,Durham NC,possessions,toothbrush; comb; copies of message; newspaper clippings; pencil,,stated,
+111,1956-11-12,Publication,Durham NC,income,none,,stated,
+111,1956-11-12,Publication,Durham NC,mileage_method,highway miles only,,stated,
+111,1956-11-11,Stated (last night),Durham NC,shelter,parked car (garage man's invitation),,stated,
+112,1956-11-12,Publication,Durham NC,shoes_worn_out,11,pairs,stated (caption),
+112,1956-11-12,Publication,Durham NC,glasses,wears glasses,,photo,
+113,1956-12-03,Stated (yesterday),Augusta GA,miles_total,9800,miles,stated,
+114,1956-12-23,Publication date,St. Petersburg FL,miles_total,10000,miles,stated,Second pilgrimage completed
+114,1956-12-23,Publication,St. Petersburg FL,states_count,48 + Mexico + Canada,,stated,Every state
+114,1956-12-23,Publication,St. Petersburg FL,shoes_worn_out,24,pairs,stated (doubtful; others say 11-12),
+114,1956-12-23,Publication,St. Petersburg FL,possessions,toothbrush; comb; pencil; newspaper clippings,,stated,
+114,1956-12-23,Publication,St. Petersburg FL,glasses,wears glasses,,photo,
