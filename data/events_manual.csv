@@ -33,7 +33,7 @@ date_start,date_end,date_basis,city,state_province,country,lat,lon,certainty,evi
 1953-03-08,1953-03-20,Estimated (letters sent from there),Deming,NM,USA,,,Known place / approx. date,Newsletter report and local paper,Wrote letters from Deming; met a Batona Hiking Club member who walked with her to El Paso,027;032,
 1953-03-15,1953-03-29,Estimated (arrived on a Sunday),El Paso,TX,USA,,,Known place / approx. date,Reported in local paper,Arrived on a Sunday with 1000 miles walked; four days in El Paso,032;033,Most likely Sunday March 22 (fits 18-20 days walking to Abilene by April 17).
 1964-01-01,1981-06-30,Estimated (tunic says 25000 miles completed),Lee's Summit,MO,USA,,,Known place / approx. date,Newsletter report,Walked through and spoke to students at Unity School,028,Index dates this 1950s; the 25000-mile tunic places it in 1964 or later.
-1953-11-01,1953-11-30,Estimated (route order),Cumberland,MD,USA,,,Probable,Reported in local paper,Walked through; interviewed by a local radio station,031,State not named in the clipping.
+1953-11-01,1953-11-06,Estimated (route order),Cumberland,MD,USA,,,Probable,Reported in local paper,Walked through; interviewed by a local radio station,031,"State not named in the clipping. Window narrowed (data review item 4): Cumberland lies between Pittsburgh (left about Nov 5) and Washington, so early November 1953."
 1953-04-16,1953-04-17,Stated in article (weekday),Abilene,TX,USA,,,Known,Reported in local paper,Walked into town late Thursday afternoon; 58 walking days so far,034,
 1953-06-14,1953-06-14,Stated in article (weekday),Wellington,KS,USA,,,Known,Reported in local paper,Sunday: slept under a tree near Wellington then walked on to Wichita in the cool of evening and early morning,037,
 1953-06-15,1953-06-16,Stated in article,Wichita,KS,USA,,,Known,Reported in local paper,In Wichita Tuesday contacting local peace people; 2100 miles walked,037,
@@ -118,13 +118,13 @@ date_start,date_end,date_basis,city,state_province,country,lat,lon,certainty,evi
 1955-12-19,1955-12-19,Stated in article (yesterday),Oklahoma City,OK,USA,,,Known,Reported in local paper,In Oklahoma City (state capital),092,
 1955-12-19,1955-12-20,Stated in article,Norman,OK,USA,,,Known,Reported in local paper,Night with the Robinsons; talk at the University of Oklahoma; left about 1 pm Tuesday for Louisiana,091;092,
 1955-12-25,1955-12-25,Stated in article (plan),Shreveport,LA,USA,,,Probable,Reported plan,Christmas Day with a friend she met in Kansas,092,
-1955-06-01,1955-06-20,Estimated (mileage),Tacoma,WA,USA,,,Known place / approx. date,Reported in local paper,Accepted rides from Tacoma to Missoula,094,
+1955-05-28,1955-06-01,Estimated (before Missoula),Tacoma,WA,USA,,,Known place / approx. date,Reported in local paper,Accepted rides from Tacoma to Missoula,094,"Window narrowed (data review item 7): she rode from Tacoma to Missoula, arriving Thursday June 2, before the Helena walk."
 1955-06-02,1955-06-06,Stated in article (Thursday to Monday),Missoula,MT,USA,,,Known place / approx. date,Reported in local paper,Arrived Thursday; spoke at the State University and at Dr. Deane Ferm's home; left Monday for Helena,094,Month estimated from mileage (6200).
 1955-06-06,1955-06-13,Stated in article (plan: Monday to Thursday),Helena,MT,USA,,,Probable,Reported plan,Walk from Missoula to the Montana capital,094,
 1955-06-10,1955-06-20,Stated in article (plan),Bozeman,MT,USA,,,Probable,Reported plan,Planned to see Dr. Harvey F. Baty,094,
 1956-01-06,1956-01-07,Stated in article,Natchez,MS,USA,,,Known,Reported in local paper,Arrived Friday night; stayed in a hotel lobby; left Saturday morning,095;097,
-1956-01-07,1956-01-07,Stated in article (plan),Vicksburg,MS,USA,,,Known,Reported in local paper,Night in a hotel lobby,095;097,
-1956-01-08,1956-01-08,Derived from article,Port Gibson,MS,USA,,,Known,Reported in local paper,Night in a private home,097,Order of nights in 097 is loose; Port Gibson is between Natchez and Vicksburg.
+1956-01-08,1956-01-08,Derived from article (route order),Vicksburg,MS,USA,,,Known place / approx. date,Reported in local paper,Night in a hotel lobby,095;097,"Natchez Times (Jan 8) gave Vicksburg on Jan 7 only as a plan. The State Times (097) lists nights at Natchez, Vicksburg, Port Gibson, near Edwards and Jackson over four days; by geography the order is Natchez (Fri 6), Port Gibson (Sat 7), Vicksburg (Sun 8), Edwards (Mon 9), Jackson (Tue 10)."
+1956-01-07,1956-01-07,Derived from article (route order),Port Gibson,MS,USA,,,Known place / approx. date,Reported in local paper,Night in a private home,097,Port Gibson is between Natchez and Vicksburg on US 61; the first night out of Natchez.
 1956-01-09,1956-01-09,Derived from article,Edwards,MS,USA,,,Known,Reported in local paper,Night in a home near Edwards,097,
 1956-01-10,1956-01-14,Stated in article,Jackson,MS,USA,,,Known,Reported in local paper,Walked in after dark Tuesday; visitor in the capital Wednesday; staying over the weekend,096;097,
 1956-01-15,1956-01-22,Stated in article (plan),Hattiesburg / Gulfport,MS,USA,,,Probable,Reported plan,Planned visits before leaving Mississippi,095;096,

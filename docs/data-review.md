@@ -50,6 +50,12 @@ The clippings themselves explain these, so they stay as they are:
 
 - **Florida walk, Pensacola → Gainesville (E0194, E0195, [clipping 124](https://www.peacepilgrim.org/s/PPclip_1957GainesvilleFL-w-photo.pdf)).** Narrowed from Oct 1957–June 1958 to **Nov 1957–Mar 1958** using the mileage. The clipping reports 11,350 miles with all provinces done, and she was at about 11,000 in late August 1957. Pensacola to Gainesville is about 350 miles. *Still unverified:* check the clipping for a masthead date, or the Gainesville Sun archive. On the map, the Canada button now ends October 31, 1957, so the Florida walk falls under the 3rd pilgrimage.
 
+- **Applied after the 1952–60 close reading:**
+  - **Cumberland, MD** (E0050) narrowed to Nov 1–6, 1953 (item 4).
+  - **Tacoma, WA** (E0089) narrowed to May 28 – Jun 1, 1955 (item 7). The Missoula clipping says she rode Tacoma → Missoula, arriving Thu Jun 2.
+  - **Mississippi, January 1956** (item 5): the nights reordered by geography. Port Gibson is now Sat Jan 7 and Vicksburg Sun Jan 8, both marked approximate. This removes the 101-km-in-a-day flag.
+  - **Not yet applied:** Alice TX, Yankton SD and Stamps AR. Those years haven't been re-read yet.
+
 ## Patterns worth knowing
 
 - **Most false alarms come from wide date windows.** When two events' windows overlap, the map orders them by the middle date, which can be a guess. Narrowing estimated windows (items 4, 7 and 9) is the cheapest way to clean up the path.

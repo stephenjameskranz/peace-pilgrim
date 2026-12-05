@@ -82,9 +82,59 @@
       </div>
       ${p.activity ? `<p class="pp-activity">${esc(p.activity)}</p>` : ''}
       ${p.notes ? `<p class="pp-note">${esc(p.notes)}</p>` : ''}
+      ${statusHtml(p)}
       <div class="pp-sources-h">Sources (${(p.sources || []).length})</div>
       <ul class="pp-sources">${sources}</ul>
       <div class="pp-geo">${esc(p.event_id)} · map point: ${esc(p.geo_level)}</div>`;
+  }
+
+  // ---------- her status at the time: miles walked and shoes worn out, as reported in clippings ----------
+  let STATUS = { miles: [], shoes: [] };
+  const DAY = 86400000;
+  const midOf = p => (Date.parse(p.date_start) + Date.parse(p.date_end || p.date_start)) / 2;
+  const fmtDay = d => { const s = parse(d); return `${MONTHS[s.m - 1]} ${s.d}, ${s.y}`; };
+  const num = n => n.toLocaleString('en-US');
+  // estimated dates (undated clippings) show as month and year only
+  const fmtObs = o => { if (!o.est) return fmtDay(o.d); const s = parse(o.d); return `about ${MONTHS[s.m - 1]} ${s.y}`; };
+  const ref = o => o.url
+    ? `<a href="${esc(o.url)}" target="_blank" rel="noopener" aria-label="clipping ${esc(o.src)}, ${esc(fmtObs(o))} (opens scan in a new tab)">${esc(fmtObs(o))}</a>`
+    : esc(fmtObs(o));
+  function nearest(list, t, maxDays) {
+    let best = null, bestGap = Infinity;
+    for (const o of list) { const g = Math.abs(Date.parse(o.d) - t); if (g < bestGap) { best = o; bestGap = g; } }
+    return best && bestGap <= maxDays * DAY ? best : null;
+  }
+  // a figure from this event's own clipping wins; otherwise the nearest report in time
+  const ownIds = p => new Set((p.sources || []).map(s => s.id));
+  const fromOwn = (list, ids) => list.find(o => ids.has(o.src));
+  function milesLine(t, ids) {
+    const L = STATUS.miles;
+    if (!L.length) return '';
+    const close = fromOwn(L, ids) || nearest(L, t, 21);
+    if (close) return `${close.plus ? 'More than ' : 'About '}${num(close.v)} miles <span class="pp-status-ref">(reported ${ref(close)}, ${esc(close.place)})</span>`;
+    let prev = null, next = null;
+    for (const o of L) { const d = Date.parse(o.d); if (d <= t) prev = o; else if (!next) next = o; }
+    const gap = o => Math.abs(Date.parse(o.d) - t) / DAY;
+    if (prev && next && gap(prev) <= 400 && gap(next) <= 400 && prev.v < next.v)
+      return `Between ${num(prev.v)} and ${num(next.v)} miles <span class="pp-status-ref">(reports of ${ref(prev)} and ${ref(next)})</span>`;
+    if (prev && gap(prev) <= 400) return `More than ${num(prev.v)} miles <span class="pp-status-ref">(reported ${ref(prev)})</span>`;
+    if (next && gap(next) <= 120) return `Under ${num(next.v)} miles <span class="pp-status-ref">(reported ${ref(next)})</span>`;
+    return '';
+  }
+  function shoesLine(t, ids) {
+    const o = fromOwn(STATUS.shoes, ids) || nearest(STATUS.shoes, t, 120);
+    return o ? `Shoes: ${esc(o.text)} <span class="pp-status-ref">(reported ${ref(o)})</span>` : '';
+  }
+  function statusHtml(p) {
+    const t = midOf(p);
+    const ids = ownIds(p);
+    const lines = [milesLine(t, ids), shoesLine(t, ids)].filter(Boolean);
+    if (!lines.length) return '';
+    return `<div class="pp-status">
+        <div class="pp-sources-h">Her status then</div>
+        <ul class="pp-status-list">${lines.map(l => `<li>${l}</li>`).join('')}</ul>
+        <div class="pp-status-note">Counted miles on foot, as she reported them to newspapers. Rides are not counted.</div>
+      </div>`;
   }
 
   function listHtml(group) {
@@ -435,6 +485,10 @@
   });
 
   // ---------- load ----------
+  fetch('../peace-pilgrim-status.json')
+    .then(r => r.ok ? r.json() : null)
+    .then(s => { if (s) STATUS = { miles: s.miles || [], shoes: s.shoes || [] }; })
+    .catch(() => {});
   fetch(DATA_URL)
     .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(data => {

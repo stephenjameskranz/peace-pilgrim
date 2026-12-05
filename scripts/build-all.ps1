@@ -7,3 +7,4 @@ $root = Split-Path $PSScriptRoot -Parent
 & "$PSScriptRoot\assemble.ps1" $root $root
 if ($Geocode) { & "$PSScriptRoot\geocode.ps1" $root; & "$PSScriptRoot\assemble.ps1" $root $root }
 & "$PSScriptRoot\export-geojson.ps1" $root
+& "$PSScriptRoot\export-status.ps1" $root
