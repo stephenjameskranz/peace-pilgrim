@@ -16,7 +16,7 @@ $miles = foreach ($o in $obs | Where-Object { $_.metric -eq 'miles_total' }) {
   $r = New-Ref $o
   $r.v = [int]$num
   $r.plus = ($o.value -match '\+' -or $o.qualifier -match 'more than')
-  $r.approx = ($o.qualifier -match 'derived|almost|nearly|approx')
+  $r.approx = ($o.qualifier -match 'derived|almost|nearly|approx' -or $o.value -match 'almost|nearly')
   $r
 }
 

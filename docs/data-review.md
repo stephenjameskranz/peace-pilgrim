@@ -54,7 +54,8 @@ The clippings themselves explain these, so they stay as they are:
   - **Cumberland, MD** (E0050) narrowed to Nov 1–6, 1953 (item 4).
   - **Tacoma, WA** (E0089) narrowed to May 28 – Jun 1, 1955 (item 7). The Missoula clipping says she rode Tacoma → Missoula, arriving Thu Jun 2.
   - **Mississippi, January 1956** (item 5): the nights reordered by geography. Port Gibson is now Sat Jan 7 and Vicksburg Sun Jan 8, both marked approximate. This removes the 101-km-in-a-day flag.
-  - **Not yet applied:** Alice TX, Yankton SD and Stamps AR. Those years haven't been re-read yet.
+  - **Not yet applied:** Alice TX and Yankton SD. Those years haven't been re-read yet.
+  - **Stamps, AR (item 1) withdrawn:** the 1962 re-reading shows I misread the clipping. It says this visit was her *first* swing through Stamps, so the 1962 date stands. The jump to Fort Wayne was a ride between states.
 
 ## Patterns worth knowing
 
