@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peace Pilgrim · Miles and shoes over time</title>
+<style>
+  :root {
+    --ink: #1b1b1b; --ink-2: #5f5f5f; --ink-3: #6b6b6b;
+    --rule: #e4e4e4; --grid: #eeeeee; --paper: #ffffff; --accent: #2563eb;
+    --font: "Helvetica Neue", Helvetica, Arial, system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: var(--font); color: var(--ink); background: var(--paper); }
+  main { max-width: 980px; margin: 0 auto; padding: 32px 24px 48px; }
+  .eyebrow { margin: 0 0 6px; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
+  h1 { margin: 0 0 8px; font-size: 26px; line-height: 1.2; font-weight: 600; text-wrap: balance; }
+  .lede { margin: 0 0 8px; font-size: 15px; line-height: 1.5; color: var(--ink-2); max-width: 680px; text-wrap: pretty; }
+  .lede a, .back a, td a { color: var(--accent); text-decoration: none; }
+  .lede a:hover, .back a:hover, td a:hover { text-decoration: underline; }
+  section { margin-top: 36px; border-top: 1px solid var(--rule); padding-top: 20px; }
+  h2 { margin: 0 0 4px; font-size: 18px; font-weight: 600; text-wrap: balance; }
+  .sub { margin: 0 0 12px; font-size: 14px; color: var(--ink-2); text-wrap: pretty; }
+  .chart { position: relative; }
+  svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .axis text { font-size: 12px; fill: var(--ink-3); }
+  .grid line { stroke: var(--grid); stroke-width: 1; }
+  .baseline { stroke: #cfcfcf; stroke-width: 1; }
+  .connector { fill: none; stroke: var(--accent); stroke-opacity: .25; stroke-width: 1.5; }
+  .err { stroke: var(--accent); stroke-width: 1.5; stroke-linecap: round; }
+  .err-open { stroke: var(--accent); stroke-width: 1.5; stroke-dasharray: 2 3; stroke-linecap: round; }
+  .dot { fill: var(--accent); stroke: var(--paper); stroke-width: 2; }
+  .dot.est { fill: var(--paper); stroke: var(--accent); stroke-width: 2; }
+  .hit { fill: transparent; cursor: pointer; }
+  .hit:focus { outline: none; }
+  .hit:focus-visible + .focus-ring, .focus-ring.on { stroke: var(--ink); stroke-width: 2; fill: none; }
+  .focus-ring { fill: none; stroke: none; }
+  .annot text { font-size: 12px; fill: var(--ink-2); }
+  .annot line { stroke: #bdbdbd; stroke-width: 1; }
+  .tip {
+    position: absolute; pointer-events: none; background: var(--paper); border: 1px solid var(--rule);
+    box-shadow: 0 2px 10px rgba(0,0,0,.12); padding: 10px 12px; font-size: 13px; line-height: 1.4;
+    max-width: 300px; opacity: 0; transition: opacity .1s; z-index: 2;
+  }
+  .tip.on { opacity: 1; }
+  .tip b { font-weight: 600; }
+  .tip .t-date { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 2px; }
+  .tip ul { margin: 6px 0 0; padding: 0; list-style: none; color: var(--ink-2); }
+  .tip li { padding: 1px 0; }
+  .key { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 10px 0 0; padding: 0; list-style: none; font-size: 13px; color: var(--ink-2); }
+  .key li { display: flex; align-items: center; gap: 8px; }
+  .key svg { width: 26px; height: 18px; flex: none; }
+  details { margin-top: 14px; font-size: 14px; }
+  summary { cursor: pointer; color: var(--ink-2); }
+  summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  table { border-collapse: collapse; width: 100%; margin-top: 8px; font-size: 13px; }
+  th, td { text-align: left; padding: 5px 8px; border-bottom: 1px solid #f1f1f1; vertical-align: top; }
+  th { font-weight: 600; color: var(--ink-2); border-bottom-color: var(--rule); }
+  td.num { font-variant-numeric: tabular-nums; }
+  .notes { margin-top: 36px; border-top: 1px solid var(--rule); padding-top: 16px; font-size: 13px; line-height: 1.5; color: var(--ink-2); max-width: 720px; }
+  .notes p { margin: 0 0 8px; text-wrap: pretty; }
+  .back { font-size: 14px; margin: 0 0 18px; }
+</style>
+</head>
+<body>
+<main>
+  <p class="back"><a href="../map/">← Back to the map</a></p>
+  <p class="eyebrow">Peace Pilgrim · 1953–1960</p>
+  <h1>Miles walked and shoes worn out, as she reported them</h1>
+  <p class="lede">Each point is what she told a newspaper on that date. Vertical bars show the range when reports disagree or are only approximate; horizontal bars show uncertain dates. Drawn from the clippings read so far (<span id="years">1952–1960</span>); later years will fill in as the reading continues.</p>
+
+  <section aria-labelledby="miles-h">
+    <h2 id="miles-h">Miles walked on foot (counted)</h2>
+    <p class="sub">Her own running total. Rides between walking legs are not counted. In 1957 she said she had actually walked nearly twice what she counted.</p>
+    <div class="chart" id="miles-chart"></div>
+    <ul class="key" aria-label="How to read the marks">
+      <li><svg viewBox="0 0 26 18" aria-hidden="true"><line class="err" x1="13" y1="2" x2="13" y2="16"/><circle class="dot" cx="13" cy="9" r="4.5"/></svg>Reported figure, with range</li>
+      <li><svg viewBox="0 0 26 18" aria-hidden="true"><line class="err-open" x1="13" y1="1" x2="13" y2="10"/><circle class="dot" cx="13" cy="10" r="4.5"/></svg>"More than": no upper limit given</li>
+      <li><svg viewBox="0 0 26 18" aria-hidden="true"><line class="err" x1="2" y1="9" x2="24" y2="9"/><circle class="dot est" cx="13" cy="9" r="4"/></svg>Date estimated (undated clipping)</li>
+    </ul>
+    <details><summary>Show the figures as a table</summary><div id="miles-table"></div></details>
+  </section>
+
+  <section aria-labelledby="shoes-h">
+    <h2 id="shoes-h">Pairs of shoes worn out</h2>
+    <p class="sub">Canvas, rubber- or crepe-soled shoes, given to her as they wore out. "On her 10th pair" is drawn as 9 worn out, with the bar reaching 10 for the pair in use.</p>
+    <div class="chart" id="shoes-chart"></div>
+    <details><summary>Show the figures as a table</summary><div id="shoes-table"></div></details>
+  </section>
+
+  <div class="notes">
+    <p><strong>How the figures were gathered.</strong> Every number comes from a newspaper clipping in the <a href="https://www.peacepilgrim.org/articles-about-peace-pilgrim">Friends of Peace Pilgrim archive</a>, logged one row per figure in <code>data/status_obs.csv</code>. Reports within a few days of each other are combined into one point (the middle value, with the bar spanning all of them). Figures marked doubtful in the notes are left out, for example a 1956 report of 24 pairs of shoes.</p>
+    <p><strong>Gaps.</strong> 1954 has no mileage: she said she walked "such a little bit" she didn't count it. There are also no clippings from early 1958 to December 1958.</p>
+  </div>
+</main>
+
+<script>
+(function () {
+  const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  const DAY = 86400000;
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const t = d => Date.parse(d);
+  const fmtDay = (d, est) => { const [y, m, dd] = d.split('-').map(Number); return est ? `about ${MONTHS[m-1]} ${y}` : `${MONTHS[m-1]} ${dd}, ${y}`; };
+  const num = n => Math.round(n).toLocaleString('en-US');
+  const median = a => { const s = [...a].sort((x, y) => x - y), k = s.length >> 1; return s.length % 2 ? s[k] : (s[k-1] + s[k]) / 2; };
+  const EST_DAYS = 30;     // horizontal bar half-width for estimated dates
+  const APPROX = 0.025;    // ±2.5% for derived or "almost / nearly" figures
+  const CLUSTER = 4;       // reports within this many days are one point
+
+  // Group reports into points. Each report brings its own low/high; a point spans all of them.
+  function cluster(reports) {
+    const sorted = [...reports].sort((a, b) => t(a.d) - t(b.d));
+    const groups = [];
+    for (const r of sorted) {
+      const g = groups[groups.length - 1];
+      if (g && t(r.d) - t(g.items[0].d) <= CLUSTER * DAY) g.items.push(r); else groups.push({ items: [r] });
+    }
+    return groups.map(g => {
+      const its = g.items;
+      return {
+        x: t(its[0].d),
+        est: its.every(r => r.est),
+        y: median(its.map(r => r.v)),
+        lo: Math.min(...its.map(r => r.lo)),
+        hi: Math.max(...its.map(r => r.hi)),
+        open: its.some(r => r.open),
+        items: its
+      };
+    });
+  }
+
+  function draw(el, points, opts) {
+    const W = Math.max(320, el.clientWidth), H = opts.height;
+    const m = { t: 18, r: 18, b: 32, l: opts.left };
+    const x0 = t('1953-01-01'), x1 = t('1961-03-01');
+    const sx = v => m.l + (v - x0) / (x1 - x0) * (W - m.l - m.r);
+    const sy = v => H - m.b - v / opts.yMax * (H - m.t - m.b);
+    let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(opts.label)}">`;
+    s += '<g class="grid">';
+    for (const v of opts.yTicks) s += `<line x1="${m.l}" x2="${W - m.r}" y1="${sy(v)}" y2="${sy(v)}"/>`;
+    s += '</g><g class="axis">';
+    for (const v of opts.yTicks) s += `<text x="${m.l - 8}" y="${sy(v) + 4}" text-anchor="end">${opts.fmtY(v)}</text>`;
+    for (let y = 1953; y <= 1961; y++) s += `<text x="${sx(t(y + '-01-01'))}" y="${H - m.b + 18}" text-anchor="middle">${y}</text>`;
+    s += `</g><line class="baseline" x1="${m.l}" x2="${W - m.r}" y1="${sy(0)}" y2="${sy(0)}"/>`;
+    // gap shading labels
+    for (const a of opts.annotations || []) {
+      const ax = sx(t(a.d));
+      s += `<g class="annot"><line x1="${ax}" x2="${ax}" y1="${m.t}" y2="${H - m.b}" stroke-dasharray="0"/><text x="${ax + 4}" y="${m.t + 10}">${esc(a.text)}</text></g>`;
+    }
+    // faint connector in date order (not across the 1954 and 1958 gaps)
+    let path = '', prev = null;
+    for (const p of points) {
+      const gap = prev && (p.x - prev.x) > 300 * DAY;
+      path += `${!prev || gap ? 'M' : 'L'}${sx(p.x).toFixed(1)},${sy(p.y).toFixed(1)} `;
+      prev = p;
+    }
+    s += `<path class="connector" d="${path}"/>`;
+    points.forEach((p, i) => {
+      const cx = sx(p.x), cy = sy(p.y);
+      if (p.hi > p.lo || p.open) {
+        s += `<line class="err" x1="${cx}" x2="${cx}" y1="${sy(p.lo)}" y2="${sy(p.hi)}"/>`;
+        s += `<line class="err" x1="${cx - 3}" x2="${cx + 3}" y1="${sy(p.lo)}" y2="${sy(p.lo)}"/>`;
+        if (!p.open) s += `<line class="err" x1="${cx - 3}" x2="${cx + 3}" y1="${sy(p.hi)}" y2="${sy(p.hi)}"/>`;
+      }
+      if (p.open) s += `<line class="err-open" x1="${cx}" x2="${cx}" y1="${sy(p.hi)}" y2="${sy(p.hi + opts.openExtra)}"/>`;
+      if (p.est) {
+        const a = sx(p.x - EST_DAYS * DAY), b = sx(p.x + EST_DAYS * DAY);
+        s += `<line class="err" x1="${a}" x2="${b}" y1="${cy}" y2="${cy}"/>`;
+      }
+      s += `<circle class="dot${p.est ? ' est' : ''}" cx="${cx}" cy="${cy}" r="${p.est ? 4 : 4.5}"/>`;
+      s += `<circle class="hit" data-i="${i}" cx="${cx}" cy="${cy}" r="11" tabindex="0" role="button" aria-label="${esc(opts.aria(p))}"/>`;
+      s += `<circle class="focus-ring" cx="${cx}" cy="${cy}" r="8"/>`;
+    });
+    s += '</svg><div class="tip" role="status" aria-live="polite"></div>';
+    el.innerHTML = s;
+
+    const tip = el.querySelector('.tip');
+    const show = (node) => {
+      const p = points[+node.dataset.i];
+      el.querySelectorAll('.focus-ring').forEach(r => r.classList.remove('on'));
+      node.nextElementSibling.classList.add('on');
+      tip.innerHTML = opts.tip(p);
+      const box = el.getBoundingClientRect(), nb = node.getBoundingClientRect();
+      let left = nb.left - box.left + 16, top = nb.top - box.top - 10;
+      tip.classList.add('on');
+      if (left + tip.offsetWidth > box.width) left = nb.left - box.left - tip.offsetWidth - 8;
+      if (top + tip.offsetHeight > box.height) top = box.height - tip.offsetHeight;
+      tip.style.left = Math.max(0, left) + 'px'; tip.style.top = Math.max(0, top) + 'px';
+    };
+    const hide = () => { tip.classList.remove('on'); el.querySelectorAll('.focus-ring').forEach(r => r.classList.remove('on')); };
+    el.querySelectorAll('.hit').forEach(h => {
+      h.addEventListener('mouseenter', () => show(h));
+      h.addEventListener('focus', () => show(h));
+      h.addEventListener('mouseleave', hide);
+      h.addEventListener('blur', hide);
+      h.addEventListener('click', () => show(h));
+    });
+  }
+
+  function table(el, rows, cols) {
+    el.innerHTML = `<table><thead><tr>${cols.map(c => `<th>${c}</th>`).join('')}</tr></thead><tbody>${rows.join('')}</tbody></table>`;
+  }
+
+  fetch('../peace-pilgrim-status.json').then(r => r.json()).then(data => {
+    // ---- miles ----
+    const milesReports = data.miles.map(o => {
+      const lo = o.approx ? o.v * (1 - APPROX) : o.v, hi = o.approx ? o.v * (1 + APPROX) : o.v;
+      return Object.assign({}, o, { lo, hi, open: !!o.plus });
+    });
+    const miles = cluster(milesReports);
+    const mileItem = r => `${r.plus ? 'More than ' : r.approx ? 'About ' : ''}${num(r.v)} · ${esc(r.place)} (${esc(fmtDay(r.d, r.est))})`;
+    const renderMiles = () => draw(document.getElementById('miles-chart'), miles, {
+      height: 340, left: 52, yMax: 18000, yTicks: [0, 3000, 6000, 9000, 12000, 15000, 18000], openExtra: 500,
+      fmtY: v => v === 0 ? '0' : (v / 1000) + 'K',
+      label: `Miles walked from 1953 to 1960, rising from 1,000 in March 1953 to 17,000 in December 1960, ${miles.length} reports.`,
+      annotations: [{ d: '1953-12-17', text: 'First 5,000 completed' }, { d: '1956-12-23', text: '10,000' }],
+      aria: p => `${fmtDay(new Date(p.x).toISOString().slice(0, 10), p.est)}: ${p.open ? 'more than ' : 'about '}${num(p.y)} miles, ${p.items.length} report${p.items.length > 1 ? 's' : ''}`,
+      tip: p => `<div class="t-date">${esc(fmtDay(new Date(p.x).toISOString().slice(0, 10), p.est))}</div>
+        <b>${p.open && p.lo === p.hi ? 'More than ' : ''}${num(p.y)} miles</b>${p.hi > p.lo ? ` <span style="color:var(--ink-3)">(range ${num(p.lo)}–${num(p.hi)}${p.open ? '+' : ''})</span>` : ''}
+        <ul>${p.items.map(r => `<li>${mileItem(r)}</li>`).join('')}</ul>`
+    });
+    renderMiles();
+    table(document.getElementById('miles-table'), data.miles.map(r =>
+      `<tr><td>${esc(fmtDay(r.d, r.est))}</td><td>${esc(r.place)}</td><td class="num">${r.plus ? 'more than ' : r.approx ? 'about ' : ''}${num(r.v)}</td><td>${r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">#${esc(r.src)}</a>` : '#' + esc(r.src)}</td></tr>`),
+      ['Date', 'Place', 'Miles', 'Clipping']);
+
+    // ---- shoes ----
+    const shoeReports = data.shoes.map(o => {
+      const current = /^on her/.test(o.text);
+      return Object.assign({}, o, { v: o.worn, lo: o.worn, hi: current ? o.worn + 1 : o.worn, open: false });
+    });
+    const shoes = cluster(shoeReports);
+    const renderShoes = () => draw(document.getElementById('shoes-chart'), shoes, {
+      height: 280, left: 40, yMax: 18, yTicks: [0, 3, 6, 9, 12, 15, 18], openExtra: 0,
+      fmtY: v => String(v),
+      label: `Pairs of shoes worn out from 1953 to 1960, rising from 1 in March 1953 to 16 or 17 by January 1959, ${shoes.length} reports.`,
+      annotations: [{ d: '1953-12-17', text: 'First 5,000 completed' }],
+      aria: p => `${fmtDay(new Date(p.x).toISOString().slice(0, 10), p.est)}: ${p.y} pairs worn out, ${p.items.length} report${p.items.length > 1 ? 's' : ''}`,
+      tip: p => `<div class="t-date">${esc(fmtDay(new Date(p.x).toISOString().slice(0, 10), p.est))}</div>
+        <b>${p.lo === p.hi ? p.y : p.lo + '–' + p.hi} pairs</b> worn out
+        <ul>${p.items.map(r => `<li>${esc(r.text)} · ${esc(r.place)} (${esc(fmtDay(r.d, r.est))})</li>`).join('')}</ul>`
+    });
+    renderShoes();
+    table(document.getElementById('shoes-table'), data.shoes.map(r =>
+      `<tr><td>${esc(fmtDay(r.d, r.est))}</td><td>${esc(r.place)}</td><td>${esc(r.text)}</td><td>${r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">#${esc(r.src)}</a>` : '#' + esc(r.src)}</td></tr>`),
+      ['Date', 'Place', 'Shoes', 'Clipping']);
+
+    let raf;
+    window.addEventListener('resize', () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(() => { renderMiles(); renderShoes(); }); });
+  }).catch(err => {
+    document.getElementById('miles-chart').textContent = 'Could not load the figures.';
+    console.error(err);
+  });
+})();
+</script>
+</body>
+</html>
