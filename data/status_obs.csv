@@ -410,3 +410,163 @@ source_id,obs_date,date_basis,place,metric,value,unit,qualifier,context
 114,1956-12-23,Publication,St. Petersburg FL,shoes_worn_out,24,pairs,stated (doubtful; others say 11-12),
 114,1956-12-23,Publication,St. Petersburg FL,possessions,toothbrush; comb; pencil; newspaper clippings,,stated,
 114,1956-12-23,Publication,St. Petersburg FL,glasses,wears glasses,,photo,
+115,1957-09-26,Stated (Thursday; hand-dated),Windsor ON Canada,miles_total,11000,miles,stated,
+115,1957-09-26,Stated,Windsor ON Canada,months_since_vow,56,months,stated,
+115,1957-09-26,Stated,Windsor ON Canada,tunic_text,front PEACE PILGRIM; back 10000 MILES ON FOOT FOR WORLD PEACE,,photo,New legend
+115,1957-09-26,Stated,Windsor ON Canada,money_border,carried $100 across the border then mailed it back,dollars,stated,
+115,1957-09-26,Stated,Windsor ON Canada,canada_provinces_walked,all (100 miles each),,stated,
+116,1957-05-21,Publication date,Vancouver BC Canada,miles_total,10000,miles,stated,
+116,1957-05-21,Publication,Vancouver BC Canada,shoes_worn_out,13,pairs,stated,
+117,1957-06-07,Stated (early Friday),Calgary AB Canada,miles_total,10175,miles,stated,
+117,1957-06-07,Stated,Calgary AB Canada,shoes_worn_out,12,pairs,stated,
+117,1957-06-07,Stated,Calgary AB Canada,uniforms_worn_out,6,,stated,Six navy uniforms
+117,1957-06-07,Stated,Calgary AB Canada,possessions,comb; toothbrush; unanswered mail,,stated,
+117,1957-06-07,Stated,Calgary AB Canada,longest_fast,4 meals,,stated,
+117,1957-06-07,Stated,Calgary AB Canada,nights_without_shelter_share,about one quarter,,stated,Of her whole journey
+117,1957-06-07,Stated,Calgary AB Canada,miles_per_day_max,50,miles/day,stated,
+117,1957-06-07,Stated,Calgary AB Canada,canada_goal,1000 miles (100 per province),,plan,
+117,1957-06-05,Stated (Wednesday),Alberta,food_that_day,four small oranges,,stated,
+117,1957-06-06,Stated (Thursday),Alberta,food_that_day,two glasses of milk,,stated,
+117,1957-06-04,Stated (Tuesday night),Lethbridge-Fort Macleod AB,shelter,partly walking; partly in an abandoned car,,stated,
+117,1957-06-05,Stated (Wednesday night),Medicine Hat AB,shelter,four hours in the jail,,stated,
+118,1957-06-10,Stated (Monday; election night),Calgary AB Canada,audience,about 50,people,stated,Public library; FOR and Friends
+118,1957-06-10,Stated,Calgary AB Canada,miles_counted,10000+,miles,stated,
+118,1957-06-10,Stated,Calgary AB Canada,miles_estimated_actual,nearly 20000,miles,her estimate,Nearly twice the counted miles
+119,1957-06-23,Stated (Sunday afternoon),Moose Jaw SK Canada,shoes_total,13,pairs,stated,Thirteen pairs worn in all
+119,1957-06-23,Stated,Moose Jaw SK Canada,shoe_pair_life,nearly 1500,miles,stated,Boy's shoes with thick foam soles
+119,1957-06-23,Stated,Moose Jaw SK Canada,weight,115,pounds,stated,
+119,1957-06-23,Stated,Moose Jaw SK Canada,diet,no fish; meat or fowl,,stated,
+119,1957-06-23,Stated,Moose Jaw SK Canada,miles_total,10000+,miles,stated,
+119,1957-06-23,Stated,Moose Jaw SK Canada,host,Mr. and Mrs. R. L. Abram (1090 Second Ave. N.E.),,stated,
+119,1957-06-23,Stated,Moose Jaw SK Canada,longest_fast,4 meals,,stated,
+120,1957-07-22,Publication date (by this morning),Souris PE Canada,miles_total,10500,miles,stated,
+120,1957-07-22,Publication,Souris PE Canada,leg_route,Richmond - Charlottetown - Souris,,stated,PEI 100 miles
+121,1957-07-31,Estimated (yesterday morning; meeting Friday),St. John's NL Canada,leg_route,LaManche to St. John's (100 miles),,stated,
+121,1957-07-28,Stated (a few days ago),Stephenville Crossing NL,travel_air,flew to Stephenville Crossing,,stated,
+121,1957-07-31,Estimated,St. John's NL Canada,clothing,blue shirt; windbreaker; jeans,,stated,
+121,1957-07-31,Estimated,St. John's NL Canada,age_judged,about 45,years,reporter's estimate,
+121,1957-07-31,Estimated,St. John's NL Canada,build,very muscular,,description,
+121,1957-07-31,Estimated,St. John's NL Canada,miles_per_day_max,50,miles/day,stated,
+123,1957-09-01,Publication date,Montreal QC Canada,miles_total,11000,miles,stated (headline),
+124,1957-12-01,Estimated (mileage; after Canada),Gainesville FL,miles_total,11350,miles,stated (counted),
+124,1957-12-01,Estimated,Gainesville FL,mail_waiting,39,letters,stated,At Gainesville post office
+124,1957-12-01,Estimated,Gainesville FL,longest_fast,4 meals,,stated,
+124,1957-12-01,Estimated,Gainesville FL,nights_with_bed_share,about three quarters,,stated,
+124,1957-12-01,Estimated,Gainesville FL,leg_route,Pensacola - Panama City - Tallahassee - High Springs - Gainesville,,stated,1000-mile Florida pilgrimage
+125,1958-12-12,Stated (Friday),Santa Cruz CA,tunic_text,front PEACE PILGRIM; back WALKING 25000 MILES FOR WORLD PEACE,,stated,New goal 25000
+125,1958-12-12,Stated,Santa Cruz CA,shoes_current_pair,17,pair number,stated,
+125,1958-12-12,Stated,Santa Cruz CA,miles_per_year,2000,miles,stated,1000 summer north + 1000 winter west
+125,1958-12-12,Stated,Santa Cruz CA,health,no headache or cold in six years,,stated,
+125,1958-12-12,Stated,Santa Cruz CA,nights_with_bed_share,three fourths,,stated,
+125,1958-12-12,Stated,Santa Cruz CA,money,never carries money,,stated,
+125,1958-12-12,Stated,Santa Cruz CA,miles_per_day_max,50,miles in 24 h,stated,
+125,1958-12-12,Stated,Santa Cruz CA,age_judged,middle 50s,years,reporter's estimate,
+125,1958-12-12,Stated,Santa Cruz CA,clothing,plain blue slack suit,,stated,
+126,1959-01-04,Stated (yesterday),San Rafael CA,miles_total,13500,miles,stated,
+126,1959-01-04,Stated,San Rafael CA,miles_that_day,20,miles,stated,San Francisco post office to San Rafael
+126,1959-01-04,Stated,San Rafael CA,shoes_worn_out,16,pairs,stated,Crepe-sole
+126,1959-01-04,Stated,San Rafael CA,coverage,48 states; 10 provinces; Mexico,,stated,
+126,1959-01-04,Stated,San Rafael CA,possessions,crepe-sole canvas shoes; slacks; shirt; tunic; head scarf; pen and paper; small amount of money,,stated,
+126,1959-01-04,Stated,San Rafael CA,host,Rev. and Mrs. Ervin C. Tipton (25 Sunset Way),,stated,
+127,1959-01-11,Stated (yesterday about 5 pm),Sacramento CA,miles_total,13500,miles,stated (13550 also given),Counted miles
+127,1959-01-11,Stated,Sacramento CA,height,5 ft 4 in,,stated,
+127,1959-01-11,Stated,Sacramento CA,weight,115,pounds,stated,Has not varied since 1953
+127,1959-01-11,Stated,Sacramento CA,hair,silver (already silver in 1953),,stated,
+127,1959-01-11,Stated,Sacramento CA,shoes_current_pair,17,pair number,stated,Canvas with crepe soles
+127,1959-01-11,Stated,Sacramento CA,miles_per_year,2000 (5000 in first year),miles,stated,
+127,1959-01-11,Stated,Sacramento CA,possessions,comb; toothbrush; map; unanswered letters,,stated,
+127,1959-01-11,Stated,Sacramento CA,clothing,blue tunic; shirt; slacks,,stated,
+127,1959-01-11,Stated,Sacramento CA,leg_miles,100,miles,stated,San Francisco via Golden Gate and Marin
+127,1955-01-13,Stated (almost four years ago),Sacramento CA,miles_total,5100,miles,stated (retrospective),
+128,1959-03-16,Stated (yesterday),San Diego CA,miles_total,14000,miles,stated,
+128,1959-03-16,Stated,San Diego CA,longest_fast,4 meals,,stated,
+128,1959-03-16,Stated,San Diego CA,possessions,comb; toothbrush; pencil; map; copies of message; unanswered mail,,stated,
+128,1959-03-16,Stated,San Diego CA,money,no cash,,stated,
+128,1959-03-16,Stated,San Diego CA,days_in_city,14,days,plan,Two weeks in San Diego
+129,1959-04-09,Stated (Thursday),Orange CA,miles_total,14000,miles,stated,
+129,1959-04-09,Stated,Orange CA,clothing,blue sweatshirt; dark slacks; heavy-soled walking shoes,,stated,
+129,1959-04-09,Stated,Orange CA,possessions,comb; toothbrush,,stated,
+129,1959-04-09,Stated,Orange CA,host,Mrs. Laura Warren and Nora Turner,,stated,
+130,1959-06-23,Stated (yesterday),Yakima WA,miles_total,14225,miles,stated,Only miles walked; rides not counted
+130,1959-06-23,Stated,Yakima WA,miles_in_state,175,miles,stated,Washington since May 25
+130,1959-05-25,Stated,Washington,state_entry,entered Washington,,stated,
+130,1959-06-23,Stated,Yakima WA,nights_with_bed_share,about three fourths,,stated,
+130,1959-06-23,Stated,Yakima WA,longest_fast,4 meals,,stated,
+130,1959-06-23,Stated,Zillah WA,host,a Zillah family,,stated,
+131,1959-05-15,Stated (interview date),Salem OR,miles_total,14000,miles,stated (retrospective 1973 article),
+131,1959-05-15,Stated,Salem OR,shoes_type,blue canvas crepe-soled shoes in a child's size,,stated,
+131,1973-06-24,Estimated (14 years after 1959; hand date 6-28-7x),Salem OR,tunic_text,front PEACE PILGRIM; back 25000 MILES ON FOOT FOR WORLD PEACE (factory-made lettering),,stated,In 1959 lettering was from a handmade stencil
+131,1973-06-24,Estimated,Salem OR,health,no headache or cold in 35 years,,stated,
+131,1973-06-24,Estimated,Salem OR,hair,gray; longer,,description,
+132,1959-06-28,Stated (Sunday),Pasco WA,miles_total,14000+,miles,stated,
+132,1959-06-28,Stated,Pasco WA,clothing,navy blue slacks and shirt; short blue tunic with pockets,,stated,
+132,1959-06-28,Stated,Pasco WA,host,Rev. and Mrs. Paul Sutley,,stated,
+132,1959-06-28,Stated,Pasco WA,longest_fast,4 meals,,stated,
+133,1959-08-04,Stated (late Tuesday),Billings MT,mail_waiting,100+,letters,stated,At Billings post office
+133,1959-08-04,Stated,Billings MT,time_split,one third lecturing; one third walking; one third mail,,stated,
+133,1959-08-04,Stated,Billings MT,clothing,blue slacks; gray rubber-soled canvas shoes; lettered tunic-like blouse,,stated,
+133,1959-08-04,Stated,Billings MT,money,without a penny,,stated,
+133,1959-08-04,Stated,Billings MT,summer_plan,1000-mile northwest pilgrimage begun in May,,stated,
+133,1959-08-02,Stated (earlier this week),Helena MT,leg_route,Spokane to Helena,,stated,Montana walk
+134,1959-08-11,Publication date,Butte MT,miles_total,14550,miles,stated,
+134,1959-08-11,Publication,Butte MT,diet,fruits; nuts; vegetables; whole grain; milk; cheese,,stated,
+134,1959-08-11,Publication,Butte MT,skin_care,washes face with water only,,stated,
+134,1959-08-11,Publication,Butte MT,age_judged,50 to 70 or more,years,reporter's estimate,
+134,1959-08-11,Publication,Butte MT,host,Mrs. Murl Gidel (1127 W. Mercury),,stated,
+134,1959-08-11,Publication,Butte MT,newsletter,semi-annual; produced by a woman in Pennsylvania; mail forwarded by a woman in Cologne,,stated,
+135,1959-08-12,Publication date,Butte MT,miles_total,14550,miles,stated (same text as 134),
+136,1959-09-14,Stated (Monday evening),Smithfield-Richmond UT,host,Mrs. Dexter Kent (meal and lodging),,stated,
+136,1959-09-16,Estimated (one night this week),Logan UT,host,Mrs. Josephine Christensen,,stated,
+136,1959-09-19,Stated (Saturday),Bountiful UT,talk,spoke in Bountiful,,stated,
+136,1959-09-20,Publication date (today),Salt Lake City UT,location,in Salt Lake City,,stated,
+136,1959-09-20,Publication,Logan UT,clothing,short sleeveless covert-cloth jumper with pockets; dark blue slacks and shirt,,stated,
+136,1959-09-20,Publication,Logan UT,money,none,,stated,
+136,1959-09-20,Publication,Logan UT,mail_system,Cologne postmistress forwards mail to general delivery,,stated,
+137,1959-10-10,Estimated (yesterday; between Sep 20 and Oct 29),Las Vegas NV,miles_total,15000,miles,stated,Many more actually
+137,1959-10-10,Estimated,Las Vegas NV,possessions,comb; toothbrush; pen; copies of message,,stated,
+137,1959-10-10,Estimated,Las Vegas NV,money,without a penny,,stated,
+137,1959-10-10,Estimated,Las Vegas NV,summer_walk_complete,1000-mile northwest and Nevada pilgrimage,,stated,
+137,1959-10-10,Estimated,Las Vegas NV,clothing,navy slacks and shirt; light-blue tunic,,stated,
+139,1959-10-28,Stated (yesterday),Prescott AZ,miles_total,15000+,miles,stated,
+139,1959-10-28,Stated,Prescott AZ,miles_1953,5000,miles,stated,About 200 full days of walking
+139,1959-10-28,Stated,Prescott AZ,miles_1954,not counted,,stated,
+139,1959-10-28,Stated,Prescott AZ,miles_1955_56,5000,miles,stated,
+139,1959-10-28,Stated,Prescott AZ,miles_per_year,2000,miles,stated,1000 north in summer; 1000 south in winter
+139,1959-10-28,Stated,Prescott AZ,possessions,clothing; toothbrush; comb; pencil; a few strips of paper,,stated,
+139,1959-10-28,Stated,Prescott AZ,health,no illness since starting,,stated,
+139,1959-10-28,Stated,Prescott AZ,age_judged,about 50,years,reporter's estimate,
+139,1959-10-28,Stated,Prescott AZ,host,Mr. and Mrs. Fred Ryan (Tall Trees Motel),,stated,
+139,1959-10-28,Stated,Prescott AZ,clothing,navy blue slacks and shirt; short tunic with pockets,,stated,
+140,1959-11-01,Publication date,,miles_total,14000+,miles,stated (counted),
+140,1959-11-01,Publication,,longest_fast,4 meals,,stated,
+140,1959-11-01,Publication,,health,no cold or headache in twenty years,,stated,Since dedication about 1939
+141,1959-11-01,Publication,,jail_count,2 (one overnight protective custody; one 24 hours),,stated,
+142,1959-11-01,Publication,,letters_inspired,thousands,,stated,
+143,1959-12-16,Estimated (this week),Santa Monica CA,miles_total,15300,miles,stated,
+143,1959-12-16,Estimated,Santa Monica CA,miles_per_year,2000,miles,stated,1000 north summer; 1000 south winter
+143,1959-12-16,Estimated,Santa Monica CA,money,travels without money,,stated,
+144,1960-03-25,Stated (Friday),Albuquerque NM,miles_total,15900,miles,stated,
+144,1960-03-25,Stated,Albuquerque NM,miles_that_day,18,miles,stated,Bernalillo to Albuquerque in half a day
+144,1960-03-25,Stated,Albuquerque NM,host,Misses Marion and Catherine Crissey (909 Seventh NW),,stated,
+144,1960-03-25,Stated,Albuquerque NM,clothing,navy blue slacks and shirt,,stated,
+145,1960-04-17,Estimated (arrived Sunday; index Apr 18),Grants NM,miles_total,16000+,miles,stated,
+145,1960-04-17,Estimated,Grants NM,longest_fast,4 meals,,stated,In more than seven years
+145,1960-04-17,Estimated,Grants NM,nights_with_bed_share,more than three fourths,,stated,
+145,1960-04-17,Estimated,Grants NM,health,no cold or headache in 22 years,,stated,
+145,1960-04-17,Estimated,Grants NM,miles_per_day,25,miles/day,stated avg,
+145,1960-04-17,Estimated,Grants NM,clothing,navy blue slacks and shirt; short carpenter's-apron tunic,,stated,
+146,1960-08-25,Stated (Thursday and Friday),Mitchell SD,miles_total,16500,miles,stated,
+146,1960-08-25,Stated,Mitchell SD,miles_per_year,2000,miles,stated,Down from 5000 in the first year
+146,1960-08-25,Stated,Mitchell SD,health,no cold in 22 years,,stated,
+146,1960-08-25,Stated,Mitchell SD,end_plan,end the 25000 miles at Washington DC,,plan,
+146,1960-08-25,Stated,Mitchell SD,tunic_text,front Peace Pilgrim; back Walking 25000 miles for world peace,,stated,
+148,1960-08-29,Stated (Monday),Omaha NE,miles_total,16500,miles,stated,
+148,1960-08-29,Stated,Omaha NE,miles_remaining,8500,miles,stated,To the 25000 goal
+150,1960-08-29,Stated,Omaha NE,possessions,road maps (only traveling gear),,stated,
+150,1960-08-29,Stated,Omaha NE,clothing,blue; tunic Walking 25000 Miles for World Peace,,photo,
+151,1960-12-02,Stated (Friday),Tyler TX,miles_total,17000,miles,stated,Stepped off her 17000th mile
+151,1960-12-02,Stated,Tyler TX,winter_plan,1000-mile walk through Texas,,plan,
+151,1960-12-02,Stated,Tyler TX,clothing,sweater with sewn lettering; slacks; sunsuit (nightgown and swimsuit),,stated,
+151,1960-12-02,Stated,Tyler TX,possessions,toothbrush (in slacks pocket),,stated,
+151,1960-12-02,Stated,Tyler TX,age_judged,about 50,years,reporter's estimate,
+151,1960-12-02,Stated,Tyler TX,longest_fast,4 meals,,stated,

@@ -1,4 +1,4 @@
-﻿# Peace Pilgrim itinerary
+# Peace Pilgrim itinerary
 
 A documented record of where and when Peace Pilgrim (Mildred Norman, 1908â€“1981) was during her pilgrimage, 1953â€“1981, built to drive a map on moop.earth.
 
