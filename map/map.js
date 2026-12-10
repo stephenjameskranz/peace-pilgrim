@@ -106,11 +106,11 @@
   }
   // a figure from this event's own clipping wins; otherwise the nearest report in time
   const ownIds = p => new Set((p.sources || []).map(s => s.id));
-  const fromOwn = (list, ids) => list.find(o => ids.has(o.src));
+  const fromOwn = (list, ids, t) => list.find(o => ids.has(o.src) && Math.abs(Date.parse(o.d) - t) <= 60 * DAY);
   function milesLine(t, ids) {
     const L = STATUS.miles;
     if (!L.length) return '';
-    const close = fromOwn(L, ids) || nearest(L, t, 21);
+    const close = fromOwn(L, ids, t) || nearest(L, t, 21);
     if (close) return `${close.plus ? 'More than ' : 'About '}${num(close.v)} miles <span class="pp-status-ref">(reported ${ref(close)}, ${esc(close.place)})</span>`;
     let prev = null, next = null;
     for (const o of L) { const d = Date.parse(o.d); if (d <= t) prev = o; else if (!next) next = o; }
@@ -122,7 +122,7 @@
     return '';
   }
   function shoesLine(t, ids) {
-    const o = fromOwn(STATUS.shoes, ids) || nearest(STATUS.shoes, t, 120);
+    const o = fromOwn(STATUS.shoes, ids, t) || nearest(STATUS.shoes, t, 120);
     return o ? `Shoes: ${esc(o.text)} <span class="pp-status-ref">(reported ${ref(o)})</span>` : '';
   }
   function statusHtml(p) {
@@ -483,6 +483,20 @@
     map.once('moveend', () => hit.marker.openPopup());
   });
 
+  // open an event from the address, e.g. map/#E0123 (used by the timeline's "on the map" links)
+  function openFromHash() {
+    const id = decodeURIComponent(location.hash.slice(1));
+    const hit = id && index.get(id); if (!hit) return false;
+    hit.marker._ppNext = hit.i;
+    map.closePopup();
+    map.setView(hit.marker.getLatLng(), Math.max(map.getZoom(), 7));
+    hit.marker.openPopup();
+    const li = listEl.querySelector(`.ev[data-id="${CSS.escape(id)}"]`);
+    if (li) li.scrollIntoView({ block: 'nearest' });
+    return true;
+  }
+  window.addEventListener('hashchange', openFromHash);
+
   // ---------- load ----------
   fetch('../peace-pilgrim-status.json')
     .then(r => r.ok ? r.json() : null)
@@ -499,6 +513,7 @@
       // first view: the lower 48 states, framed in the part of the map not covered by the sidebar
       const pad = panelPadding();
       map.fitBounds([[25, -124], [49, -67]], { paddingTopLeft: [pad.x, pad.y], paddingBottomRight: [24, 24] });
+      if (location.hash) openFromHash();
     })
     .catch(err => {
       document.getElementById('count').textContent = '0';
