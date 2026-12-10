@@ -1,4 +1,4 @@
-﻿# Turns an event's city / state / country into one geocodable place.
+# Turns an event's city / state / country into one geocodable place.
 # Rows that name several places (a route like "A - B - C" or "A / B") are mapped to the FIRST place;
 # rows naming only a state or region are mapped to that state (level = state).
 $script:StateNames = @{ AL='Alabama';AK='Alaska';AZ='Arizona';AR='Arkansas';CA='California';CO='Colorado';CT='Connecticut';DE='Delaware';DC='District of Columbia';FL='Florida';GA='Georgia';HI='Hawaii';ID='Idaho';IL='Illinois';IN='Indiana';IA='Iowa';KS='Kansas';KY='Kentucky';LA='Louisiana';ME='Maine';MD='Maryland';MA='Massachusetts';MI='Michigan';MN='Minnesota';MS='Mississippi';MO='Missouri';MT='Montana';NE='Nebraska';NV='Nevada';NH='New Hampshire';NJ='New Jersey';NM='New Mexico';NY='New York';NC='North Carolina';ND='North Dakota';OH='Ohio';OK='Oklahoma';OR='Oregon';PA='Pennsylvania';RI='Rhode Island';SC='South Carolina';SD='South Dakota';TN='Tennessee';TX='Texas';UT='Utah';VT='Vermont';VA='Virginia';WA='Washington';WV='West Virginia';WI='Wisconsin';WY='Wyoming';AB='Alberta';BC='British Columbia';MB='Manitoba';NB='New Brunswick';NL='Newfoundland and Labrador';NS='Nova Scotia';ON='Ontario';PE='Prince Edward Island';QC='Quebec';SK='Saskatchewan';CDMX='Mexico City' }
@@ -17,7 +17,8 @@ $script:PlaceOverrides = @{
   'Southern California' = 'Los Angeles, California, USA|region'
   'New England' = 'Massachusetts, USA|region'
   'Maryland and Delaware' = 'Maryland, USA|region'
-  'Alaska and Hawaii' = 'Hawaii, USA|region'
+  'Alaska (1975 visit)' = 'Alaska, USA|state'
+  'Hawaii (1975 visit)' = 'Hawaii, USA|state'
   'Texas and Louisiana' = 'Texas, USA|region'
   'South Carolina (Columbia)' = 'Columbia, South Carolina, USA|city'
   'Upper Suncoast (Hudson / Pasco County)' = 'Hudson, Florida, USA|city'
