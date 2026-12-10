@@ -9,7 +9,6 @@ Write-Host "Serving $root at http://localhost:$Port/map/"
 while ($listener.IsListening) {
   $ctx = $listener.GetContext()
   $path = [Uri]::UnescapeDataString($ctx.Request.Url.AbsolutePath.TrimStart('/'))
-  if ($path -eq '') { $path = 'map/' }
   $file = Join-Path $root $path
   if (Test-Path $file -PathType Container) { $file = Join-Path $file 'index.html' }
   $full = [IO.Path]::GetFullPath($file)

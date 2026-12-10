@@ -2,11 +2,51 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Peace Pilgrim · A map of her life's journey</title>
-<meta http-equiv="refresh" content="0; url=map/">
-<link rel="canonical" href="map/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peace Pilgrim · 1952–1981 · Magical Office of Peace</title>
+<meta name="description" content="A documented map, timeline and charts of Peace Pilgrim's 28-year walk for peace, built from newspaper clippings.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Infant:ital,wght@0,500;0,700;1,500&family=Ysabeau+Infant:wght@500;600&display=swap">
+<style>
+  :root { --dark: rgb(16,16,16); --light: rgb(248,248,248); --mid: rgb(80,80,80); }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: var(--light); color: var(--dark); min-height: 100vh; display: flex; justify-content: center; padding: 3rem 1.5rem; font-family: 'Cormorant Infant', Georgia, serif; }
+  .column { max-width: 600px; width: 100%; text-align: center; }
+  .home { font-family: 'Ysabeau Infant', sans-serif; font-size: 1rem; font-weight: 600; letter-spacing: .05em; margin-bottom: 2.5rem; }
+  .home a { color: var(--mid); text-decoration: none; }
+  .home a:hover { color: var(--dark); text-decoration: underline; }
+  h1 { font-weight: 700; font-size: 4.5rem; line-height: 1.05; margin-bottom: .6rem; text-wrap: balance; }
+  .dates { font-size: 1.6rem; font-style: italic; color: var(--mid); margin-bottom: 1.75rem; }
+  .body-text { font-weight: 500; font-size: 1.5rem; line-height: 1.35; margin-bottom: 1.4rem; text-wrap: pretty; }
+  nav { display: flex; flex-direction: column; gap: .75rem; margin-top: 2.25rem; }
+  .btn { display: block; background: var(--dark); color: var(--light); text-decoration: none; border-radius: 5px; padding: .85rem 1.5rem 1rem; transition: opacity .15s ease; }
+  .btn:hover { opacity: .8; }
+  .btn:focus-visible { outline: 3px solid var(--dark); outline-offset: 3px; }
+  .btn .t { display: block; font-family: 'Ysabeau Infant', sans-serif; font-size: 2rem; font-weight: 600; letter-spacing: .05em; }
+  .btn .d { display: block; font-family: 'Ysabeau Infant', sans-serif; font-size: 1.05rem; font-weight: 500; letter-spacing: .01em; opacity: .85; margin-top: .15rem; text-wrap: balance; }
+  .btn.soon { background: rgb(160,160,160); color: rgb(240,240,240); cursor: default; }
+  .btn.soon:hover { opacity: 1; }
+  .foot { margin-top: 2.5rem; font-size: 1.2rem; line-height: 1.4; color: var(--mid); text-wrap: pretty; }
+  .foot a { color: var(--dark); }
+  @media (max-width: 480px) { h1 { font-size: 3.2rem; } .btn .t { font-size: 1.65rem; } .body-text { font-size: 1.3rem; } }
+</style>
 </head>
 <body>
-<p><a href="map/">Go to the map of Peace Pilgrim's journey</a></p>
+<main class="column">
+  <p class="home"><a href="https://www.moop.earth/">← Magical Office of Peace</a></p>
+  <h1>Peace Pilgrim</h1>
+  <p class="dates">1952–1981</p>
+  <p class="body-text">From 1953 until her death in 1981, a woman who called herself Peace Pilgrim walked across North America “until mankind has learned the way of peace,” owning only what she wore and carried.</p>
+  <p class="body-text">This is an attempt to follow her, place by place, from the newspaper clippings of her visits.</p>
+
+  <nav aria-label="Peace Pilgrim pages">
+    <a class="btn" href="map/"><span class="t">The map</span><span class="d">Every documented stop, with filters by year and pilgrimage</span></a>
+    <a class="btn" href="timeline/"><span class="t">The timeline</span><span class="d">Her journey in date order, with the clippings and a map that follows along</span></a>
+    <a class="btn" href="charts/"><span class="t">The charts</span><span class="d">Miles walked and shoes worn out, as she reported them</span></a>
+    <span class="btn soon" aria-disabled="true"><span class="t">Corrections</span><span class="d">Errors found in the clipping archive, for Friends of Peace Pilgrim · coming soon</span></span>
+  </nav>
+
+  <p class="foot">Built from the clipping archive of <a href="https://www.peacepilgrim.org/" target="_blank" rel="noopener">Friends of Peace Pilgrim</a>. Not affiliated with them.</p>
+</main>
 </body>
 </html>
