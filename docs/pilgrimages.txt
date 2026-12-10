@@ -23,18 +23,20 @@ She numbered the pilgrimages herself in interviews ("this is my sixth
 crossing", "my seventh pilgrimage route"). Those statements, plus her stated
 start and end points, are the evidence used below.
 
-Current windows:
+Current windows (adjusted Dec 2026 to match the evidence below):
   1st      Jan 1953 - Mar 1954
-  2nd      Jan 1955 - Dec 1956
-  Canada   Jan 1957 - Oct 1957
-  3rd      Nov 1957 - Oct 1964
+  2nd      Jan 1955 - Oct 1957   (includes Mexico and all of Canada)
+  3rd      Dec 1958 - Oct 1964
+  (between pilgrimages: Apr 1954 - Dec 1954, and Nov 1957 - Nov 1958, the
+   Florida walk and the quiet year of 1958; shown only under 'All')
   4th      Nov 1964 - Dec 1968
   5th      Jan 1969 - Nov 1972
   6th      Dec 1972 - Feb 1978
   7th      Mar 1978 - Jul 1981
 
-The evidence suggests two boundaries could be refined (see the notes under
-the 2nd and 3rd pilgrimages).
+Two boundaries were refined after the reading (see the notes under the 2nd
+and 3rd pilgrimages): Canada is folded into the 2nd, and the 3rd starts in
+late 1958.
 
 
 2. THE PILGRIMAGES
@@ -96,10 +98,10 @@ SECOND PILGRIMAGE: 1955-56 (and, by her own account, Canada and Mexico)
 - REFINEMENT NOTE: she counted Canada as part of this pilgrimage: "this
   5,000-mile journey includes ... Mexico and Canada" [104]. She began Canada
   in Ontario in June 1956 [119] and finished the provinces at Windsor in
-  September 1957 [115]. So the separate "Canada" button (1957) is really the
-  end of the second pilgrimage.
+  September 1957 [115]. So Canada is the end of the second pilgrimage, and the
+  map now includes it in the 2nd button (there is no separate Canada button).
 
-CANADA: 1957 (shown separately on the map)
+CANADA: 1956-57 (the close of the second pilgrimage)
 - Vancouver and Victoria (May); Alberta (June: Calgary, Edmonton);
   Saskatchewan; Manitoba (Winnipeg, Jun 30); Prince Edward Island (July);
   Newfoundland (flew to Stephenville Crossing, walked LaManche to St. John's);
@@ -108,7 +110,7 @@ CANADA: 1957 (shown separately on the map)
   Bridge for having no money. This time she crossed with $100 and mailed it
   back from the first post office [115].
 
-THIRD PILGRIMAGE: about 1957/58 - Oct 28, 1964 (map: 88 events in 28 states)
+THIRD PILGRIMAGE: late 1958 - Oct 28, 1964 (map: 88 events in 28 states)
 - Aim: walk into "every city of over 25,000 population" in the US and
   Canada [158, 168, 170, 173], with a new goal of 25,000 miles. New tunic:
   "Walking 25,000 Miles for World Peace" (first seen in Dec 1958) [125].
@@ -129,8 +131,9 @@ THIRD PILGRIMAGE: about 1957/58 - Oct 28, 1964 (map: 88 events in 28 states)
   1969 she said she took "a year off for speaking dates" between each of the
   first three pilgrimages [190], and in 1973 that the third "took seven
   years" [197]. So the third may properly start in late 1958 (California),
-  with 1958 a year off. The Florida walk would then be a bridge between them.
-  The button currently starts at Nov 1957.
+  with 1958 a year off. The Florida walk is then a bridge between them.
+  The map button now starts at Dec 1958; the Florida walk shows only under
+  'All'.
 
 FOURTH PILGRIMAGE: 1965-68 (map: 22 events in 14 states)
 - After 25,000 she stopped counting miles. Her new tunic legend was "25,000
