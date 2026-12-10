@@ -65,10 +65,18 @@ $events = @($manual) + @($auto.Values) | Sort-Object { SortKey $_ }
 # coordinates from the geocode cache (scripts\geocode.ps1)
 . "$PSScriptRoot\placekey.ps1"
 $geo = @{}; if (Test-Path "$dir\data\geocode_cache.csv") { Import-Csv "$dir\data\geocode_cache.csv" | ForEach-Object { $geo[$_.key] = $_ } }
-$n = 0
+# Event IDs are permanent: manual events carry their own event_id column; events made from
+# unread index entries keep a fixed ID by source id. Anything without one gets the next free
+# number (with a warning, so the new ID can be written into events_manual.csv).
+$autoIds = @{ '029' = 'E0044' }
+$used = @($manual | Where-Object { $_.event_id } | ForEach-Object { [int]$_.event_id.Substring(1) }) + @($autoIds.Values | ForEach-Object { [int]$_.Substring(1) })
+$next = ($used | Measure-Object -Maximum).Maximum
 $events = $events | ForEach-Object {
-  $n++; $o = [ordered]@{ event_id = 'E{0:D4}' -f $n }
-  foreach ($p in $_.PSObject.Properties) { $o[$p.Name] = $p.Value }
+  $id = $_.event_id
+  if (-not $id -and $autoIds[$_.source_ids]) { $id = $autoIds[$_.source_ids] }
+  if (-not $id) { $next++; $id = 'E{0:D4}' -f $next; Write-Warning "new event without an ID: $($_.date_start) $($_.city) -> $id (add it to events_manual.csv)" }
+  $o = [ordered]@{ event_id = $id }
+  foreach ($p in $_.PSObject.Properties) { if ($p.Name -ne 'event_id') { $o[$p.Name] = $p.Value } }
   $k = Get-PlaceKey $_.city $_.state_province $_.country
   $g = if ($k) { $geo[$k.key] } else { $null }
   $o['lat'] = if ($g) { $g.lat } else { '' }

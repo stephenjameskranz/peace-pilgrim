@@ -23,7 +23,7 @@ All four are generated. Edit the files in `data/`, then rebuild.
 | `data/links.csv` | Every clipping link scraped from the archive page (title and URL). |
 | `data/index_parsed.csv` | The archive index parsed into date / place / headline, with corrections. Generated from `links.csv` by `scripts/build.ps1`; corrections live in that script. |
 | `data/reads.csv` | What was read from each clipping: newspaper, miles, route walked and planned, people, notable details, how the date was worked out. Keyed by source id. |
-| `data/events_manual.csv` | Hand-made location events drawn from the clippings, often down to a single night. |
+| `data/events_manual.csv` | Hand-made location events drawn from the clippings, often down to a single night. Each row carries a permanent `event_id`; give new rows the next free number (the build warns if one is missing). |
 | `data/extra_sources.csv` | Clippings linked from the archive page but not listed as their own entries. |
 | `data/geocode_cache.csv` | Coordinates for each place, from OpenStreetMap Nominatim. |
 
