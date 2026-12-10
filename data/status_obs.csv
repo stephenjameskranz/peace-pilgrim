@@ -823,7 +823,7 @@ source_id,obs_date,date_basis,place,metric,value,unit,qualifier,context
 216,1975-05-28,Stated,Stuart NE,pilgrimage_number,6 (7th to Alaska and Hawaii planned 1975),,stated,
 216,1975-05-28,Stated,Stuart NE,funding,Alaska-Hawaii trip financed by a businessman,,stated,
 216,1975-05-28,Stated,Stuart NE,vow_years,37.5,years,stated,Vow of simplicity made late 1937
-217,1975-12-07,Publication date,national magazine,miles_total,30000 (25000 on foot),miles,stated,
+217,1975-12-07,Publication date,national magazine,miles_incl_rides,30000 (25000 on foot),miles,stated,
 218,1976-01-10,Publication date,Austin TX,longest_fast,3 meals,,stated,
 218,1976-01-10,Publication,Austin TX,shoe_condition,mended blue canvas shoes,,stated,
 218,1976-01-10,Publication,Austin TX,counting_method,counted highway markers to 25000,,stated,

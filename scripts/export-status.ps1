@@ -11,7 +11,7 @@ function New-Ref($o) {
 }
 
 $miles = foreach ($o in $obs | Where-Object { $_.metric -eq 'miles_total' }) {
-  $num = ($o.value -replace '[^\d]', '')
+  $m = [regex]::Match(($o.value -replace ',', ''), '\d+'); $num = $m.Value
   if (-not $num) { continue }
   $r = New-Ref $o
   $r.v = [int]$num
