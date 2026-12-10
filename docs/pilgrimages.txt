@@ -1,0 +1,199 @@
+PEACE PILGRIM'S SEVEN PILGRIMAGES: HOW THE MAP SORTS EVENTS, AND WHAT EACH ONE WAS
+Written December 2026, after the close reading of all readable clippings (1952-1996).
+Numbers in brackets are clipping ids in peace-pilgrim-sources.csv.
+
+
+1. HOW EVENTS ARE ASSIGNED TO A PILGRIMAGE
+
+Events are not tagged with a pilgrimage. The map's pilgrimage buttons are DATE
+WINDOWS (set in map/map.js, the PILGRIMAGES list). An event appears under a
+button when its date range overlaps that window. So:
+
+- An event with a wide date window (a whole year, say) can appear under two
+  buttons.
+- The boundaries are my best reading of the evidence, not dates she gave.
+  The button panel says "approximate dates" for that reason.
+- Where the boundaries came from: I first set them from the outline of her
+  life (seven pilgrimages, 1953-1981, the 25,000 miles reached in 1964). I
+  then adjusted them as the clippings were read. For example, the Canada
+  button was ended at October 1957 after the Florida walk turned out to come
+  later.
+
+She numbered the pilgrimages herself in interviews ("this is my sixth
+crossing", "my seventh pilgrimage route"). Those statements, plus her stated
+start and end points, are the evidence used below.
+
+Current windows:
+  1st      Jan 1953 - Mar 1954
+  2nd      Jan 1955 - Dec 1956
+  Canada   Jan 1957 - Oct 1957
+  3rd      Nov 1957 - Oct 1964
+  4th      Nov 1964 - Dec 1968
+  5th      Jan 1969 - Nov 1972
+  6th      Dec 1972 - Feb 1978
+  7th      Mar 1978 - Jul 1981
+
+The evidence suggests two boundaries could be refined (see the notes under
+the 2nd and 3rd pilgrimages).
+
+
+2. THE PILGRIMAGES
+
+PREPARATION (about 1938-1952)
+She dated her turning point to about 1937-38: "thirty years ago I had money
+and things." After an all-night walk in the woods she gave her life to
+"service." Then came 15 years of preparation:
+- five years giving away her possessions;
+- about ten years living at "need level" on about $10 a week from part-time
+  typing [233, 257];
+- work with the elderly and the emotionally disturbed [192, 216, 249];
+- a vow of simplicity.
+In summer 1952 she walked the whole Appalachian Trail, about 2,050 miles
+[001, 002]. On a New England mountaintop afterwards she saw herself "in
+costume", with a map and a zig-zag line across the US [177, 272].
+
+FIRST PILGRIMAGE: 1953 (map: 66 events in 18 states)
+- From the Tournament of Roses parade, Pasadena, Jan 1, 1953. After a week of
+  press in Los Angeles she set out on foot on Jan 8 [008, 012].
+- Route: San Diego, then Highway 80 across Arizona, New Mexico and Texas
+  (El Paso, March; Abilene, April); Dallas and Fort Worth; Oklahoma City
+  (May); Wichita and Topeka (June); Kansas City and St. Louis (July);
+  Illinois (heard of the Korean truce on Jul 27 in an Illinois newspaper
+  office) [097]; Chicago (August); Michigan; Toledo (September); Canton,
+  Pittsburgh, Washington (November); Wilmington, Philadelphia, a home visit
+  to Atlantic County, Trenton, Newark; New York on Dec 17.
+- 5,000 miles, entirely on foot, in about 200 walking days [072]. Six or
+  seven pairs of shoes.
+- Three petitions: peace in Korea, a Peace Department, and world
+  disarmament.
+- Hardships: two vagrancy arrests (Tucson and Texas); the desert night in a
+  stranger's car; a night locked in a gas-station washroom near Princeton.
+- The window runs to March 1954 to cover her early-1954 talks (Horsham
+  Friends, Feb 27, 1954) [071, 072].
+
+THE YEAR OFF: 1954
+She walked "such a little bit... she doesn't even count it" [280, 089, 110].
+The one firm event is a 45-day prayer fast, which she broke at the
+Eisenhower-Churchill talks of late June 1954. North Carolina [079, 083,
+175]. Her weight fell from 115 to 85 lb [246].
+
+SECOND PILGRIMAGE: 1955-56 (and, by her own account, Canada and Mexico)
+(map: 106 events in 37 states, plus 20 in Canada in 1957)
+- Started Jan 1, 1955 at the Rose Parade [074]. Crossed the Golden Gate Bridge
+  on Jan 10.
+- The method: walk at least 100 miles in each of the 48 states, ending at
+  the state capital, and hitchhike between the legs [075, 077, 080]. The
+  second 5,000 miles brought the total to 10,000. New tunic legend: "Walking
+  10,000 Miles for World Disarmament."
+- Route: California, Arizona, New Mexico, Texas; Mexico (to Mexico City,
+  spring 1955); the Rockies (Colorado, Montana); the Pacific Northwest;
+  the Dakotas, the upper Midwest and Iowa (summer-fall 1955); Missouri and
+  Arkansas (November); the Deep South (winter 1955-56); Tennessee, Kentucky,
+  Indiana, Ohio (spring 1956); Ontario (June 1956, Ottawa); New England
+  (summer 1956); the mid-Atlantic and Carolinas (fall 1956); Florida
+  (St. Petersburg, Dec 23, 1956: "completed 10,000 miles") [114].
+- Shoes: 7 to 12 pairs worn out by 1956. Fifth tunic by Aug 1956 [108].
+- REFINEMENT NOTE: she counted Canada as part of this pilgrimage: "this
+  5,000-mile journey includes ... Mexico and Canada" [104]. She began Canada
+  in Ontario in June 1956 [119] and finished the provinces at Windsor in
+  September 1957 [115]. So the separate "Canada" button (1957) is really the
+  end of the second pilgrimage.
+
+CANADA: 1957 (shown separately on the map)
+- Vancouver and Victoria (May); Alberta (June: Calgary, Edmonton);
+  Saskatchewan; Manitoba (Winnipeg, Jun 30); Prince Edward Island (July);
+  Newfoundland (flew to Stephenville Crossing, walked LaManche to St. John's);
+  the Maritimes; Quebec (Montreal splash, Sep 1); Windsor (Sep 26).
+- About 11,000 miles. Earlier she had been turned back at the Ambassador
+  Bridge for having no money. This time she crossed with $100 and mailed it
+  back from the first post office [115].
+
+THIRD PILGRIMAGE: about 1957/58 - Oct 28, 1964 (map: 88 events in 28 states)
+- Aim: walk into "every city of over 25,000 population" in the US and
+  Canada [158, 168, 170, 173], with a new goal of 25,000 miles. New tunic:
+  "Walking 25,000 Miles for World Peace" (first seen in Dec 1958) [125].
+- A yearly rhythm settled in: about 2,000 counted miles a year, 1,000 north in
+  summer and 1,000 south or west in winter [125, 139]. She walked about nine
+  months a year; July, August and December were for speaking tours [163].
+- Highlights: the Florida walk (winter 1957-58, 1,000 miles) [124];
+  California and the West (1959); the Northwest and Utah (1959); Arizona and
+  New Mexico (winter 1959-60); the Dakotas and Nebraska (1960); Texas (winter
+  1960-61: Fort Worth, Dallas, San Antonio, Brownsville, Corpus Christi,
+  Beaumont, Houston, El Paso); Iowa, Minnesota, Wisconsin and Illinois
+  (1961); Arkansas, Indiana (1962); Mississippi and New York (1963); the
+  Carolinas, Virginia and New Jersey (1964).
+- Ended at the White House gate, Washington, Oct 28, 1964, at 25,000 counted
+  miles [175, 176, 177]. About 28-29 pairs of shoes and 12 tunics by then
+  [173].
+- REFINEMENT NOTE: there are no clippings from early 1958 to Dec 1958. In
+  1969 she said she took "a year off for speaking dates" between each of the
+  first three pilgrimages [190], and in 1973 that the third "took seven
+  years" [197]. So the third may properly start in late 1958 (California),
+  with 1958 a year off. The Florida walk would then be a bridge between them.
+  The button currently starts at Nov 1957.
+
+FOURTH PILGRIMAGE: 1965-68 (map: 22 events in 14 states)
+- After 25,000 she stopped counting miles. Her new tunic legend was "25,000
+  Miles on Foot for World Peace" [028, 131]. Walks became "much more
+  leisurely" [181].
+- A four-year circuit of the country "concentrating on the Midwest" [182,
+  184, 186]. Country roads and footpaths instead of highways [183]; rides
+  when convenient by 1968 [187].
+- Known stops: Los Angeles (Dec 1965), Santa Fe (Oct 1966), Seattle (1966),
+  Chicago and Milwaukee (1967), Salina (Oct 1967), Indiana and Ohio (spring
+  1968), Silver Spring, MD (Oct 1968).
+- Sparse coverage: only 12 clippings for these four years.
+
+FIFTH PILGRIMAGE: 1969-72 (map: 17 events in 11 states)
+- Began at a Los Angeles press conference in January 1969, heading to San
+  Diego and Florida. She skipped her usual year off "because of the world
+  situation" (Vietnam) [188, 190].
+- Known stops: Seattle area (Jun 1969), Pine Bluff, AR (Feb 1971),
+  Bluffton, OH (May 1972), Springfield, VT (Jul 1972), Buffalo and
+  Princeton (fall 1972).
+- By 1972 she was "all booked up until 1977" [193] and hitchhiked openly
+  [195].
+- The sparsest stretch in the archive: 6 clippings in four years.
+
+SIXTH PILGRIMAGE: Dec 1972 - Feb 1978 (map: 54 events in 24 states)
+- Began in southern California around December 1972 [197]. It covered the
+  48 states in 1973-77; California alone took eight months [204].
+- Priorities now: speaking first, mail second, walking third [197, 204].
+- Route: California (1973; Grass Valley in May), Oregon and Washington
+  (summer 1973), Southern California again (winter 1973-74), Arizona
+  (spring 1974), the 1975 Plains (Oklahoma, Kansas, Nebraska), Alaska and
+  Hawaii (summer 1975, a trip paid for by a businessman) [216], Texas
+  (Jan-Feb 1976), Tennessee and Kentucky (spring 1976), Illinois, Michigan,
+  Ohio and Virginia (summer-fall 1976), the Carolinas and Virginia (spring
+  1977), Maryland and New England (summer 1977), New Jersey (fall 1977), and
+  Florida (Dec 1977 - Feb 1978).
+- Ended in Florida at the end of February 1978 [241].
+
+SEVENTH PILGRIMAGE: Mar 1978 - Jul 7, 1981 (map: 34 events in 14 states)
+- Began in California in March 1978 [239, 241]. Planned as a six-year route
+  through the 48 states, to end about 1983-84 [257, 267]. Instead of
+  zig-zagging she made "loops" to reach places she had missed [253].
+- Route: the Bay Area (1978); North County San Diego (Jan 1979); Arizona
+  and New Mexico (late 1979); West Texas (Jan-Feb 1980); Missouri (April
+  1980); a second Hawaii trip, leading a tour of 15 (August 1980) [256];
+  Bismarck and the Dakotas, and Minnesota (fall 1980); Kansas and Oklahoma
+  (Nov-Dec 1980); Dallas and the Metroplex (winter 1980-81); New Orleans
+  (Mar 1981); Indiana and Wisconsin (June 1981).
+- Nominated for the Nobel Peace Prize in 1981 [267]. Failing eyesight meant
+  more rides [269].
+- Ended with her death on Jul 7, 1981. She was a passenger in a car hit
+  head-on on Indiana 23 north of Knox, Indiana, on the way to a talk. Her
+  last talks were at Valparaiso on Jul 5, and her last radio interview was on
+  WKVI, Knox, on Jul 6 [262-268, 272].
+
+
+3. CAVEATS
+
+- Event counts per pilgrimage reflect what the clipping archive happens to
+  hold, not how active she was. The 1965-72 pilgrimages are thinly covered.
+- Several sources give conflicting dates for her early life (inner peace
+  "23", "30", "35" years ago; the 45-day fast placed "in 1954" and "while
+  making up her mind"). See the summaries in the notes files.
+- Her own pilgrimage numbering is consistent from 1972 on: the sixth began in
+  1972/73 and the seventh in 1978. One 1976 article [221] says "seven times",
+  which probably counts the Alaska-Hawaii trip as a crossing.
