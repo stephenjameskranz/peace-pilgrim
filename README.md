@@ -64,7 +64,7 @@ The clippings are being re-read year by year for her status over time (miles, sh
 
 ## The timeline
 
-`timeline/` is a chronological list of every event, grouped by pilgrimage and year, with her status at the time and links to the clipping scans. Like the map and charts, it reads the generated GeoJSON and status files, so it updates on rebuild. Its pilgrimage windows mirror `PILGRIMAGES` in `map/map.js`; change both together. Each entry links to the map (`map/#E0123` opens that event).
+`timeline/` is a chronological list of every event, grouped by pilgrimage and year, with her status at the time and links to the clipping scans. Like the map and charts, it reads the generated GeoJSON and status files, so it updates on rebuild. Its pilgrimage windows mirror `PILGRIMAGES` in `map/map.js`; change both together. Each entry links to the map (`map/#E0123` opens that event). A small map beside the list (above it on phones) follows the entry being read: past stops solid, the path drawn up to that point; clicking a dot jumps to its entry.
 
 ## Checking the data
 
