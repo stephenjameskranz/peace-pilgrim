@@ -1,7 +1,7 @@
 # Minimal static web server for previewing the map locally: http://localhost:8642/map/
 param([int]$Port = 8642, $root = (Split-Path $PSScriptRoot -Parent))
 $types = @{ '.html' = 'text/html; charset=utf-8'; '.js' = 'text/javascript; charset=utf-8'; '.css' = 'text/css; charset=utf-8'
-  '.json' = 'application/json'; '.geojson' = 'application/geo+json'; '.svg' = 'image/svg+xml'; '.png' = 'image/png'; '.ico' = 'image/x-icon' }
+  '.json' = 'application/json'; '.geojson' = 'application/geo+json'; '.svg' = 'image/svg+xml'; '.png' = 'image/png'; '.ico' = 'image/x-icon'; '.md' = 'text/markdown; charset=utf-8' }
 $listener = New-Object System.Net.HttpListener
 $listener.Prefixes.Add("http://localhost:$Port/")
 $listener.Start()

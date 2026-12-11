@@ -2,7 +2,9 @@
 
 Page: https://www.peacepilgrim.org/articles-about-peace-pilgrim
 
-Found while reading every clipping linked from the page (November 2026). Each item gives the entry as it appears on the page, what looks wrong, and the evidence. Items marked **(check)** are likely but not certain.
+Found while reading every clipping linked from the page, November–December 2026, while building a documented map of her journey (peace-pilgrim.moop.earth). Offered with thanks for the archive, which made the project possible.
+
+Each item gives the entry as it appears on the page, what looks wrong, and the evidence. Items marked **(check)** are likely but not certain. Numbers like #068 are our own running count of the linked clippings, in page order, to help find an entry.
 
 ## 1. Wrong state or place
 
@@ -31,6 +33,9 @@ Found while reading every clipping linked from the page (November 2026). Each it
 | 1979 – North Arizona | **Flagstaff AZ** (Arizona Daily Sun) | Talk at Northern Arizona University. |
 | 1979 – New Mexico: photo and caption | **Santa Fe NM** (The New Mexican) | Photo credit. |
 | 1957 – St. Johns Canada (two entries) | **St. John's NL** | Gower Street United Church; Topsail Road. Spelling: St. John's. |
+| 1953 – North PA: Peace Pilgrim Walks To Nation's Capital | **Wayne PA** (The Suburban & Wayne Times) | Masthead. |
+| 1964 – Miami FL | Datelined **Palm Beach FL** | Dateline of the article. |
+| 1969 June – Seattle Times | **Des Moines WA** (south of Seattle), Fri June 20, 1969 | Text and hand date. |
 
 ## 2. Wrong or uncertain date
 
@@ -38,8 +43,8 @@ Found while reading every clipping linked from the page (November 2026). Each it
 |---|---|---|
 | 1953 Jan 14 – Sacramento CA: Peace Pilgrim Hits Broad Highway | Move to **1955 Jan 14** (duplicate) | Links a 1955 file; the same article is listed again under 1955 Jan 14. |
 | 1957 Jan 26 – Ontario, Canada: 'Pilgrim' Names Park (Windsor) | **1957 Sept 26** | Clipping is hand-dated September 26, 1957, and says "56 months since January 1953". |
-| 1973 – Canada: Pilgrim's Home? 'Everywhere' | **1957** (about June 30 – July 4) | Her tunic reads "Ten Thousand Miles on Foot for World Peace"; the 10,400-mile count and the BC–Alberta–Saskatchewan route match summer 1957. |
-| 1959 June 28 – Salem OR: Peace Pilgrim still walking for the world | **1973** (hand-dated 6-28-73) | The writer recalls interviewing her in 1959 "14 years ago". The link is the same file as the 1973 June 18 Salem entry. |
+| 1973 – Canada: Pilgrim's Home? 'Everywhere' | **June 30, 1957** | Her tunic reads "Ten Thousand Miles on Foot for World Peace"; the 10,400-mile count and the BC–Alberta–Saskatchewan route match summer 1957. |
+| 1959 June 28 – Salem OR: Peace Pilgrim still walking for the world | **June 18, 1973** | The writer recalls interviewing her in 1959 "14 years ago". It is the same Capital Journal article as the 1973 June 18 Salem entry, whose scan shows the masthead: Monday, June 18, 1973. |
 | 1950s – Lee Summit MO: photo & caption | **1964 or later** | Her tunic reads "25,000 Miles on Foot for World Peace" and says the miles are finished (reached 1964). |
 | 1950s – Washington DC Globe Democrat | **Nov 1953** | Text is the Peacemaker item of Nov 26, 1953; the photo is the St. Louis Globe-Democrat photo of July 1953. |
 | 1955 – Missoula MT | **About June 1955** (listed at end of 1955) | 6,200 miles reported; she reached 6,500 by Mitchell SD in late July 1955. |
@@ -52,6 +57,11 @@ Found while reading every clipping linked from the page (November 2026). Each it
 | 1962 – Lewisville AR | **Early April 1962** (check) | Hand date partly legible (possibly April 8); she was in Indiana by April 21. |
 | 1957 – Gainesville FL | **Late 1957 or early 1958** (check) | 11,350 miles counted and all Canadian provinces already walked (completed summer 1957). |
 | 1964 Nov 1 – San Jose CA: Pilgrim photo and caption | Photo taken in **Washington DC** around Oct 28–31, 1964 | UPI photo at the White House gate. |
+| 1950s – (The Churchman) | **Late 1953** (check) | Content matches the end of the first pilgrimage. |
+| 1966 – Santa Fe NM | **Oct 13, 1966** | Credit line: Santa Fe New Mexican, Oct 13, 1966. |
+| 1969 – Los Angeles Times (two entries) | **About Jan 12, 1969**; one story (text + photos) | The start of the fifth pilgrimage in Los Angeles. |
+| 1973 – Detroit MI | **About August 1976** (check) | She was on the West Coast throughout 1973; she spoke in Detroit in August 1976. |
+| 1980 – Arlington | **Nov–Dec 1980** (check) | A Topeka clipping of fall 1980 says she was heading to Dallas next. |
 
 ## 3. Broken, missing or swapped links
 
@@ -83,8 +93,17 @@ Other link problems:
 - 1973 Dec 16 – 21 Years of Wandering → Pasadena CA (Pasadena Star-News)
 - 1981 Aug 15 – 'Peace Pilgrim' traffic victim → Yankton SD (Yankton Daily Press & Dakotan)
 - 1977 – My walking stops when we attain outer and inner peace (photo) → probably the Raleigh Times, March 1, 1977 (same photo)
+- 1953 (no place; #068) → New York, probably The Catholic Worker
+- Photos by Mark Henle (no publication; #191) → probably The Arizona Republic, 1974 or 1979 (check)
 
-## 6. Spelling and typing
+## 6. Same article listed more than once, or split across entries
+
+These are not errors, but noting them may help readers who think they are separate stories.
+
+- **The same article twice:** 1953 "Ag" and St. Louis; the two 1953 Chicago Sun-Times entries; the two 1953 Bloomington entries; Sacramento 1953 (a JPG) and Sacramento 1955 Jan 14; Peace News (two entries); Salem 1959 and Salem 1973; the Tyler TX and "Fort Worth" 1960 entries.
+- **One article in pieces:** Butte 1959 (the Montana Standard and Butte Daily Post versions; one is shortened); Omaha 1960 (three entries); Vinton IA 1961 (two); New Brunswick NJ 1964 (photo and text); Los Angeles Times 1969 (two); and several later stories split into photo and text entries, 1973–1981.
+
+## 7. Spelling and typing
 
 | On the page | Correction |
 |---|---|

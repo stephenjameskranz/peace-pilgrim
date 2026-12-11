@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peace Pilgrim · Possible corrections to the clipping archive</title>
+<style>
+  :root { --ink: #1b1b1b; --ink-2: #5f5f5f; --ink-3: #6b6b6b; --rule: #e4e4e4; --soft: #f6f6f6; --accent: #2563eb; --mark: #fff4c2;
+    --font: "Helvetica Neue", Helvetica, Arial, system-ui, sans-serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: var(--font); color: var(--ink); background: #fff; line-height: 1.5; }
+  a { color: var(--accent); }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 32px 24px 64px; }
+  .back { font-size: 14px; margin: 0 0 18px; display: flex; gap: 16px; flex-wrap: wrap; }
+  .back a { text-decoration: none; } .back a:hover { text-decoration: underline; }
+  .eyebrow { margin: 0 0 6px; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
+  h1 { margin: 0 0 12px; font-size: 28px; line-height: 1.2; font-weight: 600; text-wrap: balance; }
+  .intro p { margin: 0 0 10px; font-size: 15px; color: var(--ink-2); max-width: 720px; text-wrap: pretty; }
+  .intro p:first-child { color: var(--ink); }
+  .tools { display: flex; gap: 10px; flex-wrap: wrap; margin: 18px 0 8px; }
+  .tools button, .tools a { font: inherit; font-size: 14px; padding: 7px 14px; border: 1px solid var(--ink); background: #fff; color: var(--ink); border-radius: 4px; cursor: pointer; text-decoration: none; }
+  .tools button:hover, .tools a:hover { background: var(--ink); color: #fff; }
+  .tools .primary { background: var(--ink); color: #fff; }
+  .tools .primary:hover { opacity: .85; }
+  .tools .note { font-size: 13px; color: var(--ink-3); align-self: center; }
+
+  nav.toc { margin: 22px 0 8px; padding: 14px 16px; background: var(--soft); }
+  nav.toc h2 { margin: 0 0 6px; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); font-weight: 600; }
+  nav.toc ol { margin: 0; padding-left: 20px; columns: 2; column-gap: 32px; font-size: 14.5px; }
+  nav.toc li { margin: 2px 0; break-inside: avoid; }
+  nav.toc .n { color: var(--ink-3); font-size: 13px; }
+
+  section.sec { margin-top: 36px; }
+  section.sec > h2 { margin: 0 0 10px; padding-top: 14px; border-top: 2px solid var(--ink); font-size: 20px; font-weight: 600; display: flex; align-items: baseline; gap: 10px; }
+  section.sec > h2 .n { font-size: 13px; font-weight: 400; color: var(--ink-3); }
+  section.sec p { margin: 8px 0; font-size: 14.5px; text-wrap: pretty; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; margin: 8px 0; }
+  th { text-align: left; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); font-weight: 600; padding: 6px 10px 6px 0; border-bottom: 1px solid var(--ink); }
+  td { vertical-align: top; padding: 9px 12px 9px 0; border-bottom: 1px solid var(--rule); text-wrap: pretty; }
+  td:first-child { width: 34%; }
+  td:nth-child(2) { width: 28%; }
+  td strong, li strong { background: var(--mark); font-weight: 600; padding: 0 2px; }
+  tr.check td:nth-child(2)::after, li.check::after { content: "check"; display: inline-block; margin-left: 6px; font-size: 11px; letter-spacing: .05em; text-transform: uppercase; color: var(--ink-2); border: 1px solid #b5b5b5; border-radius: 3px; padding: 0 4px; vertical-align: 1px; }
+  ul { margin: 8px 0; padding-left: 20px; font-size: 14.5px; }
+  ul li { margin: 6px 0; text-wrap: pretty; }
+  code { font-family: ui-monospace, Consolas, monospace; font-size: 12.5px; background: var(--soft); padding: 1px 4px; border-radius: 3px; overflow-wrap: anywhere; }
+  .foot { margin-top: 40px; padding-top: 14px; border-top: 1px solid var(--rule); font-size: 13px; color: var(--ink-2); }
+
+  @media (max-width: 700px) {
+    .wrap { padding: 22px 16px 48px; }
+    h1 { font-size: 23px; }
+    nav.toc ol { columns: 1; }
+    table, thead, tbody, tr, td { display: block; width: 100% !important; }
+    thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
+    tr { padding: 10px 0; border-bottom: 1px solid var(--rule); }
+    td { border: 0; padding: 2px 0; }
+    td::before { content: attr(data-label); display: block; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); margin-top: 4px; }
+  }
+  @media print {
+    .back, .tools, nav.toc { display: none; }
+    .wrap { max-width: none; padding: 0; }
+    body { font-size: 11pt; }
+    a { color: inherit; text-decoration: none; }
+    td strong, li strong { background: none; font-weight: 700; }
+    section.sec { break-inside: auto; }
+    tr { break-inside: avoid; }
+    .foot::after { content: " · " attr(data-url); }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="back"><a href="../">← Peace Pilgrim</a><a href="../map/">The map</a><a href="../timeline/">The timeline</a></p>
+  <p class="eyebrow">For Friends of Peace Pilgrim</p>
+  <h1 id="title">Possible corrections to the clipping archive</h1>
+  <div class="intro" id="intro"></div>
+  <div class="tools">
+    <button type="button" class="primary" id="print">Print or save as PDF</button>
+    <button type="button" id="copy">Copy as text</button>
+    <a href="../index-corrections.md" download="peace-pilgrim-archive-corrections.md">Download (Markdown)</a>
+    <span class="note" id="copied" aria-live="polite"></span>
+  </div>
+  <nav class="toc" aria-label="Sections"><h2>Sections</h2><ol id="toc"></ol></nav>
+  <main id="body"><p>Loading…</p></main>
+  <p class="foot" id="foot" data-url="peace-pilgrim.moop.earth/corrections/">The source of this page is <code>index-corrections.md</code> in the project. Highlighted text is the suggested correction.</p>
+</div>
+<script>
+(function () {
+  const esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  // inline markdown: code, bold, italic, links, bare URLs
+  function inline(s) {
+    const codes = [];
+    s = s.replace(/`([^`]+)`/g, (_, c) => { codes.push(c); return `\u0000${codes.length - 1}\u0000`; });
+    s = esc(s)
+      .replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>')
+      .replace(/(^|[\s(])(https?:\/\/[^\s<)]+)/g, '$1<a href="$2" target="_blank" rel="noopener">$2</a>')
+      .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+      .replace(/(^|[^*\w])\*([^*\s][^*]*?)\*(?!\w)/g, '$1<em>$2</em>');
+    return s.replace(/\u0000(\d+)\u0000/g, (_, i) => `<code>${esc(codes[+i])}</code>`);
+  }
+  const cells = line => line.trim().replace(/^\||\|$/g, '').split('|').map(c => c.trim());
+  const isCheck = s => /\(check\)/i.test(s);
+  const dropCheck = s => s.replace(/\s*\(check\)/ig, '');
+
+  function render(md) {
+    const lines = md.replace(/\r/g, '').split('\n');
+    let title = '', intro = [], sections = [], cur = null, para = [];
+    const flush = () => { if (para.length) { const html = `<p>${inline(para.join(' '))}</p>`; cur ? cur.html.push(html) : intro.push(html); para = []; } };
+    for (let i = 0; i < lines.length; i++) {
+      const L = lines[i];
+      if (/^# /.test(L)) { flush(); title = L.slice(2).trim(); continue; }
+      if (/^## /.test(L)) { flush(); cur = { title: L.slice(3).trim(), html: [], count: 0 }; sections.push(cur); continue; }
+      if (/^\|/.test(L)) {
+        flush();
+        const head = cells(L); i += 1;              // skip the |---| row
+        const rows = [];
+        while (i + 1 < lines.length && /^\|/.test(lines[i + 1])) { i++; rows.push(cells(lines[i])); }
+        const body = rows.map(r => `<tr${r.some(isCheck) ? ' class="check"' : ''}>${r.map((c, k) => `<td data-label="${esc(head[k] || '')}">${inline(dropCheck(c))}</td>`).join('')}</tr>`).join('');
+        const t = `<table><thead><tr>${head.map(h => `<th scope="col">${inline(h)}</th>`).join('')}</tr></thead><tbody>${body}</tbody></table>`;
+        if (cur) { cur.html.push(t); cur.count += rows.length; } else intro.push(t);
+        continue;
+      }
+      if (/^- /.test(L)) {
+        flush();
+        const items = [L.slice(2)];
+        while (i + 1 < lines.length && /^- /.test(lines[i + 1])) { i++; items.push(lines[i].slice(2)); }
+        const u = `<ul>${items.map(it => `<li${isCheck(it) ? ' class="check"' : ''}>${inline(dropCheck(it))}</li>`).join('')}</ul>`;
+        if (cur) { cur.html.push(u); cur.count += items.length; } else intro.push(u);
+        continue;
+      }
+      if (!L.trim()) { flush(); continue; }
+      para.push(L.trim());
+    }
+    flush();
+
+    if (title) document.getElementById('title').textContent = title.replace(/^Possible corrections to the /, 'Possible corrections to the ');
+    document.getElementById('intro').innerHTML = intro.join('');
+    const slug = s => 's-' + s.toLowerCase().replace(/^\d+\.\s*/, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    document.getElementById('toc').innerHTML = sections.map(s => `<li><a href="#${slug(s.title)}">${inline(s.title.replace(/^\d+\.\s*/, ''))}</a> <span class="n">(${s.count})</span></li>`).join('');
+    document.getElementById('body').innerHTML = sections.map(s =>
+      `<section class="sec" id="${slug(s.title)}" aria-labelledby="${slug(s.title)}-h"><h2 id="${slug(s.title)}-h">${inline(s.title)} <span class="n">${s.count} item${s.count === 1 ? '' : 's'}</span></h2>${s.html.join('')}</section>`).join('');
+    if (location.hash) { const el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); }
+  }
+
+  let RAW = '';
+  fetch('../index-corrections.md', { cache: 'no-cache' })
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.text(); })
+    .then(t => { RAW = t; render(t); })
+    .catch(() => { document.getElementById('body').innerHTML = '<p>Could not load the corrections list.</p>'; });
+
+  document.getElementById('print').addEventListener('click', () => window.print());
+  document.getElementById('copy').addEventListener('click', async () => {
+    const out = document.getElementById('copied');
+    try {
+      // plain text: the markdown without table rules and emphasis marks, readable in an email
+      const text = RAW.replace(/\r/g, '').split('\n')
+        .filter(l => !/^\|[-\s|]+\|$/.test(l))
+        .map(l => /^\|/.test(l) ? '• ' + l.replace(/^\||\|$/g, '').split('|').map(c => c.trim()).join(' — ') : l)
+        .join('\n').replace(/\*\*/g, '').replace(/`/g, '') + '\n\nOnline: https://peace-pilgrim.moop.earth/corrections/\n';
+      await navigator.clipboard.writeText(text);
+      out.textContent = 'Copied. Paste it into an email.';
+    } catch (e) { out.textContent = 'Copy did not work here; use Download instead.'; }
+  });
+})();
+</script>
+</body>
+</html>
