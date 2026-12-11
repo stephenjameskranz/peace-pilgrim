@@ -28,6 +28,7 @@ $script:PlaceOverrides = @{
   'Philadelphia area / Bucks-Montgomery Co.' = 'Horsham, Pennsylvania, USA|city'
   'Goerke''s Corners (Brookfield)' = 'Brookfield, Wisconsin, USA|city'
   'Stamps (Lafayette County)' = 'Stamps, Arkansas, USA|city'
+  'California (Moniteau County)' = 'California, Moniteau County, Missouri, USA|city'
   'Spokane to Helena' = 'Spokane, Washington, USA|city (first of several)'
   'Detroit - Ambassador Bridge' = 'Ambassador Bridge, Detroit, Michigan, USA|landmark'
   'San Francisco (Golden Gate Bridge)' = 'Golden Gate Bridge, San Francisco, USA|landmark'
