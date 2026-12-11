@@ -6,6 +6,12 @@
       "runtimeExecutable": "powershell",
       "runtimeArgs": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "scripts/serve.ps1"],
       "port": 8642
+    },
+    {
+      "name": "moop",
+      "runtimeExecutable": "powershell",
+      "runtimeArgs": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "scripts/serve.ps1", "-Port", "8643", "-root", "C:/Users/steph/Documents/GitHub/moop-earth"],
+      "port": 8643
     }
   ]
 }
