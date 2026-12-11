@@ -21,7 +21,7 @@ a:hover { text-decoration: underline; }
 
 /* Sidebar: intro, time filters, event list (popups are panned clear of it, see panelPadding in map.js) */
 .panel {
-  position: absolute; top: 16px; left: 16px; bottom: 16px; z-index: 1000;
+  position: absolute; top: 16px; left: 16px; bottom: auto; max-height: calc(100% - 32px); z-index: 1000;
   width: min(360px, calc(100vw - 32px));
   display: flex; flex-direction: column;
   background: var(--paper);
@@ -31,6 +31,8 @@ a:hover { text-decoration: underline; }
 .side-time { padding: 12px 20px 14px; border-top: 1px solid var(--rule); }
 .side-list { flex: 0 0 auto; min-height: 0; display: flex; flex-direction: column; border-top: 1px solid var(--rule); }
 .side-list.is-open { flex: 1 1 auto; }
+/* the panel is only as tall as its contents, and full height while the event list is open */
+@media (min-width: 760px) { .panel.list-open { bottom: 16px; } }
 .panel > .credit { margin-top: auto; }
 .panel > .credit { padding: 10px 20px 12px; border-top: 1px solid var(--rule); }
 .side-h { margin: 0; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink); font-weight: 600; }

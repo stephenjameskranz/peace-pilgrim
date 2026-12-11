@@ -398,7 +398,7 @@
       L.polyline([[a.__coords[1], a.__coords[0]], [b.__coords[1], b.__coords[0]]], {
         pane: 'paths', interactive: false,
         color: solid ? '#3d3d3d' : '#6b6b6b',
-        weight: solid ? 2 : 1.6,
+        weight: solid ? 1.4 : 1.6,
         opacity: solid ? 0.75 : 0.7,
         dashArray: solid ? null : '5 6',
         lineCap: 'round'
@@ -415,6 +415,7 @@
     listToggle.setAttribute('aria-expanded', String(open));
     document.getElementById('event-list').hidden = !open;
     listToggle.closest('.side-list').classList.toggle('is-open', open);
+    document.getElementById('intro').classList.toggle('list-open', open);
     if (open) { const cur = document.querySelector('.ev.is-current'); if (cur) cur.scrollIntoView({ block: 'nearest' }); }
   });
 
