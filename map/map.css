@@ -29,7 +29,9 @@ a:hover { text-decoration: underline; }
 }
 .side-head { padding: 18px 20px 12px; }
 .side-time { padding: 12px 20px 14px; border-top: 1px solid var(--rule); }
-.side-list { flex: 1; min-height: 0; display: flex; flex-direction: column; border-top: 1px solid var(--rule); }
+.side-list { flex: 0 0 auto; min-height: 0; display: flex; flex-direction: column; border-top: 1px solid var(--rule); }
+.side-list.is-open { flex: 1 1 auto; }
+.panel > .credit { margin-top: auto; }
 .panel > .credit { padding: 10px 20px 12px; border-top: 1px solid var(--rule); }
 .side-h { margin: 0; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink); font-weight: 600; }
 .side-h-sub { font-size: 12px; color: var(--ink-3); padding: 0; margin-bottom: 6px; }
@@ -212,7 +214,14 @@ p, li, .pp-item-text, .pp-src-meta, .pp-note, .pp-activity, .lede, .credit { tex
 .chip:focus-visible, .btn-play:focus-visible, .ev:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
 /* ---------- Event list ---------- */
-.list-head { display: flex; align-items: baseline; justify-content: space-between; padding: 12px 20px 8px; }
+.list-h { margin: 0; }
+.list-head { display: flex; align-items: center; gap: 8px; width: 100%; padding: 12px 20px; min-height: 44px; font: inherit; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; font-weight: 600; color: var(--ink); background: none; border: 0; cursor: pointer; text-align: left; }
+.list-head:hover { background: #f6f6f6; }
+.list-head:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.list-head .list-count { margin-left: auto; letter-spacing: 0; text-transform: none; font-weight: 400; }
+.list-caret { width: 0; height: 0; border-left: 5px solid var(--ink); border-top: 4px solid transparent; border-bottom: 4px solid transparent; transition: transform .15s; }
+.list-head[aria-expanded="true"] .list-caret { transform: rotate(90deg); }
+.event-list[hidden] { display: none; }
 .list-count { font-size: 12px; color: var(--ink-3); }
 .event-list { list-style: none; margin: 0; padding: 0 8px 8px; overflow-y: auto; flex: 1; min-height: 0; }
 .event-list li { border-bottom: 1px solid #f1f1f1; }
@@ -237,7 +246,7 @@ p, li, .pp-item-text, .pp-src-meta, .pp-note, .pp-activity, .lede, .credit { tex
   .side-head { padding: 12px 14px 8px; }
   .side-head .lede { display: none; }
   .side-time { padding: 8px 14px 10px; }
-  .list-head { padding: 8px 14px 6px; }
+  .list-head { padding: 8px 14px; }
   .panel > .credit { display: none; }
   .leaflet-top.leaflet-right { top: auto; bottom: 64px; }
 }

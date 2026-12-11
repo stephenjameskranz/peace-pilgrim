@@ -42,19 +42,20 @@
       <legend class="side-h-sub">Path</legend>
       <label class="toggle"><input type="checkbox" id="show-path" checked> Show path in date order</label>
       <label class="toggle"><input type="checkbox" id="known-only"> Known points only</label>
-      <label class="toggle"><input type="checkbox" id="connect-all"> Connect every point, even across long gaps</label>
     </fieldset>
   </section>
 
   <section class="side-list" aria-labelledby="list-h">
-    <div class="list-head">
-      <h2 id="list-h" class="side-h">Events</h2>
-      <span id="list-count" class="list-count" aria-live="polite"></span>
-    </div>
-    <ol id="event-list" class="event-list"></ol>
+    <h2 id="list-h" class="side-h list-h">
+      <button type="button" id="list-toggle" class="list-head" aria-expanded="false" aria-controls="event-list">
+        <span class="list-caret" aria-hidden="true"></span><span>Events</span>
+        <span id="list-count" class="list-count" aria-live="polite"></span>
+      </button>
+    </h2>
+    <ol id="event-list" class="event-list" hidden></ol>
   </section>
 
-  <p class="credit"><a href="../">All Peace Pilgrim pages</a> · <a href="../timeline/">Timeline</a> ·<a href="../charts/">Charts: miles and shoes over time</a> ·Clippings:<a href="https://www.peacepilgrim.org/articles-about-peace-pilgrim" target="_blank" rel="noopener">Friends of Peace Pilgrim archive<span class="sr-only"> (opens in a new tab)</span></a></p>
+  <p class="credit"><a href="../">Peace Pilgrim tribute</a> · <a href="../timeline/">Timeline</a> · <a href="../charts/">Charts</a> · Clippings: <ahref="https://www.peacepilgrim.org/articles-about-peace-pilgrim" target="_blank" rel="noopener">Friends of Peace Pilgrim archive<span class="sr-only"> (opens in a new tab)</span></a></p>
 </aside>
 
 <main id="map" role="region" aria-label="Map of Peace Pilgrim's documented locations"></main>

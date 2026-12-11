@@ -43,7 +43,7 @@
   }
 
   // ---------- encoding: what each dot says ----------
-  // colour = certainty, fill vs ring = place precision, size = date precision
+  // color = certainty of time and place, fill vs ring = place precision; one size for all
   const CERTAINTY = {
     'Known': { cls: 'c-known', label: 'Known', rank: 3 },
     'Known place / approx. date': { cls: 'c-approx', label: 'Known place, approximate date', rank: 2 },
@@ -51,13 +51,8 @@
   };
   const certOf = p => CERTAINTY[p.certainty] || CERTAINTY['Probable'];
   const isApproxPlace = p => /^(state|region)/.test(p.geo_level || '');
-  function sizeOf(p) {
-    const n = days(p.date_start, p.date_end);
-    if (n <= 1) return { cls: 's-day', z: 300 };
-    if (n <= 10) return { cls: 's-week', z: 200 };
-    if (n <= 45) return { cls: 's-month', z: 100 };
-    return { cls: 's-long', z: 0 };
-  }
+  // one dot size for all; better-evidenced dots sit on top
+  const sizeOf = p => ({ cls: 's-week', z: (CERTAINTY[p.certainty] || CERTAINTY['Probable']).rank * 100 });
   const placeOf = p => [p.city, p.state_province, p.country && p.country !== 'USA' ? p.country : ''].filter(Boolean).join(', ');
 
   // ---------- popup content ----------
@@ -278,18 +273,11 @@
     div.innerHTML = `
       <details open>
         <summary>How to read the dots</summary>
-        <div class="lg-h">Colour: how sure</div>
+        <div class="lg-h">Color: certainty of time and place</div>
         <ul>
           <li><span class="pp-dot c-known s-week"></span>Known: a source places her there then</li>
           <li><span class="pp-dot c-approx s-week"></span>Known place, approximate date</li>
           <li><span class="pp-dot c-probable s-week"></span>Probable: on a reported or planned route</li>
-        </ul>
-        <div class="lg-h">Size: how exact the date is</div>
-        <ul class="lg-sizes">
-          <li><span class="pp-dot c-approx s-day"></span>day</li>
-          <li><span class="pp-dot c-approx s-week"></span>week</li>
-          <li><span class="pp-dot c-approx s-month"></span>month</li>
-          <li><span class="pp-dot c-approx s-long"></span>longer</li>
         </ul>
         <div class="lg-h">Shape: how exact the place is</div>
         <ul>
@@ -299,10 +287,8 @@
         </ul>
         <div class="lg-h">Path: in date order</div>
         <ul>
-          <li><span class="lg-line solid" aria-hidden="true"></span>Two Known points, within two weeks</li>
-          <li><span class="lg-line dashed" aria-hidden="true"></span>An approximate end, or a gap of up to four months</li>
-          <li><span class="lg-line none" aria-hidden="true"></span>No line across longer gaps</li>
-          <li><span class="lg-line dotted" aria-hidden="true"></span>Longer gaps, with "Connect every point" on</li>
+          <li><span class="lg-line solid" aria-hidden="true"></span>Between two Known points</li>
+          <li><span class="lg-line dashed" aria-hidden="true"></span>Where either end has an approximate date or a probable place</li>
         </ul>      </details>`;
     L.DomEvent.disableClickPropagation(div);
     L.DomEvent.disableScrollPropagation(div);
@@ -392,10 +378,10 @@
   });
 
   // ---------- straight-line path ----------
-  // Uses events dated to within about a month at a named town or site, ordered by the middle of their date window.
-  const PATH_MAX_SPAN = 45, SOLID_GAP = 14, BREAK_GAP = 120;
+  // Every point in date order (by the middle of its date window), at a named town or site and dated to within about a month.
+  // Solid between two Known points, dashed where either end is less certain.
+  const PATH_MAX_SPAN = 45;
   const showPathEl = document.getElementById('show-path'), knownOnlyEl = document.getElementById('known-only');
-  const connectAllEl = document.getElementById('connect-all');
   const mid = p => (Date.parse(p.date_start) + Date.parse(p.date_end || p.date_start)) / 2;
 
   function drawPath(shown) {
@@ -408,16 +394,8 @@
     for (let i = 1; i < pts.length; i++) {
       const a = pts[i - 1], b = pts[i];
       if (a.__coords.join() === b.__coords.join()) continue;           // same place: nothing to draw
-      const gap = (mid(b) - mid(a)) / 86400000;
-      const latlngs = [[a.__coords[1], a.__coords[0]], [b.__coords[1], b.__coords[0]]];
-      if (gap > BREAK_GAP) {                                           // long silence: a break, unless "connect every point" is on
-        if (connectAllEl.checked) L.polyline(latlngs, {
-          pane: 'paths', interactive: false, color: '#8a8a8a', weight: 1.2, opacity: 0.8, dashArray: '1 5', lineCap: 'round'
-        }).addTo(pathLayer);
-        continue;
-      }
-      const solid = gap <= SOLID_GAP && a.certainty === 'Known' && b.certainty === 'Known';
-      L.polyline(latlngs, {
+      const solid = a.certainty === 'Known' && b.certainty === 'Known';
+      L.polyline([[a.__coords[1], a.__coords[0]], [b.__coords[1], b.__coords[0]]], {
         pane: 'paths', interactive: false,
         color: solid ? '#3d3d3d' : '#6b6b6b',
         weight: solid ? 2 : 1.6,
@@ -427,9 +405,18 @@
       }).addTo(pathLayer);
     }
   }
-  showPathEl.addEventListener('change', () => { knownOnlyEl.disabled = connectAllEl.disabled = !showPathEl.checked; render(); });
+  showPathEl.addEventListener('change', () => { knownOnlyEl.disabled = !showPathEl.checked; render(); });
   knownOnlyEl.addEventListener('change', () => render());
-  connectAllEl.addEventListener('change', () => render());
+
+  // ---------- event list: a toggle, closed by default ----------
+  const listToggle = document.getElementById('list-toggle');
+  listToggle.addEventListener('click', () => {
+    const open = listToggle.getAttribute('aria-expanded') !== 'true';
+    listToggle.setAttribute('aria-expanded', String(open));
+    document.getElementById('event-list').hidden = !open;
+    listToggle.closest('.side-list').classList.toggle('is-open', open);
+    if (open) { const cur = document.querySelector('.ev.is-current'); if (cur) cur.scrollIntoView({ block: 'nearest' }); }
+  });
 
   // ---------- render: filter, regroup, redraw, list ----------
   const overlaps = p => p.date_start <= state.end && (p.date_end || p.date_start) >= state.start;
