@@ -111,7 +111,7 @@
 </head>
 <body>
 <header class="top">
-  <p class="back"><a href="../">← Peace Pilgrim tribute</a><a href="../map/">Map</a><a href="../charts/">Charts: miles and shoes</a></p>
+  <p class="back"><a href="../">← Peace Pilgrim tribute</a><a href="../map/">Map</a><a href="../charts/">Charts</a></p>
   <p class="eyebrow">Peace Pilgrim · 1952–1981</p>
   <h1>A timeline of her journey</h1>
   <p class="lede">Every documented stop, in date order, from the Appalachian Trail in 1952 to her death in 1981. Each entry links to the newspaper clippings it comes from. Her status at the time (miles counted, shoes worn out) is shown where a clipping reported it. Dates from undated clippings are estimates and say so.</p>
@@ -206,26 +206,22 @@
   const num = n => n.toLocaleString('en-US');
   const fmtObs = o => { const s = parse(o.d); return o.est ? `about ${MONTHS[s.m - 1]} ${s.y}` : `${MONTHS[s.m - 1]} ${s.d}, ${s.y}`; };
   const ref = o => o.url ? `<a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(fmtObs(o))}</a>` : esc(fmtObs(o));
-  function nearest(list, t, maxDays) {
-    let best = null, gap = Infinity;
-    for (const o of list) { const g = Math.abs(Date.parse(o.d) - t); if (g < gap) { best = o; gap = g; } }
-    return best && gap <= maxDays * DAY ? best : null;
-  }
-  // a figure from this event's own clipping wins, if it is dated near the event (not a look back at an earlier visit)
-  const own = (list, ids, t) => list.find(o => ids.has(o.src) && Math.abs(Date.parse(o.d) - t) <= 60 * DAY);
+  // Known figures only: reported in this entry's own clipping, on a known date, near the time of the event
+  // (not a look back at an earlier visit). No borrowing from nearby clippings, no estimated dates.
+  const own = (list, ids, t) => list.find(o => ids.has(o.src) && !o.est && Math.abs(Date.parse(o.d) - t) <= 60 * DAY);
   const END_COUNT = Date.parse('1964-10-28');
   function statusHtml(p) {
+    if (p.certainty === 'Probable') return '';   // a planned or estimated stop: the figure belongs to the clipping, not to this stop
     const t = midOf(p), ids = new Set((p.sources || []).map(s => s.id));
     const parts = [];
     if (t <= END_COUNT + 60 * DAY) {
-      const m = own(STATUS.miles, ids, t) || nearest(STATUS.miles, t, 21);
-      if (m) parts.push(`<b>${m.plus ? 'More than ' : 'About '}${num(m.v)} miles</b> counted (reported ${ref(m)})`);
+      const m = own(STATUS.miles, ids, t);
+      if (m) parts.push(`<b>${m.plus ? 'More than ' : m.approx ? 'About ' : ''}${num(m.v)} miles</b> counted (reported ${ref(m)})`);
     }
-    const s = own(STATUS.shoes, ids, t) || nearest(STATUS.shoes, t, 60);
+    const s = own(STATUS.shoes, ids, t);
     if (s) parts.push(`shoes: ${esc(s.text)} (reported ${ref(s)})`);
     return parts.length ? `<p class="ev-status">${parts.join(' · ')}</p>` : '';
   }
-
   function sourcesHtml(p) {
     const items = (p.sources || []).map(s => {
       const head = esc(s.headline || `Clipping ${s.id}`);
