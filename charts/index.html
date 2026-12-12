@@ -103,37 +103,6 @@
     <details><summary>About this chart</summary><p class="sub" style="margin-top:6px">Stops known only by state or region, and Alaska and Hawaii, are left out. Latitude 25° is about Miami, 30° Houston, 35° Memphis, 40° Philadelphia and Denver, 45° Minneapolis, 50° Winnipeg.</p></details>
   </section>
 
-  <section aria-labelledby="age-h">
-    <h2 id="age-h">How old she looked</h2>
-    <p class="sub">She rarely gave her age, so reporters guessed. The line is her real age (born July 18, 1908). Most guesses were years too young.</p>
-    <div class="chart" id="age-chart"></div>
-    <ul class="key" id="age-key"></ul>
-    <details><summary>Show the figures as a table</summary><div id="age-table"></div></details>
-  </section>
-
-  <section aria-labelledby="talk-h">
-    <h2 id="talk-h">Where she spoke</h2>
-    <p class="sub">Stops where a clipping mentions a talk, by type of place, per year. Only talks a newspaper happened to report, so the real numbers are far higher. A stop with talks in two kinds of place counts in both.</p>
-    <div class="chart" id="talk-chart"></div>
-    <ul class="key" id="talk-key"></ul>
-    <details><summary>Show the stops as a table</summary><div id="talk-table"></div></details>
-  </section>
-
-  <section aria-labelledby="pace-h">
-    <h2 id="pace-h">Miles a day</h2>
-    <p class="sub">What she told reporters about her daily walking. The answer barely changed in 27 years: about 25 miles a day, up to 50 when she had to.</p>
-    <div class="chart" id="pace-chart"></div>
-    <ul class="key" id="pace-key"></ul>
-    <details><summary>Show the figures as a table</summary><div id="pace-table"></div></details>
-  </section>
-
-  <section aria-labelledby="night-h">
-    <h2 id="night-h">Where she slept</h2>
-    <p class="sub">Every night a clipping describes. She walked until offered shelter; most nights someone took her in. <span id="bed-share"></span></p>
-    <div class="chart" id="night-chart"></div>
-    <details><summary>Show every night</summary><div id="night-table"></div></details>
-  </section>
-
   <section aria-labelledby="cov-h">
     <h2 id="cov-h">How well each year is documented</h2>
     <p class="sub">Stops on the map, per year, by how certain they are. Read every other chart with this in mind: some years are thick with clippings, others nearly empty.</p>
@@ -363,15 +332,6 @@
   const key = (el, items) => el.innerHTML = items.map(k => `<li>${k.mark}${esc(k.label)}${k.n != null ? ` <span class="n">(${k.n})</span>` : ''}</li>`).join('');
   const sw = c => `<span class="swatch" style="background:${c}"></span>`;
 
-  // ---- talks: classify each stop's activity text by kind of place ----
-  const VENUES = [
-    { id: 'rel', label: 'Churches and religious groups', color: 'var(--s1)', re: /church|chapel|congregation|methodist|baptist|presbyterian|lutheran|catholic|convent|\bmass\b|unity|unitarian|quaker|friends (meeting|church)|meeting house|theosophical|religious science|brethren|fellowship|ward mutual|holy order|christian (community|center)|temple|parish|services|psynetics/i },
-    { id: 'edu', label: 'Colleges and schools', color: 'var(--s2)', re: /college|universit|school|students|classes|\bclass\b|campus|\bUNC\b|\bUTC\b|\bASU\b|\bNAU\b|purdue|howard|george mason/i },
-    { id: 'media', label: 'Radio, TV and press', color: 'var(--s3)', re: /radio|\bTV\b|television|newsreel|press conference|interview/i },
-    { id: 'civic', label: 'Clubs, libraries and halls', color: 'var(--s4)', re: /YMCA|library|rotary|service clubs|institute|\bhall\b|town house|coffeehouse|unicorn|mutual savings|women's group|boston common|picnic|park talk/i },
-    { id: 'home', label: 'Homes', color: 'var(--s5)', re: /\bhome\b|parsonage|home meeting/i }
-  ];
-  const TALK = /talk|spoke|speak|lecture|sermon|address|radio|\bTV\b|television|interview|classes|students|meeting|press conference/i;
 
   Promise.all([
     fetch('../peace-pilgrim-status.json').then(r => r.json()),
@@ -398,115 +358,6 @@
       tips(el, i => { const p = latPts[i].p; return `<div class="t-date">${esc(fmtDay(p.date_start))}</div><b>${esc([p.city, p.state_province].filter(Boolean).join(', '))}</b><br>${latPts[i].y.toFixed(1)}° north`; });
     };
     renders.push(renderLat);
-
-    // 2. age: guesses vs real age
-    const ages = S.ages || [];
-    const renderAge = () => {
-      const el = document.getElementById('age-chart');
-      const f = frame(el, { height: 300, yMin: 25, yMax: 90, yTicks: [30, 40, 50, 60, 70, 80, 90], left: 40,
-        label: `Reporters' guesses at her age compared with her real age, ${ages.length} reports from 1953 to 1981.` });
-      let s = f.s;
-      s += `<line x1="${f.sx(X0)}" y1="${f.sy(ageAt(X0))}" x2="${f.sx(t('1981-07-07'))}" y2="${f.sy(ageAt(t('1981-07-07')))}" stroke="var(--ink)" stroke-width="2"/>`;
-      ages.forEach((a, i) => {
-        const cx = f.sx(t(a.d)), mid = (a.lo + a.hi) / 2, c = a.kind === 'guess' ? 'var(--s1)' : 'var(--s2)';
-        if (a.hi > a.lo) s += `<line x1="${cx}" x2="${cx}" y1="${f.sy(a.lo)}" y2="${f.sy(a.hi)}" stroke="${c}" stroke-width="2" stroke-linecap="round"/>`;
-        if (a.open) s += `<line x1="${cx}" x2="${cx}" y1="${f.sy(a.hi)}" y2="${f.sy(a.hi + 6)}" stroke="${c}" stroke-width="2" stroke-dasharray="2 3"/>`;
-        s += a.kind === 'guess' ? `<circle cx="${cx}" cy="${f.sy(mid)}" r="4.5" fill="${c}" stroke="#fff" stroke-width="2"/>`
-          : `<rect x="${cx - 4.5}" y="${f.sy(mid) - 4.5}" width="9" height="9" fill="#fff" stroke="${c}" stroke-width="2" transform="rotate(45 ${cx} ${f.sy(mid)})"/>`;
-        s += hit(i, cx, f.sy(mid), 9, `${fmtDay(a.d, a.est)}: ${a.text}`);
-      });
-      el.innerHTML = s + '</svg>';
-      tips(el, i => { const a = ages[i]; const real = Math.floor(ageAt(t(a.d))); return `<div class="t-date">${esc(fmtDay(a.d, a.est))}</div><b>${esc(a.text)}</b> ${a.kind === 'guess' ? '(a reporter\'s guess)' : '(stated)'}<br>Real age: ${real}${a.note ? `<ul><li>${esc(a.note)}</li></ul>` : ''}<ul><li>${esc(a.place)}</li></ul>`; });
-    };
-    renders.push(renderAge);
-    key(document.getElementById('age-key'), [
-      { mark: '<svg viewBox="0 0 26 18" aria-hidden="true"><line x1="2" y1="14" x2="24" y2="4" stroke="#1b1b1b" stroke-width="2"/></svg>', label: 'Her real age' },
-      { mark: '<svg viewBox="0 0 26 18" aria-hidden="true"><line x1="13" y1="2" x2="13" y2="16" stroke="#257de0" stroke-width="2"/><circle cx="13" cy="9" r="4.5" fill="#257de0" stroke="#fff" stroke-width="2"/></svg>', label: 'A reporter\'s guess (bar: the range given)', n: ages.filter(a => a.kind === 'guess').length },
-      { mark: '<svg viewBox="0 0 26 18" aria-hidden="true"><rect x="8.5" y="4.5" width="9" height="9" fill="#fff" stroke="#f47230" stroke-width="2" transform="rotate(45 13 9)"/></svg>', label: 'Stated: by her, a paper, or a friend', n: ages.filter(a => a.kind !== 'guess').length }
-    ]);
-    table(document.getElementById('age-table'), ['Date', 'Place', 'Age given', 'Real age', 'Clipping'],
-      ages.map(a => `<tr><td>${esc(fmtDay(a.d, a.est))}</td><td>${esc(a.place)}</td><td>${esc(a.text)}${a.kind === 'guess' ? '' : ' <span style="color:var(--ink-3)">(stated)</span>'}</td><td class="num">${Math.floor(ageAt(t(a.d)))}</td><td>${srcLink(a)}</td></tr>`));
-
-    // 3. talks by kind of place, per year (stacked)
-    const talkStops = ev.filter(p => TALK.test(p.activity || '')).map(p => {
-      const kinds = VENUES.filter(v => v.re.test(p.activity)).map(v => v.id);
-      return { p, y: +p.date_start.slice(0, 4), kinds: kinds.length ? kinds : ['other'] };
-    });
-    const CATS = [...VENUES, { id: 'other', label: 'Place not stated', color: 'var(--s-other)' }];
-    const byYear = {};
-    talkStops.forEach(s => s.kinds.forEach(k => { byYear[s.y] = byYear[s.y] || {}; byYear[s.y][k] = (byYear[s.y][k] || 0) + 1; }));
-    const maxY = Math.max(...Object.values(byYear).map(o => Object.values(o).reduce((a, b) => a + b, 0)));
-    const yMaxT = Math.ceil(maxY / 5) * 5;
-    const renderTalk = () => {
-      const el = document.getElementById('talk-chart');
-      const f = frame(el, { height: 280, yMin: 0, yMax: yMaxT, yTicks: [...Array(yMaxT / 5 + 1).keys()].map(k => k * 5), left: 34,
-        label: `Stops with a reported talk, per year, by kind of place: ${talkStops.length} stops in all.` });
-      let s = f.s; const cells = [];
-      const bw = Math.max(4, (f.sx(t('1954-01-01')) - f.sx(t('1953-01-01'))) - 3);
-      for (let y = 1952; y <= 1981; y++) {
-        const o = byYear[y]; if (!o) continue;
-        let acc = 0; const x = f.sx(t(y + '-07-01')) - bw / 2;
-        CATS.forEach(c => { const n = o[c.id]; if (!n) return; const y1 = f.sy(acc), y2 = f.sy(acc + n); s += `<rect x="${x}" y="${y2 + 1}" width="${bw}" height="${Math.max(1, y1 - y2 - 2)}" fill="${c.color}" rx="1.5"/>`; acc += n; });
-        cells.push({ y, o, total: acc });
-        s += hit(cells.length - 1, x + bw / 2, f.sy(acc / 2), Math.max(9, bw / 2), `${y}: ${acc} talks reported`);
-      }
-      el.innerHTML = s + '</svg>';
-      tips(el, i => { const c = cells[i]; return `<div class="t-date">${c.y}</div><b>${c.total}</b> talk mention${c.total === 1 ? '' : 's'}<ul>${CATS.filter(k => c.o[k.id]).map(k => `<li><span class="swatch" style="display:inline-block;vertical-align:-1px;margin-right:6px;background:${k.color}"></span>${esc(k.label)}: ${c.o[k.id]}</li>`).join('')}</ul>`; });
-    };
-    renders.push(renderTalk);
-    const totals = {}; talkStops.forEach(s => s.kinds.forEach(k => totals[k] = (totals[k] || 0) + 1));
-    key(document.getElementById('talk-key'), CATS.map(c => ({ mark: sw(c.color), label: c.label, n: totals[c.id] || 0 })));
-    table(document.getElementById('talk-table'), ['Date', 'Place', 'What the clipping says', 'Kind'],
-      talkStops.sort((a, b) => a.p.date_start.localeCompare(b.p.date_start)).map(s => `<tr><td>${esc(fmtDay(s.p.date_start))}</td><td>${esc([s.p.city, s.p.state_province].filter(Boolean).join(', '))}</td><td>${esc(s.p.activity)}</td><td>${s.kinds.map(k => esc(CATS.find(c => c.id === k).label)).join('; ')}</td></tr>`));
-
-    // 4. pace
-    const pace = S.pace || [];
-    const renderPace = () => {
-      const el = document.getElementById('pace-chart');
-      const f = frame(el, { height: 240, yMin: 0, yMax: 55, yTicks: [0, 10, 20, 30, 40, 50], left: 34,
-        label: `Miles a day she reported, ${pace.length} reports: typically 25, at most 50.` });
-      let s = f.s;
-      pace.forEach((o, i) => {
-        const cx = f.sx(t(o.d));
-        if (o.typ != null) s += `<circle cx="${cx}" cy="${f.sy(o.typ)}" r="4.5" fill="var(--s1)" stroke="#fff" stroke-width="2"/>`;
-        if (o.max != null) s += `<circle cx="${cx}" cy="${f.sy(o.max)}" r="4.5" fill="var(--s2)" stroke="#fff" stroke-width="2"/>`;
-        s += hit(i, cx, f.sy(o.typ != null ? o.typ : o.max), 9, `${fmtDay(o.d, o.est)}: ${o.text}`);
-      });
-      el.innerHTML = s + '</svg>';
-      tips(el, i => { const o = pace[i]; return `<div class="t-date">${esc(fmtDay(o.d, o.est))}</div><b>${esc(o.text)}</b> miles a day${o.note ? `<ul><li>${esc(o.note)}</li></ul>` : ''}<ul><li>${esc(o.place)}</li></ul>`; });
-    };
-    renders.push(renderPace);
-    key(document.getElementById('pace-key'), [
-      { mark: sw('var(--s1)'), label: 'Typical day', n: pace.filter(o => o.typ != null).length },
-      { mark: sw('var(--s2)'), label: 'Most in a day', n: pace.filter(o => o.max != null).length }
-    ]);
-    table(document.getElementById('pace-table'), ['Date', 'Place', 'Miles a day', 'Note', 'Clipping'],
-      pace.map(o => `<tr><td>${esc(fmtDay(o.d, o.est))}</td><td>${esc(o.place)}</td><td>${esc(o.text)}</td><td>${esc(o.note || '')}</td><td>${srcLink(o)}</td></tr>`));
-
-    // 5. nights: horizontal bars, one series
-    const KINDS = [['home', 'In someone\'s home'], ['station', 'Stations, lobbies and public buildings'], ['vehicle', 'Cars and other vehicles'], ['jail', 'Jail'], ['hotel', 'Hotels and motels'], ['outdoors', 'Outdoors'], ['walking', 'Walked all night']];
-    const nights = S.nights || [];
-    const counts = KINDS.map(([id, label]) => ({ id, label, items: nights.filter(n => n.kind === id) })).filter(k => k.items.length).sort((a, b) => b.items.length - a.items.length);
-    const renderNight = () => {
-      const el = document.getElementById('night-chart');
-      const W = Math.max(320, el.clientWidth), narrow = W < 560, row = narrow ? 42 : 30, lw = narrow ? 0 : 260, H = counts.length * row + 8;
-      const max = Math.max(...counts.map(c => c.items.length)), bx = v => lw + v / max * (W - lw - 48);
-      let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Documented nights by kind of shelter: ${counts.map(c => c.label + ' ' + c.items.length).join(', ')}.">`;
-      counts.forEach((c, i) => {
-        const y = 4 + i * row, by = narrow ? y + 19 : y + 5;
-        s += narrow ? `<text class="bar-label" x="0" y="${y + 13}">${esc(c.label)}</text>` : `<text class="bar-label" x="${lw - 10}" y="${y + 17}" text-anchor="end">${esc(c.label)}</text>`;
-        s += `<rect x="${lw}" y="${by}" width="${Math.max(3, bx(c.items.length) - lw)}" height="18" rx="2" fill="var(--s1)"/>`;
-        s += `<text class="bar-count" x="${bx(c.items.length) + 6}" y="${by + 13}">${c.items.length}</text>`;
-        s += `<rect class="hit" data-i="${i}" x="0" y="${y}" width="${W}" height="${row}" tabindex="0" role="button" aria-label="${esc(c.label)}: ${c.items.length} nights"/>`;
-      });
-      el.innerHTML = s + '</svg>';
-      tips(el, i => { const c = counts[i]; return `<b>${esc(c.label)}</b>: ${c.items.length}<ul>${c.items.slice(0, 6).map(n => `<li>${esc(n.text)} · ${esc(n.place)}, ${n.d.slice(0, 4)}</li>`).join('')}${c.items.length > 6 ? `<li>and ${c.items.length - 6} more</li>` : ''}</ul>`; });
-    };
-    renders.push(renderNight);
-    const bs = S.bedShare || [];
-    if (bs.length) document.getElementById('bed-share').textContent = `Asked about it ${bs.length} times between ${bs[0].d.slice(0, 4)} and ${bs[bs.length - 1].d.slice(0, 4)}, she always said about three quarters of her nights were in a bed someone offered.`;
-    table(document.getElementById('night-table'), ['Date', 'Place', 'Where she slept', 'Kind', 'Clipping'],
-      nights.map(n => `<tr><td>${esc(fmtDay(n.d))}</td><td>${esc(n.place)}</td><td>${esc(n.text)}</td><td>${esc((KINDS.find(k => k[0] === n.kind) || ['', n.kind])[1])}</td><td>${srcLink(n)}</td></tr>`));
 
     // 6. coverage: stops per year by certainty (map colors)
     const CERTS = [['Known', 'Known', 'var(--c-known)'], ['Known place / approx. date', 'Known place, approximate date', 'var(--c-approx)'], ['Probable', 'Probable', 'var(--c-probable)']];
