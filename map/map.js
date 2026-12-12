@@ -369,7 +369,7 @@
   // Every point in date order (by the middle of its date window), at a named town or site and dated to within about a month.
   // Solid between two Known points, dashed where either end is less certain.
   const PATH_MAX_SPAN = 45;
-  const showPathEl = document.getElementById('show-path'), knownOnlyEl = document.getElementById('known-only');
+  const showPathEl = document.getElementById('show-path');
   const mid = p => (Date.parse(p.date_start) + Date.parse(p.date_end || p.date_start)) / 2;
 
   function drawPath(shown) {
@@ -377,7 +377,6 @@
     if (!showPathEl.checked) return;
     const pts = shown
       .filter(p => days(p.date_start, p.date_end) <= PATH_MAX_SPAN && !isApproxPlace(p))
-      .filter(p => !knownOnlyEl.checked || p.certainty === 'Known')
       .sort((a, b) => mid(a) - mid(b));
     for (let i = 1; i < pts.length; i++) {
       const a = pts[i - 1], b = pts[i];
@@ -393,8 +392,7 @@
       }).addTo(pathLayer);
     }
   }
-  showPathEl.addEventListener('change', () => { knownOnlyEl.disabled = !showPathEl.checked; render(); });
-  knownOnlyEl.addEventListener('change', () => render());
+  showPathEl.addEventListener('change', () => render());
 
   // ---------- event list: a toggle, closed by default ----------
   const listToggle = document.getElementById('list-toggle');
