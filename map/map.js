@@ -94,33 +94,21 @@
   const ref = o => o.url
     ? `<a href="${esc(o.url)}" target="_blank" rel="noopener" aria-label="clipping ${esc(o.src)}, ${esc(fmtObs(o))} (opens scan in a new tab)">${esc(fmtObs(o))}</a>`
     : esc(fmtObs(o));
-  function nearest(list, t, maxDays) {
-    let best = null, bestGap = Infinity;
-    for (const o of list) { const g = Math.abs(Date.parse(o.d) - t); if (g < bestGap) { best = o; bestGap = g; } }
-    return best && bestGap <= maxDays * DAY ? best : null;
-  }
-  // a figure from this event's own clipping wins; otherwise the nearest report in time
+  // Known figures only (as on the timeline): reported in this event's own clipping, on a known date,
+  // near the time of the event. No borrowing from nearby clippings, no estimated dates, none for Probable stops.
   const ownIds = p => new Set((p.sources || []).map(s => s.id));
-  const fromOwn = (list, ids, t) => list.find(o => ids.has(o.src) && Math.abs(Date.parse(o.d) - t) <= 60 * DAY);
+  const fromOwn = (list, ids, t) => list.find(o => ids.has(o.src) && !o.est && Math.abs(Date.parse(o.d) - t) <= 60 * DAY);
+  const END_COUNT = Date.parse('1964-10-28');
   function milesLine(t, ids) {
-    const L = STATUS.miles;
-    if (!L.length) return '';
-    const close = fromOwn(L, ids, t) || nearest(L, t, 21);
-    if (close) return `${close.plus ? 'More than ' : 'About '}${num(close.v)} miles <span class="pp-status-ref">(reported ${ref(close)}, ${esc(close.place)})</span>`;
-    let prev = null, next = null;
-    for (const o of L) { const d = Date.parse(o.d); if (d <= t) prev = o; else if (!next) next = o; }
-    const gap = o => Math.abs(Date.parse(o.d) - t) / DAY;
-    if (prev && next && gap(prev) <= 400 && gap(next) <= 400 && prev.v < next.v)
-      return `Between ${num(prev.v)} and ${num(next.v)} miles <span class="pp-status-ref">(reports of ${ref(prev)} and ${ref(next)})</span>`;
-    if (prev && gap(prev) <= 400) return `More than ${num(prev.v)} miles <span class="pp-status-ref">(reported ${ref(prev)})</span>`;
-    if (next && gap(next) <= 120) return `Under ${num(next.v)} miles <span class="pp-status-ref">(reported ${ref(next)})</span>`;
-    return '';
+    if (t > END_COUNT + 60 * DAY) return '';   // she stopped counting; later "25,000" figures are restatements
+    const o = fromOwn(STATUS.miles, ids, t);
+    return o ? `${o.plus ? 'More than ' : o.approx ? 'About ' : ''}${num(o.v)} miles <span class="pp-status-ref">(reported ${ref(o)})</span>` : '';
   }
   function shoesLine(t, ids) {
-    const o = fromOwn(STATUS.shoes, ids, t) || nearest(STATUS.shoes, t, 120);
+    const o = fromOwn(STATUS.shoes, ids, t);
     return o ? `Shoes: ${esc(o.text)} <span class="pp-status-ref">(reported ${ref(o)})</span>` : '';
-  }
-  function statusHtml(p) {
+  }  function statusHtml(p) {
+    if (p.certainty === 'Probable') return '';
     const t = midOf(p);
     const ids = ownIds(p);
     const lines = [milesLine(t, ids), shoesLine(t, ids)].filter(Boolean);
