@@ -95,13 +95,14 @@ The clippings themselves explain these, so they stay as they are:
 
 - **Amana → Des Moines, Iowa, September 1955** (E0477–E0478). In the 1955 Iowa film she says her 100 Iowa miles ran along Highway 6 from Amana to the capital, before her stay in Ames.
 - **Rockford, Illinois, early June 1981** (E0479). She recorded a TV interview for the Unitarian church; the host says she was killed a month later. She lists the route ahead: Wisconsin, Michigan, Indiana, Kentucky, Tennessee and Mississippi.
+- **Alaska tour, summer 1979** (E0485). In the same interview she says she led a tour to Alaska "the summer before last" and to Hawaii "last summer" (1980, already on the map). FoPP has photos labelled "1979 – Alaska".
 - **Pensacola, Florida, January–February 1978** (E0480). In the WSRE-TV talk she is finishing her sixth route in Pensacola, so the Probable "finish in Florida" event (E0370) is now Known place.
 - **Cal State Los Angeles, 1979** (E0481). She says she has been walking 26 years. The "Spiritual Growth" tape and the YouTube "college class" video are the same class.
 - **Salt Lake City, May 1955** (E0482). The tape says it was recorded there in 1955, at 5,700 miles, which places it between Cheyenne and Tacoma.
 - **San Jacinto, California, late December 1959** (E0483). The "Campbell House" tape: a Spiritual Mobilization group, at 15,300 miles (the same figure as Santa Monica that month). It removes the review's only "doubles back" flag.
 - **Dallas, early 1981** (E0484). Forest Lane Unity Church, during the Texas and Louisiana winter tour.
 
-**Counts:** Known 206 → 199, Known place / approx. date 173 → 214, Probable 96 → 70 (483 events; 482 on the map).
+**Counts:** Known 206 → 199, Known place / approx. date 173 → 215, Probable 96 → 70 (484 events; 483 on the map).
 
 **Still open:** all twelve items from the first review are now settled (items 2 and 3 were applied after the 1970–81 reading; item 6, Medicine Hat, now has a window of May 29 – June 5, 1957, since the clipping's order can't be walked). One event, the 1952 Appalachian Trail hike (E0002), has no map point. The Spokane-to-Helena walk (E0212) is plotted at Spokane, its starting point.
 
