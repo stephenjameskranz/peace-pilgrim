@@ -1,7 +1,7 @@
 // Peace Pilgrim map, step 3: evidence-styled dots, grouped places, legend, time filters, event list, play.
 (function () {
   // bump VERSION (and the ?v= in index.html) when the files change, so browsers fetch the new copies
-  const VERSION = '20261214m';
+  const VERSION = '20261214n';
   const DATA_URL = '../peace-pilgrim-events.geojson?v=' + VERSION;
 
   const map = L.map('map', { zoomControl: false, worldCopyJump: true }).setView([39.5, -97], 4);
@@ -57,18 +57,25 @@
   const sizeOf = p => ({ cls: 's-week', z: (CERTAINTY[p.certainty] || CERTAINTY['Probable']).rank * 100 });
   const placeOf = p => [p.city, p.state_province, p.country && p.country !== 'USA' ? p.country : ''].filter(Boolean).join(', ');
 
-  // alternate colouring: where the information came from (record_type of each source)
+  // alternate colouring: which part of peacepilgrim.org each source came from
+  //   clip  = the newspaper clippings page (every item there, magazines and newsletters included; sources 001-281)
+  //   own   = the Pilgrimage Newsletters page (her newsletters, letters, notes, press release, 1953 brochure)
+  //   media = audio, video and photos (FoPP's YouTube and SoundCloud) and FoPP's typed transcripts of talks
   // colours checked for colour-blind separation (dataviz validator, all pairs pass)
   const KINDS = {
-    clip: { color: '#1fa67a', label: 'Newspaper clippings' },
-    own: { color: '#a3162c', label: 'Her own newsletters, letters and notes' },
-    other: { color: '#c026d3', label: 'Other: magazines, other groups’ newsletters, radio, film, TV and talk recordings, friends’ memories, a brochure' }
+    clip: { color: '#1fa67a', label: 'Newspaper clippings page' },
+    own: { color: '#a3162c', label: 'Pilgrimage Newsletters page: her newsletters, letters and notes' },
+    media: { color: '#c026d3', label: 'Audio, video and photos, and transcripts of her talks' }
   };
-  const KIND_ORDER = ['clip', 'own', 'other'];
-  const kindOf = type => /^Her own|Typed notes of a talk/i.test(type || '') ? 'own'
-    : /Newspaper|Wire|Death report|Posthumous|Undated photo/i.test(type || '') ? 'clip' : 'other';
-  const KIND_SHORT = { clip: 'clipping', own: 'her own', other: 'other' };
-  const kindsOf = events => KIND_ORDER.filter(k => events.some(p => (p.sources || []).some(s => kindOf(s.type) === k)));
+  const KIND_ORDER = ['clip', 'own', 'media'];
+  const kindOf = s => {
+    const url = s.url || '', id = parseInt(s.id, 10);
+    if (/\/s\/PPclip_/i.test(url) || (!url && id <= 281)) return 'clip';
+    if (/peacepilgrim\.org\/s\//i.test(url) && !/TRANSCRIPT/i.test(url)) return 'own';
+    return 'media';
+  };
+  const KIND_SHORT = { clip: 'clippings page', own: 'newsletters page', media: 'audio/video' };
+  const kindsOf = events => KIND_ORDER.filter(k => events.some(p => (p.sources || []).some(s => kindOf(s) === k)));
   // certainty -> shade: Known full colour, approximate date pastel, probable faded
   const LEVEL = { 3: { cls: 'lv-known', mix: 0 }, 2: { cls: 'lv-approx', mix: .5 }, 1: { cls: 'lv-probable', mix: .75 } };
   const tint = (hex, a) => {
@@ -76,7 +83,7 @@
     return '#' + ch.map(c => c.toString(16).padStart(2, '0')).join('');
   };
   function srcBg(kinds, mix) {
-    const cs = (kinds.length ? kinds : ['other']).map(k => tint(KINDS[k].color, mix));
+    const cs = (kinds.length ? kinds : ['media']).map(k => tint(KINDS[k].color, mix));
     if (cs.length === 1) return cs[0];
     const step = 100 / cs.length;
     return `linear-gradient(90deg, ${cs.map((c, i) => `${c} ${(i * step).toFixed(1)}% ${((i + 1) * step).toFixed(1)}%`).join(', ')})`;
@@ -103,7 +110,7 @@
       const link = s.url
         ? `<a href="${esc(s.url)}" target="_blank" rel="noopener" aria-label="${head} (opens scan in a new tab)">${head}</a>`
         : `<span class="pp-src-head">${head}</span> <span class="pp-src-meta">(no working link)</span>`;
-      const k = kindOf(s.type);
+      const k = kindOf(s);
       const kind = colorMode === 'source' && s.type ? `<span class="pp-src-kind" style="background:${KINDS[k].color}">${esc(KIND_SHORT[k])}</span> ` : '';
       return `<li>${link}<div class="pp-src-meta">${kind}${meta}${meta ? ' · ' : ''}#${esc(s.id)}</div></li>`;
     }).join('');
@@ -460,7 +467,7 @@
   // filter by kind of source (only while dots are coloured by source)
   // an event stays if any of its sources is of a ticked kind
   const kindFilterEl = document.getElementById('kind-filter');
-  const kindOn = { clip: true, own: true, other: true };
+  const kindOn = { clip: true, own: true, media: true };
   function buildKindFilter() {
     kindFilterEl.insertAdjacentHTML('beforeend', KIND_ORDER.map(k => {
       const n = allEvents.filter(p => kindsOf([p]).includes(k)).length;

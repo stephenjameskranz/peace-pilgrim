@@ -270,6 +270,7 @@ p, li, .pp-item-text, .pp-src-meta, .pp-note, .pp-activity, .lede, .credit { tex
 .ev.is-current { background: #eef3fe; box-shadow: inset 3px 0 0 var(--accent); }
 
 /* ---------- Path toggles and legend lines ---------- */
+.toggles[hidden] { display: none; }
 .toggles { border: 0; margin: 12px 0 0; padding: 0; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
 .toggle { display: flex; align-items: center; gap: 8px; font-size: 14px; color: var(--ink); cursor: pointer; min-height: 28px; text-wrap: pretty; }
 .toggle input { width: 16px; height: 16px; margin: 0; accent-color: var(--ink); }
