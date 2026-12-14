@@ -57,10 +57,48 @@ The clippings themselves explain these, so they stay as they are:
   - **Not yet applied:** Alice TX and Yankton SD. Those years haven't been re-read yet.
   - **Stamps, AR (item 1) withdrawn:** the 1962 re-reading shows I misread the clipping. It says this visit was her *first* swing through Stamps, so the 1962 date stands. The jump to Fort Wayne was a ride between states.
 
+## Firming pass and audit, December 13, 2026
+
+**Firming pass.** All 269 events that were Probable or Known place / approx. date were checked against the transcribed clippings, her newsletters and the neighbouring Known events. Each change has its reason in the event's notes, starting FIRMED, NARROWED, CHECKED or AUDIT.
+
+- **30 Probable events became Known place / approx. date.** The rule now used: if a *later* source says she had already walked through a place, the place is documented, even though the date is estimated.
+  - 1953: Phoenix, Douglas, Fort Worth, Dallas, Kansas City, South Bend, Detroit, Cleveland, Akron and Baltimore all appear in later route lists ("I have walked through…").
+  - 1955–56: planned walks to state capitals (Cheyenne, Helena, Trenton, Raleigh, Columbia, Michigan) and Mexico City. The St. Petersburg Times (Dec 1956) says she had by then been in every state, and the Pierre article says each 100-mile walk ended at the capital.
+  - 1957: Edmonton, Halifax, Fredericton and Quebec City. Her Canada newsletter says she walked into each provincial capital.
+  - 1960–64: Globe, Safford, Douglas–Bisbee, Dallas 1960, Chicago 1961, the Wisconsin road into Madison, Long Branch and Maryland/Delaware 1964, all confirmed by her newsletters or later clippings.
+  - 1981: the Texas and Louisiana winter tour (Arlington and New Orleans clippings).
+- **Windows narrowed:** Oklahoma City and Guthrie 1953 (mileage from Abilene), the Florida walk (her newsletter: "winter of 1958"), Fort Dodge 1961 (item 9), and Stamps, AR and the Indiana Dunes in spring 1962.
+- **One duplicate merged:** E0133 (Birmingham 1956, the plan) into E0132 (the same stop).
+
+**Audit.** A script then checked the whole dataset (474 events, 304 sources):
+
+| Check | Result |
+|---|---|
+| IDs unique; dates valid; end not before start; certainty one of the three values | All pass |
+| Every event cites a source, and every cited source exists | All pass |
+| Dates within 1952 and her death (July 7, 1981) | All pass |
+| Weekday named in the date basis or activity matches the date | All pass |
+| Event dated after the clipping that reports it, without being a plan | 7 left, all explained: talks announced in advance, and the 1953 press releases that list her route ahead |
+| Plan dated before the article that announces it | 8, all fine: these are confirmed by later or retrospective articles (for example the 1992 Enid column) |
+| Known with a window over a week | 11, all stays the article states ("here for ten days") |
+| Same place, overlapping dates | 2, both real (Tucson arrival and arrest; two Oklahoma City items) |
+| Sources not cited by any event | 26: posthumous articles, general magazine features, her later newsletters and undated photos. Expected. |
+| Speed and route review (`scripts\review.ps1`) | 18 too fast, 1 doubles back, 5 date clashes. Each is a known ride (Mexico, Tacoma–Missoula, Butte–Boise, Salt Lake–Reno, Vermont–Los Angeles 1958, Hawaii) or a speaking-stop hop. |
+
+**What the audit changed:**
+
+- **Seven announced talks are now Probable, not Known.** Horsham 1954, Pasadena 1966, Seattle 1969, Coronado 1974, and Newfield, Atlantic City and Absecon 1977 rest only on an advance notice. Other planned stops were already Probable, so these now match.
+- **Fifteen source dates fixed** in the new `data/source_fixes.csv`, which the build applies. The index date or place was wrong, and the clipping itself shows the right one. The biggest: Windsor (115) is September 26, 1957, not January 26; the Winnipeg article (202) is 1957, not 1973; the Fort Worth entry (152) is the Tyler paper of December 3, 1960; the "Johnson, MS" clipping (096) is the Jackson Clarion-Ledger.
+- The definition of Probable (in the build, README and map legend) now reads: a planned stop or announced talk that no later source confirms, or a stop inferred from route order.
+
+**Counts:** Known 206 → 199, Known place / approx. date 173 → 203, Probable 96 → 72.
+
+**Still open:** Alice, TX (item 2) and Yankton, SD (item 3) need the clippings re-read for a date. One event, the 1952 Appalachian Trail hike (E0002), has no map point. The Spokane-to-Helena walk (E0212) is plotted at Spokane, its starting point.
+
 ## Patterns worth knowing
 
 - **Most false alarms come from wide date windows.** When two events' windows overlap, the map orders them by the middle date, which can be a guess. Narrowing estimated windows (items 4, 7 and 9) is the cheapest way to clean up the path.
-- **"Plan" events marked Known** (item 5) are a recurring risk. Where a clipping only says she *expected* to be somewhere, Probable is the safer label.
+- **"Plan" events marked Known** (item 5) were a recurring risk. Since the December 13 audit, an advance notice alone is Probable; it becomes Known place when a later source confirms she was there.
 - **Undated clippings whose month was inferred from route order** (items 2 and 4) are where doubling back shows up. Each of those has a note in `date_basis`.
 
 ## Next step

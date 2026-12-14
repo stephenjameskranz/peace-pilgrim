@@ -78,7 +78,7 @@ The clippings are being re-read year by year for her status over time (miles, sh
 
 ## How to read the data
 
-- **certainty**: `Known` = a source places her there on that date (or within a day or two). `Known place / approx. date` = the place is documented but the date is only a month, year or window. `Probable` = a place she said she passed through or planned to visit, with the date estimated from route order.
+- **certainty**: `Known` = a source places her there on that date (or within a day or two). `Known place / approx. date` = the place is documented but the date is only a month, year or window. `Probable` = a planned stop or announced talk that no later source confirms, or a stop inferred from route order; the date is estimated. (A place a later source says she had already walked through counts as `Known place / approx. date`.)
 - **date_basis** says where each date comes from. Newspaper publication dates usually trail her visit by a day or two.
 - **geo_level** says what a point represents: `city`, `city (first of several)` for rows naming a route or several towns, `state` / `region` for approximate points (draw them as such), or `landmark`.
 - Errors in the archive index (wrong states, wrong years, broken or swapped links) are flagged in the `notes` column, never silently changed. `index_title` keeps the original wording.

@@ -1,7 +1,7 @@
 // Peace Pilgrim map, step 3: evidence-styled dots, grouped places, legend, time filters, event list, play.
 (function () {
   // bump VERSION (and the ?v= in index.html) when the files change, so browsers fetch the new copies
-  const VERSION = '20261214c';
+  const VERSION = '20261214d';
   const DATA_URL = '../peace-pilgrim-events.geojson?v=' + VERSION;
 
   const map = L.map('map', { zoomControl: false, worldCopyJump: true }).setView([39.5, -97], 4);
@@ -308,7 +308,7 @@
         <ul>
           <li><span class="pp-dot c-known s-week"></span>Known: a source places her there then</li>
           <li><span class="pp-dot c-approx s-week"></span>Known place, approximate date</li>
-          <li><span class="pp-dot c-probable s-week"></span>Probable: on a reported or planned route</li>
+          <li><span class="pp-dot c-probable s-week"></span>Probable: planned or announced, not confirmed</li>
         </ul>
         </div>
         <div class="lg-src" hidden>

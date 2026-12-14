@@ -19,6 +19,16 @@ foreach ($s in $src) {
     if ($r.date_note) { $s.notes = ("Clipping: " + $r.date_note + ' ' + $s.notes).Trim() }
   }
 }
+# corrections to the index: dates and places read from the clippings themselves (data\source_fixes.csv)
+if (Test-Path "$dir\data\source_fixes.csv") {
+  $fix = @{}; Import-Csv "$dir\data\source_fixes.csv" | ForEach-Object { $fix[$_.id] = $_ }
+  foreach ($s in $src) {
+    $x = $fix[$s.id]; if (-not $x) { continue }
+    if ($x.date) { $s.date = $x.date; $s.date_precision = $x.date_precision; $s.date_meaning = "Corrected from the clipping" }
+    foreach ($c in "city","state_province","country") { if ($x.$c) { $s.$c = $x.$c } }
+    $s.notes = ("Index corrected: " + $x.reason + " " + $s.notes).Trim()
+  }
+}
 # auto events from index-only sources
 $manual = Import-Csv "$dir\data\events_manual.csv"
 $covered = @{}; $manual | ForEach-Object { $_.source_ids -split ';' | ForEach-Object { $covered[$_] = 1 } }
@@ -131,7 +141,7 @@ $about = @(
  @('Tab: Sources', 'One row per clipping listed on the archive page, with date, place, headline, link and notes. Columns miles_reported to notable_details are filled only where clipping_read = yes.'),
  @('certainty: Known', 'A source places her at this place on this date (or within a day or two of it).'),
  @('certainty: Known place / approx. date', 'A source places her here, but the date is only known to the month, year or a window.'),
- @('certainty: Probable', 'Named in a route she reported, or an obvious fix to an index error; date estimated from route order.'),
+ @('certainty: Probable', 'A planned stop or announced talk that no later source confirms, a stop inferred from route order, or an obvious fix to an index error. A place a later source says she had already walked through counts as Known place.'),
  @('certainty: Estimated', '(Reserved) Locations interpolated between known points - to be added when building the map.'),
  @('date_basis', 'Publication date = the date the newspaper ran the story; she was usually there that day or 1-2 days earlier. Stated in article = the article gives the day of the event.'),
  @('Source IDs', 'source_ids in Location events refer to the id column in Sources.'),
