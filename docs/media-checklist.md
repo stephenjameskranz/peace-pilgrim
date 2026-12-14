@@ -15,7 +15,7 @@ Lengths are as the host reports them; "?" means not yet measured.
 |---|---|------|--------|------|
 | [x] | [ ] | Last interview, July 6, 1981 (audio) · [transcript](../transcripts/1981-07-06-last-interview.md) | 0:09:50 | [SoundCloud](https://soundcloud.com/friends-of-peace-pilgrim/sets/peace-pilgrims-last-interview) |
 | [x] | [ ] | Final interview, July 6, 1981 (video; likely same recording) · [raw transcript](../transcripts/raw/1981-07-06-final-interview-video.txt) | ? | [YouTube](https://www.youtube.com/watch?v=9quwdkC1PFU) |
-| [x] | [ ] | Talk: Salt Lake City, 1955 (earliest) | 0:53:34 | [SoundCloud](https://soundcloud.com/friends-of-peace-pilgrim/peace-pilgrim-salt-lake-city) |
+| [x] | [ ] | Talk: Salt Lake City, 1955 (earliest) · [transcript](../transcripts/1955-salt-lake-city-talks.md) | 0:53:34 | [SoundCloud](https://soundcloud.com/friends-of-peace-pilgrim/peace-pilgrim-salt-lake-city) |
 | [x] | [ ] | Talk: Dallas | 1:02:38 | [SoundCloud](https://soundcloud.com/friends-of-peace-pilgrim/peace-pilgrim-dallas-complete) |
 | [x] | [ ] | Talk: Spiritual Growth | 1:05:36 | [SoundCloud](https://soundcloud.com/friends-of-peace-pilgrim/peace-pilgrim-spiritual-growth) |
 | [x] | [ ] | Talk: Campbell House | 1:24:07 | [SoundCloud](https://soundcloud.com/friends-of-peace-pilgrim/peace-pilgrim-campbell-house) |
