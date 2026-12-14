@@ -106,9 +106,14 @@ Added from FoPP's published transcripts (no recording online):
 
 - **New Port Richey, Florida, about February 15–21, 1973** (E0486, source 313). Several mornings of talks at the Unity Church. She speaks of the Vietnam cease-fire, and a questioner says a Laos cease-fire is on the verge; it was signed on February 21, 1973. This fills the gap between Southern California (January) and Grass Valley (May).
 - **Whittier, California, January 13, 1979** (E0487, source 314). A back-yard conversation at the home of John and Ann Rush. Webster Cotten, whose Cal State LA class is on the Spiritual Growth tape, is there, so the Cal State LA window (E0481) now starts in January 1979.
+Added from recordings of other people's memories:
+
+- **Newark, Delaware, late 1964 or early 1965, and again about 1967–68** (E0488, E0489, source 316). In a 2021 Quaker talk, a listener says their family hosted her twice at a farmhouse just over the Maryland line, and their meeting arranged talks at the University of Delaware. The first stay was just after she finished counting 25,000 miles, which fits her Delaware walk of autumn 1964 (E0281).
+- The **1968 Ohio TV clip** (source 315) has her saying she will be in Youngstown over the weekend, then Steubenville, then southern Ohio: the plan the Alliance paper reported in mid-May 1968. It dates the clip, but the Youngstown event (E0300) is still a plan, so it stays Probable.
+
 - FoPP's "Dallas Churches Audio – 1980" transcript turned out to be the text of the 1979 Cal State LA class, so it is not evidence for Dallas in 1980.
 
-**Counts:** Known 206 → 200, Known place / approx. date 173 → 216, Probable 96 → 70 (486 events; 485 on the map).
+**Counts:** Known 206 → 200, Known place / approx. date 173 → 218, Probable 96 → 70 (488 events; 487 on the map).
 
 **Still open:** all twelve items from the first review are now settled (items 2 and 3 were applied after the 1970–81 reading; item 6, Medicine Hat, now has a window of May 29 – June 5, 1957, since the clipping's order can't be walked). One event, the 1952 Appalachian Trail hike (E0002), has no map point. The Spokane-to-Helena walk (E0212) is plotted at Spokane, its starting point.
 

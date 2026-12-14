@@ -22,7 +22,8 @@ Machine transcripts mishear names. Where a name matters (Rockford, Forest Lane),
 
 - **PM Magazine piece** (6 min). A TV feature from her **seventh route (1978–81)**: she says so herself. The narrator says she was born "at least 65 years ago". Her first stop is a college philosophy class.
 - **1964 newsreel, South Carolina** (0:37). She is on her **29th pair** of shoes and says each pair lasts about 1,500 miles. There is no South Carolina event for 1964 on the map yet. The newsreel's year and state come from FoPP's title.
-- **1968 Ohio** and **1968 Kentucky news clips**. Her standard answers: why she walks, how she lives without money, the tunic. Nothing to date or place them more closely.
+- **1968 Ohio news clip**. Her standard answers, then her plan: Youngstown over the weekend, then Steubenville, then southern Ohio, "covering the entire East this year". The Alliance paper reported the same plan in mid-May 1968 (E0300), so the clip is from about **May 15–17, 1968**, in northeast Ohio (source 315).
+- **1968 Kentucky news clip**. Her standard answers: why she walks, how she lives without money, the tunic. Nothing to date or place it more closely.
 - **1970 North Dakota clip**. Asked whether she was a forerunner of the hippies, she says the first hippies, "about four years ago", shared her rejection of violence.
 - **1973 Oregon clip**. Her call for a **peace department** in government, to research peaceful ways of resolving conflict.
 - **1977 Pensacola clips** (ageless, energy from serving others, our purpose is to learn and grow, we create through thought) and the other **1977 short clips**. Extracts from the Pensacola visit (see WSRE above). Her standard message.
@@ -35,6 +36,21 @@ Machine transcripts mishear names. Where a name matters (Rockford, Forest Lane),
   - A woman who waitressed at a **Howard Johnson's in Plattsburgh, New York** served her there; another person picked her up on the road. No year.
   - The **Alaska tour group** (1979, E0485) met at the **Seattle airport** and flew up together; it lasted about two weeks. The **Hawaii tour** (1980, E0384) went to the **Fern Grotto on Kauai**, among other places.
   - Friends' reactions to her death in 1981; an "inner peace" programme in a prison said to have run since about 1989.
+
+## Documentaries and talks by others
+
+These are about her, not by her. Most retell the book; only what adds something is listed.
+
+- ***Peace Pilgrim: An American Sage*** (documentary, 62 min). Mostly newsreel history with her clips over it. The clips are ones listed above: the 1955 Iowa film (6,900 miles), the 1968 Ohio clip, and the 1970 North Dakota "hippies" clip. One more short clip has her telling children she was born in New Jersey and that "it's Mississippi" where she is now; it sits among 1956–57 newsreels and may be from her Mississippi walk of January 1956 (E0125–E0130), but nothing in it dates it. Also a talk where she says "forty years ago" she began her spiritual growing up (so about 1978).
+- **Merry Brennan, Barnegat Quakers, 2021** (online talk, 91 min). A retelling of her life (some details are shaky, such as the husband's name), then listeners' memories:
+  - A family **hosted her twice near Newark, Delaware** (farmhouse on the Maryland side). The first time was just after she finished 25,000 miles, "late 1964 or early 1965"; their meeting arranged talks at the University of Delaware, classes and churches. She refused a packed lunch: she carried only a comb and toothbrush. The second time, about 1967–68, they took her to see a sick woman of the Unitarian church, though she said she talked to groups, not individuals. (E0488, E0489.)
+  - A listener in **Ann Arbor, Michigan, in July 1981** heard the news of her death at meeting on a Sunday; she had been booked to speak there that week. The meeting held a memorial gathering instead. (Not a map point: she never arrived.)
+  - A listener in Connecticut says a neighbour hosted her and wrote about it; the listener planned to send that account to FoPP.
+  - Her sister Helene checked the Cologne, NJ post office box daily and forwarded mail to wherever she would be the next week (compare the Helene interviews below).
+- **John Robbins, 1998** (documentary interview, 75 min). On her message and his own choice to walk away from a family fortune. He did not meet her. Nothing for the map.
+- **World Peace Channel** (two short talks; the tunic one was filmed at a FoPP retreat at the Delaware Water Gap). Her tunic wording changed over the years: "walking 10,000 miles for world disarmament" at the start of the second pilgrimage (1955), then "for world peace", then "25,000 miles on foot for world peace" from 1964, and "25,000 miles on foot for peace" from about **1972** to 1981. The speaker also says she did not walk in **1954**, which the map's 1954 talks contradict; treat it as the speaker's impression.
+- **Statue clips**. The Egg Harbor City statue (terracotta, 2000; replaced in bronze, 2025) and the UN University for Peace statue in Costa Rica (2000). Not about her travels.
+- **Swami Medhananda, *An American Saint***; ***Conscious Money***; ***Jag Art Diaries***; the **Egg Harbor City Christmas parade 2025**; the **pop-up book** trailer. Appreciations and retellings; nothing for the map. (The Swami's talk says she was born in Boston, which is wrong: she was born near Egg Harbor City, NJ.)
 
 ## Things the recordings agree on
 
@@ -60,4 +76,4 @@ Machine transcripts mishear names. Where a name matters (Rockford, Forest Lane),
 
 ## Still to transcribe
 
-*The Spirit of Peace* is done (above). *An American Sage* and the talks by others are queued. They are about her rather than by her, so they are less likely to add map points.
+Nothing: all 44 recordings on the checklist are transcribed. FoPP's other PDFs (last interview, Salt Lake City, Campbell House, Cal State LA) could still be checked against our transcripts.

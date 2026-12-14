@@ -5,7 +5,7 @@ SoundCloud account and YouTube channel. Tick a box (`[x]`) when you have listene
 Columns: **T** = transcribed by Claude ([x] done, ⏳ in progress, 🕒 queued), **L** = listened/watched (you).
 Transcripts are private: they live in `transcripts/` on this computer only (not on GitHub), so the transcript links work only locally.
 
-**Status, Dec 14 2026:** 32 items are machine-transcribed (private, in `transcripts/raw/`) and 12 are still queued (🕒): the rest of the documentaries and the talks by others. Cleaned transcripts (private, in `transcripts/`) exist for the last interview, Salt Lake City 1955, the Campbell House tape (San Jacinto 1959), WSRE-TV Pensacola 1978, the Cal State LA talk and class (1979), Dallas (1980–81) and the Rockford interview (1981). What each recording adds to the map, and which recordings duplicate each other, is in [notes/recordings.md](../notes/recordings.md). FoPP's transcripts of the 1973 New Port Richey talks and the 1979 Whittier conversation each added a map point; its "Dallas Churches 1980" PDF is really the 1979 Cal State LA class.
+**Status, Dec 14 2026:** All 44 items are machine-transcribed (private, in `transcripts/raw/`). Cleaned transcripts (private, in `transcripts/`) exist for the last interview, Salt Lake City 1955, the Campbell House tape (San Jacinto 1959), WSRE-TV Pensacola 1978, the Cal State LA talk and class (1979), Dallas (1980–81) and the Rockford interview (1981). What each recording adds to the map, and which recordings duplicate each other, is in [notes/recordings.md](../notes/recordings.md). FoPP's transcripts of the 1973 New Port Richey talks and the 1979 Whittier conversation each added a map point; its "Dallas Churches 1980" PDF is really the 1979 Cal State LA class. Of the talks by others, only the 2021 Barnegat Quaker talk added map points (a listener hosted her near Newark, Delaware, twice in the 1960s).
 
 Lengths are as the host reports them; "?" means not yet measured.
 
@@ -61,23 +61,23 @@ Lengths are as the host reports them; "?" means not yet measured.
 | T | L | Item | Length | Link |
 |---|---|------|--------|------|
 | [x] | [ ] | "The Spirit of Peace": early documentary · [raw transcript](../transcripts/raw/the-spirit-of-peace-early-documentary.txt) | 1:11:33 | [YouTube](https://youtu.be/-DBEXOApbCA) |
-| 🕒 | [ ] | Peace Pilgrim: An American Sage (documentary) | 1:01:43 | [YouTube](https://youtu.be/wJfkumd-Lgk) |
-| 🕒 | [ ] | John Robbins: documentary interview, 1998 | ? | [YouTube](https://www.youtube.com/watch?v=_45x57eSIZU) |
-| 🕒 | [ ] | UN Peace University statue dedication (intro) | 2:26 | [YouTube](https://youtu.be/ThJb1oTrb7s) |
-| 🕒 | [ ] | Statue rededication | 6:57 | [YouTube](https://www.youtube.com/watch?v=Ow0B-qgBvVI) |
-| 🕒 | [ ] | Her tunic and shoes (World Peace Channel) | ? | [YouTube](https://www.youtube.com/watch?v=hyIFMlZDHC4) |
-| 🕒 | [ ] | "Walked over 25,000 miles" (World Peace Channel) | ? | [YouTube](https://www.youtube.com/watch?v=iG73zB-HoRQ) |
+| [x] | [ ] | Peace Pilgrim: An American Sage (documentary) · [raw transcript](../transcripts/raw/peace-pilgrim-an-american-sage-documentary.txt) | 1:01:43 | [YouTube](https://youtu.be/wJfkumd-Lgk) |
+| [x] | [ ] | John Robbins: documentary interview, 1998 · [raw transcript](../transcripts/raw/john-robbins-documentary-interview-1998.txt) | ? | [YouTube](https://www.youtube.com/watch?v=_45x57eSIZU) |
+| [x] | [ ] | UN Peace University statue dedication (intro) · [raw transcript](../transcripts/raw/un-peace-university-statue-dedication-intro.txt) | 2:26 | [YouTube](https://youtu.be/ThJb1oTrb7s) |
+| [x] | [ ] | Statue rededication · [raw transcript](../transcripts/raw/statue-rededication.txt) | 6:57 | [YouTube](https://www.youtube.com/watch?v=Ow0B-qgBvVI) |
+| [x] | [ ] | Her tunic and shoes (World Peace Channel) · [raw transcript](../transcripts/raw/her-tunic-and-shoes-world-peace-channel.txt) | ? | [YouTube](https://www.youtube.com/watch?v=hyIFMlZDHC4) |
+| [x] | [ ] | "Walked over 25,000 miles" (World Peace Channel) · [raw transcript](../transcripts/raw/walked-over-25-000-miles-world-peace-channel.txt) | ? | [YouTube](https://www.youtube.com/watch?v=iG73zB-HoRQ) |
 
 ## 4. Talks by others (secondary)
 
 | T | L | Item | Length | Link |
 |---|---|------|--------|------|
-| 🕒 | [ ] | Merry Brennan, Barnegat Quakers, 2021 | ? | [YouTube](https://www.youtube.com/watch?v=lNnIClH9eqI) |
-| 🕒 | [ ] | Swami Medhananda: An American Saint | ? | [YouTube](https://www.youtube.com/watch?v=rxE4iXsej3c) |
-| 🕒 | [ ] | Conscious Money: Trust life to meet your needs | ? | [YouTube](https://www.youtube.com/watch?v=O7PBXWAXDOg) |
-| 🕒 | [ ] | Jag Art Diaries: How this woman found inner peace | ? | [YouTube](https://www.youtube.com/watch?v=rortGpCfMeA) |
-| 🕒 | [ ] | Egg Harbor City Christmas Parade 2025 | ? | [YouTube](https://www.youtube.com/watch?v=UYfNwyKEFpw) |
-| 🕒 | [ ] | A Journey to Inner Peace: a pop-up book | ? | [YouTube](https://youtu.be/nL5KsYUoD4U) |
+| [x] | [ ] | Merry Brennan, Barnegat Quakers, 2021 · [raw transcript](../transcripts/raw/merry-brennan-barnegat-quakers-2021.txt) | ? | [YouTube](https://www.youtube.com/watch?v=lNnIClH9eqI) |
+| [x] | [ ] | Swami Medhananda: An American Saint · [raw transcript](../transcripts/raw/swami-medhananda-an-american-saint.txt) | ? | [YouTube](https://www.youtube.com/watch?v=rxE4iXsej3c) |
+| [x] | [ ] | Conscious Money: Trust life to meet your needs · [raw transcript](../transcripts/raw/conscious-money-trust-life-to-meet-your-needs.txt) | ? | [YouTube](https://www.youtube.com/watch?v=O7PBXWAXDOg) |
+| [x] | [ ] | Jag Art Diaries: How this woman found inner peace · [raw transcript](../transcripts/raw/jag-art-diaries-how-this-woman-found-inner-peace.txt) | ? | [YouTube](https://www.youtube.com/watch?v=rortGpCfMeA) |
+| [x] | [ ] | Egg Harbor City Christmas Parade 2025 · [raw transcript](../transcripts/raw/egg-harbor-city-christmas-parade-2025.txt) | ? | [YouTube](https://www.youtube.com/watch?v=UYfNwyKEFpw) |
+| [x] | [ ] | A Journey to Inner Peace: a pop-up book · [raw transcript](../transcripts/raw/a-journey-to-inner-peace-a-pop-up-book.txt) | ? | [YouTube](https://youtu.be/nL5KsYUoD4U) |
 
 ## 5. Her book read aloud (text already exists; no transcription needed)
 

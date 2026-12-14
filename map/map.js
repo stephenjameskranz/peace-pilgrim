@@ -1,7 +1,7 @@
 // Peace Pilgrim map, step 3: evidence-styled dots, grouped places, legend, time filters, event list, play.
 (function () {
   // bump VERSION (and the ?v= in index.html) when the files change, so browsers fetch the new copies
-  const VERSION = '20261214l';
+  const VERSION = '20261214m';
   const DATA_URL = '../peace-pilgrim-events.geojson?v=' + VERSION;
 
   const map = L.map('map', { zoomControl: false, worldCopyJump: true }).setView([39.5, -97], 4);
@@ -62,7 +62,7 @@
   const KINDS = {
     clip: { color: '#1fa67a', label: 'Newspaper clippings' },
     own: { color: '#a3162c', label: 'Her own newsletters, letters and notes' },
-    other: { color: '#c026d3', label: 'Other: magazines, other groups’ newsletters, radio, film and TV recordings, a brochure' }
+    other: { color: '#c026d3', label: 'Other: magazines, other groups’ newsletters, radio, film, TV and talk recordings, friends’ memories, a brochure' }
   };
   const KIND_ORDER = ['clip', 'own', 'other'];
   const kindOf = type => /^Her own|Typed notes of a talk/i.test(type || '') ? 'own'
