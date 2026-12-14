@@ -2,6 +2,9 @@
 
 What the tunic looked like over the years, worked out from the dated newspaper clippings (`notes/clippings-*.md`), her own letters and newsletters (`notes/newsletters-and-letters.md`), and the photos on FoPP's [Photos of Peace Pilgrim](https://www.peacepilgrim.org/photos-of-peace-pilgrim) page. Source numbers like (074) are clipping IDs from `peace-pilgrim-sources.csv`.
 
+
+The same timeline, with every date linked to its evidence, is drawn on the Charts page (`charts/index.html#tunic`, data in `charts/tunic.js`). Photos from FoPP's second gallery ("Photos – Her Pilgrimage") are covered in their own section below.
+
 **Short version.** The front always read **PEACE PILGRIM**. The back changed five times, so if you can read the back you can usually date a photo to within a few years:
 
 | # | Back of the tunic | Worn | Change happened between |
@@ -95,7 +98,7 @@ The legends follow her goals. The first pilgrimage was coast to coast. In 1955 t
   - Sometimes called a navy smock (236) or a vest (197).
   - A **light-blue sweatshirt** with the same legend on the back appears in May 1976 (222).
   - A faded blue **sailcloth** tunic in Jan 1979 (245–248, Vista).
-- **Key photos:** FoPP **"1979 – Alaska"** (colour, front only); **"1980"** colour portrait (front only, white hair). The last photo in the clipping archive is from Valparaiso, IN, the weekend before her death in Jul 1981 (266).
+- **Key photos:** FoPP **"1980 – Hawaii"** lava-shore colour photo, back view: the latest dated photo of this wording (second gallery). FoPP **"1979 – Alaska"** (colour, front only); **"1980"** colour portrait (front only, white hair). The last photo in the clipping archive is from Valparaiso, IN, the weekend before her death in Jul 1981 (266).
 
 ---
 
@@ -118,9 +121,9 @@ The legends follow her goals. The first pilgrimage was coast to coast. In 1955 t
 5. **Sleeves and layers.** Short sleeves mean summer, especially 1953. Sweatshirts and sweaters are common from the early 1960s (a knit cap shows up as early as 1956). A collared shirt under the tunic is usual in the 1970s.
 6. **Background.** Cars, signs and road markings can narrow a date further. Example: the 1957–58 convertible photo above.
 
-## FoPP photo page: what each photo shows
+## FoPP photo page 1: what each photo shows
 
-The FoPP page has 29 photos from the pilgrimage years. Some are posted twice in two sizes, and those are paired below. The **FoPP caption** is theirs; the **estimate** is ours.
+[Photos of Peace Pilgrim](https://www.peacepilgrim.org/photos-of-peace-pilgrim) has 29 photos from the pilgrimage years. Some are posted twice in two sizes, and those are paired below. The **FoPP caption** is theirs; the **estimate** is ours.
 
 | FoPP caption | What's visible | Our estimate | Basis |
 |---|---|---|---|
@@ -143,9 +146,37 @@ The FoPP page has 29 photos from the pilgrimage years. Some are posted twice in 
 | 1979 – Alaska | front, colour | 1979 | FoPP date |
 | 1980 (colour) / Color Photo 1970s | front, felt letters, white hair | late 1970s – 1980 | FoPP gives both 1980 and "1970s" for near-identical portraits |
 | sepia portraits (hands up; three-quarter) | front, felt letters | late 1970s | hair, age |
-| Walking in Woods | back, too small to read | — | — |
+| Walking in Woods | back, too small to read | 1980, Hawaii | the second gallery captions it "1980 – Hawaii" |
+
+## FoPP's second gallery: "Photos – Her Pilgrimage"
+
+[Photos – Her Pilgrimage](https://www.peacepilgrim.org/photos-her-pilgrimage/tavam4dfbgshpms4ggvyr9fdfqq3yc) repeats the first page's photos and adds about 58 more. These are the ones where the tunic says something about the date. Several back views here fill gaps in the timeline above.
+
+| FoPP caption | What's visible | Our estimate | Basis |
+|---|---|---|---|
+| (no caption) with a garden globe | back: WALKING COAST TO COAST FOR PEACE | 1953–54 | legend 1 |
+| first tunic, full-length portrait (sepia) | front, small painted letters | 1952–53 | FoPP's file name; letter style |
+| 1954 – North Carolina (while fasting) | front, painted letters | 1954 | FoPP date; agrees with style |
+| 1956 (walking, back view) | back: WALKING 10,000 MILES FOR WORLD DISARMAMENT | 1955–56 | legend 2; agrees |
+| 1956 (walking, front) | front, painted letters | 1955–56 | FoPP date |
+| **1966** (sidewalk conversation) | back: WALKING 10,000 MILES FOR WORLD DISARMAMENT | **1955–56, not 1966** | legend 2 was worn Jan 1955 – early 1957 (074, 114). In 1966 the back read 25,000 MILES ON FOOT FOR WORLD PEACE. The car is early-1950s. Probably a typo for 1956. |
+| 1957 – Manitoba (kneeling) | back: 10,000 MILES ON FOOT FOR WORLD PEACE | summer 1957 | legend 3; first seen in Winnipeg Jun 30, 1957 (202); agrees |
+| 1957 (with children) | front | 1957 | FoPP date |
+| 1957 – Oregon (street, colour) | back: 10,000 MILES ON FOOT FOR WORLD PEACE | 1957–58 | legend 3; agrees |
+| **1960s** (pulling a wagon) | front, small painted letters, short sleeves, dark hair | **probably 1955–58** | FoPP's own file name ends "_10K"; same boy and wagon as "With young friend"; 1950s letter style and hair. Front only, so weaker. |
+| 1950s (with an elderly couple) | front, short sleeves | 1955–58 | FoPP's file name ends "10k" |
+| PP with map, sitting; PP talking | front, stencil-style block letters, grey hair | 1960s? | letter style only |
+| 1972 – Buffalo, NY; 1972 – Indiana | front, block letters | 1972 | FoPP date |
+| **1973** (flyer, back side) | back: 25,000 MILES ON FOOT FOR PEACE | 1973 | legend 6; "World" gone, so late 1973 if FoPP's year is right (compare 205, Dec 1973) |
+| 1973 (flyer, front side) | front | 1973 | FoPP date |
+| **Stillwater, OK** (back view) | back: 25,000 MILES ON FOOT FOR PEACE | **March 1975** | She was in Stillwater in Dec 1970 and Mar 1975 (212). In 1970 the back still said "world peace", so this is the 1975 visit. The shoe-tying Stillwater photo is probably from the same visit. |
+| 1979 – Alaska (several) | front | 1979 | FoPP date |
+| **1980 – Hawaii** (lava shore, colour) | back: 25,000 MILES ON FOOT FOR PEACE | 1980 | legend 6; the latest dated photo of the final wording. Her 1980 Hawaii trip is in the clippings (256, Honolulu, Aug 1980). |
+| 1980 – Hawaii (many others) | front, felt letters, white hair | 1980 | FoPP date |
+| Cologne, NJ, Post Office | (no tunic) | — | where her mail was sent |
 
 **OPEN:**
+- FoPP's "1966" sidewalk photo is almost certainly 1956, and the "1960s" wagon photo is probably 1955–58. Worth telling FoPP.
 - The two colour portraits are captioned "1980" and "1970s" on different parts of the FoPP page. They may be from one sitting.
 - The "1953" close-up is filed as "1953-54".
 - Ask FoPP whether they have negatives or dates for the undated portraits.
