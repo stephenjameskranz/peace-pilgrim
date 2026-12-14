@@ -40,6 +40,18 @@ $script:PlaceOverrides = @{
   'Tulsa to Oklahoma City (Route 66)' = 'Tulsa, Oklahoma, USA|city'
   'Durham (outskirts)' = 'Durham, North Carolina, USA|city'
   'Cecil County (Elkton?)' = 'Elkton, Maryland, USA|city'
+  # added Dec 2026 for places from her newsletters
+  'George Washington Bridge (into New York City)' = 'George Washington Bridge, Manhattan, New York, USA|landmark'
+  'Peace Arch Park (Blaine)' = 'Blaine, Washington, USA|city'
+  'Yellowstone National Park' = 'Old Faithful, Wyoming, USA|landmark'
+  'Hoover Dam - Lake Mead - Las Vegas' = 'Boulder City, Nevada, USA|city (first of several)'
+  'Grand Canyon' = 'Grand Canyon Village, Arizona, USA|landmark'
+  'Oak Creek Canyon (Sedona)' = 'Sedona, Arizona, USA|city'
+  'Indiana Dunes' = 'Chesterton, Indiana, USA|city'
+  'Kentucky (Fairview - Hodgenville - Bardstown)' = 'Hodgenville, Kentucky, USA|city (first of several)'
+  'Great Smoky Mountains' = 'Cherokee, North Carolina, USA|region'
+  'Conowingo Dam - Chesapeake Bay Bridge - Annapolis' = 'Conowingo, Maryland, USA|city (first of several)'
+  'Oklahoma' = 'Oklahoma, USA|state'
 }
 
 function Get-PlaceKey($city, $state, $country) {

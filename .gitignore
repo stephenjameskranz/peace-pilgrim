@@ -3,3 +3,8 @@ clippings/
 # Office lock files
 ~$*
 transcripts/
+# Transcription tools and downloaded audio (large, local only)
+tools/
+audio/
+# Her letters and newsletters from peacepilgrim.org (local copies)
+newsletters/
