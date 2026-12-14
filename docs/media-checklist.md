@@ -5,7 +5,7 @@ SoundCloud account and YouTube channel. Tick a box (`[x]`) when you have listene
 Columns: **T** = transcribed by Claude ([x] done, ⏳ in progress, 🕒 queued), **L** = listened/watched (you).
 Transcripts are private: they live in `transcripts/` on this computer only (not on GitHub), so the transcript links work only locally.
 
-**Status, Dec 13 2026:** 1 of 12 in section 1 transcribed; the four SoundCloud talks are processing now. Transcription then pauses (Dec 13) to focus on reading her writings.
+**Status, Dec 13 2026:** 5 of 12 in section 1 transcribed. The four SoundCloud talks have raw machine transcripts (in `transcripts/raw/`, private) that still need cleanup and checking against FoPP's published transcripts. Transcription is paused.
 
 Lengths are as the host reports them; "?" means not yet measured.
 
@@ -15,10 +15,10 @@ Lengths are as the host reports them; "?" means not yet measured.
 |---|---|------|--------|------|
 | [x] | [ ] | Last interview, July 6, 1981 (audio) · [transcript](../transcripts/1981-07-06-last-interview.md) | 0:09:50 | [SoundCloud](https://soundcloud.com/friends-of-peace-pilgrim/sets/peace-pilgrims-last-interview) |
 | [ ] | [ ] | Final interview, July 6, 1981 (video; likely same recording) | ? | [YouTube](https://www.youtube.com/watch?v=9quwdkC1PFU) |
-| ⏳ | [ ] | Talk: Salt Lake City, 1955 (earliest) | 0:53:34 | [SoundCloud](https://soundcloud.com/friends-of-peace-pilgrim/peace-pilgrim-salt-lake-city) |
-| ⏳ | [ ] | Talk: Dallas | 1:02:38 | [SoundCloud](https://soundcloud.com/friends-of-peace-pilgrim/peace-pilgrim-dallas-complete) |
-| ⏳ | [ ] | Talk: Spiritual Growth | 1:05:36 | [SoundCloud](https://soundcloud.com/friends-of-peace-pilgrim/peace-pilgrim-spiritual-growth) |
-| ⏳ | [ ] | Talk: Campbell House | 1:24:07 | [SoundCloud](https://soundcloud.com/friends-of-peace-pilgrim/peace-pilgrim-campbell-house) |
+| [x] | [ ] | Talk: Salt Lake City, 1955 (earliest) | 0:53:34 | [SoundCloud](https://soundcloud.com/friends-of-peace-pilgrim/peace-pilgrim-salt-lake-city) |
+| [x] | [ ] | Talk: Dallas | 1:02:38 | [SoundCloud](https://soundcloud.com/friends-of-peace-pilgrim/peace-pilgrim-dallas-complete) |
+| [x] | [ ] | Talk: Spiritual Growth | 1:05:36 | [SoundCloud](https://soundcloud.com/friends-of-peace-pilgrim/peace-pilgrim-spiritual-growth) |
+| [x] | [ ] | Talk: Campbell House | 1:24:07 | [SoundCloud](https://soundcloud.com/friends-of-peace-pilgrim/peace-pilgrim-campbell-house) |
 | [ ] | [ ] | Speaks at Cal State Los Angeles | ? | [YouTube](https://www.youtube.com/watch?v=WkAgZSGTTZY) |
 | [ ] | [ ] | Speaks at WSRE-TV (Pensacola) | ? | [YouTube](https://youtu.be/IjMCrydef2w) |
 | [ ] | [ ] | Interview with Peace Pilgrim | ? | [YouTube](https://www.youtube.com/watch?v=GgCME-N5WX0) |
