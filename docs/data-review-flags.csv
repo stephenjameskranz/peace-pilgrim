@@ -18,7 +18,7 @@
 "too fast to walk","1962-04-02..04-09 | 1962-04-03..04-13","Stamps (Lafayette County), AR > Indiana Dunes, IN","Known place / approx. date | Probable","E0262 E0452","167 | 298","1078","11","1,078 km in at most 11 days (98 km/day)"
 "too fast to walk","1968-10-27..10-30 | 1969-01-08..01-12","Silver Spring / Washington area, MD/DC > Los Angeles (railroad track), CA","Known | Known","E0302 E0303","187 | 189","3692","77","3,692 km in at most 77 days (48 km/day)"
 "too fast to walk","1980-08-15..08-18 | 1980-08-19..08-31","Honolulu, HI > Bismarck, ND","Known | Probable","E0385 E0386","256 | 256","5816","16","5,816 km in at most 16 days (363 km/day)"
-"date clash","1955-11-23 | 1955-11-23","Fayetteville, AR > Clarksville, AR","Known | Known","E0116 E0115","089 | 089","91","0","tight date windows overlap at places far apart"
+"date clash","1955-11-23 | 1955-11-23..11-24","Fayetteville, AR > Clarksville, AR","Known | Known","E0116 E0115","089 | 089","91","0","tight date windows overlap at places far apart"
 "date clash","1959-08-04..08-07 | 1959-08-07..08-10","Billings, MT > Yellowstone National Park, WY","Known | Known place / approx. date","E0214 E0422","133 | 290","235","0","tight date windows overlap at places far apart"
 "date clash","1959-08-07..08-10 | 1959-08-10..08-13","Yellowstone National Park, WY > Butte, MT","Known place / approx. date | Known","E0422 E0215","290 | 134;135","218","0","tight date windows overlap at places far apart"
 "date clash","1961-05-22..05-24 | 1961-05-24","Waterloo, IA > Mason City, IA","Known place / approx. date | Known","E0244 E0245","155;157 | 157","102","0","tight date windows overlap at places far apart"

@@ -5,7 +5,7 @@ SoundCloud account and YouTube channel. Tick a box (`[x]`) when you have listene
 Columns: **T** = transcribed by Claude ([x] done, ⏳ in progress, 🕒 queued), **L** = listened/watched (you).
 Transcripts are private: they live in `transcripts/` on this computer only (not on GitHub), so the transcript links work only locally.
 
-**Status, Dec 13 2026:** 5 of 12 in section 1 transcribed. The four SoundCloud talks have raw machine transcripts (in `transcripts/raw/`, private) that still need cleanup and checking against FoPP's published transcripts. Transcription is paused.
+**Status, Dec 14 2026:** all 12 items in section 1 and every item ticked [x] below are transcribed (raw machine transcripts in `transcripts/raw/`, private; not yet cleaned up). The rest of sections 2–4 are queued (🕒). Dating clues so far: the Cal State LA talk is about 1979 ("41 years ago, 15 years before the pilgrimage"); the WSRE-TV Pensacola talk about 1977–78 ("25 years ago"); the PM Magazine piece is late ("at least 65 years ago"); college class 2 repeats much of Cal State LA word for word and may be the same talk. The 1955 Iowa film gave a new map fact: her Iowa 100 miles ran from Amana to Des Moines on Highway 6 (now events E0477–E0478).
 
 Lengths are as the host reports them; "?" means not yet measured.
 
@@ -14,70 +14,70 @@ Lengths are as the host reports them; "?" means not yet measured.
 | T | L | Item | Length | Link |
 |---|---|------|--------|------|
 | [x] | [ ] | Last interview, July 6, 1981 (audio) · [transcript](../transcripts/1981-07-06-last-interview.md) | 0:09:50 | [SoundCloud](https://soundcloud.com/friends-of-peace-pilgrim/sets/peace-pilgrims-last-interview) |
-| [ ] | [ ] | Final interview, July 6, 1981 (video; likely same recording) | ? | [YouTube](https://www.youtube.com/watch?v=9quwdkC1PFU) |
+| [x] | [ ] | Final interview, July 6, 1981 (video; likely same recording) · [raw transcript](../transcripts/raw/1981-07-06-final-interview-video.txt) | ? | [YouTube](https://www.youtube.com/watch?v=9quwdkC1PFU) |
 | [x] | [ ] | Talk: Salt Lake City, 1955 (earliest) | 0:53:34 | [SoundCloud](https://soundcloud.com/friends-of-peace-pilgrim/peace-pilgrim-salt-lake-city) |
 | [x] | [ ] | Talk: Dallas | 1:02:38 | [SoundCloud](https://soundcloud.com/friends-of-peace-pilgrim/peace-pilgrim-dallas-complete) |
 | [x] | [ ] | Talk: Spiritual Growth | 1:05:36 | [SoundCloud](https://soundcloud.com/friends-of-peace-pilgrim/peace-pilgrim-spiritual-growth) |
 | [x] | [ ] | Talk: Campbell House | 1:24:07 | [SoundCloud](https://soundcloud.com/friends-of-peace-pilgrim/peace-pilgrim-campbell-house) |
-| [ ] | [ ] | Speaks at Cal State Los Angeles | ? | [YouTube](https://www.youtube.com/watch?v=WkAgZSGTTZY) |
-| [ ] | [ ] | Speaks at WSRE-TV (Pensacola) | ? | [YouTube](https://youtu.be/IjMCrydef2w) |
-| [ ] | [ ] | Interview with Peace Pilgrim | ? | [YouTube](https://www.youtube.com/watch?v=GgCME-N5WX0) |
-| [ ] | [ ] | Speaking to a college class | ? | [YouTube](https://www.youtube.com/watch?v=6CAsjZqYPME) |
-| [ ] | [ ] | Speaking to a college class #2 | ? | [YouTube](https://www.youtube.com/watch?v=Hx3oEOVgzyQ) |
-| [ ] | [ ] | PM Magazine piece | ? | [YouTube](https://www.youtube.com/watch?v=6qRWhm2ShoA) |
+| [x] | [ ] | Speaks at Cal State Los Angeles · [raw transcript](../transcripts/raw/talk-cal-state-la.txt) | ? | [YouTube](https://www.youtube.com/watch?v=WkAgZSGTTZY) |
+| [x] | [ ] | Speaks at WSRE-TV (Pensacola) · [raw transcript](../transcripts/raw/talk-wsre-tv-pensacola.txt) | ? | [YouTube](https://youtu.be/IjMCrydef2w) |
+| [x] | [ ] | Interview with Peace Pilgrim · [raw transcript](../transcripts/raw/interview-with-peace-pilgrim.txt) | ? | [YouTube](https://www.youtube.com/watch?v=GgCME-N5WX0) |
+| [x] | [ ] | Speaking to a college class · [raw transcript](../transcripts/raw/college-class-1.txt) | ? | [YouTube](https://www.youtube.com/watch?v=6CAsjZqYPME) |
+| [x] | [ ] | Speaking to a college class #2 · [raw transcript](../transcripts/raw/college-class-2.txt) | ? | [YouTube](https://www.youtube.com/watch?v=Hx3oEOVgzyQ) |
+| [x] | [ ] | PM Magazine piece · [raw transcript](../transcripts/raw/pm-magazine.txt) | ? | [YouTube](https://www.youtube.com/watch?v=6qRWhm2ShoA) |
 
 ## 2. Short archival clips, 1955–1981 (FoPP YouTube channel)
 
 | T | L | Item | Length | Link |
 |---|---|------|--------|------|
-| [ ] | [ ] | 1955 vintage footage, Iowa | 1:38 | [YouTube](https://www.youtube.com/watch?v=gkasRbUNxLc) |
-| [ ] | [ ] | 1964 newsreel, South Carolina | 0:37 | [YouTube](https://www.youtube.com/watch?v=1PIQlsRyjNE) |
-| [ ] | [ ] | 1968 Ohio news interview | 1:33 | [YouTube](https://www.youtube.com/watch?v=2vERCaQt2NU) |
-| [ ] | [ ] | 1968 Kentucky news video | 2:03 | [YouTube](https://www.youtube.com/watch?v=O5jDa5x3QSQ) |
-| [ ] | [ ] | 1970 news clip, North Dakota | 1:35 | [YouTube](https://www.youtube.com/watch?v=WKzZp7GNWfQ) |
-| [ ] | [ ] | 1973 Oregon news interview: Peace Department | 0:52 | [YouTube](https://www.youtube.com/watch?v=BNmr5oyPegI) |
-| [ ] | [ ] | 1977: Magic formula for resolving conflicts | 0:39 | [YouTube](https://www.youtube.com/watch?v=vZPVGqy-ACY) |
-| [ ] | [ ] | 1977 mini-clip: Magic formula for solving conflicts | 0:52 | [YouTube](https://www.youtube.com/watch?v=wtrLD5ArTOg) |
-| [ ] | [ ] | 1977 talk: "Friends thought she was crazy" | 0:53 | [YouTube](https://www.youtube.com/watch?v=oUF5C6Pr4Ok) |
-| [ ] | [ ] | 1977: Opportunity to be of service | 1:18 | [YouTube](https://www.youtube.com/watch?v=SmJloYQ5kzE) |
-| [ ] | [ ] | 1977: Oneness with all | 1:03 | [YouTube](https://www.youtube.com/watch?v=MPyCjBGWDF8) |
-| [ ] | [ ] | 1977 lecture: "When enough of us find inner peace" | 0:48 | [YouTube](https://www.youtube.com/watch?v=UbXOxS0TmKs) |
-| [ ] | [ ] | 1977 Pensacola College: We create through thought | 0:45 | [YouTube](https://www.youtube.com/watch?v=ENfGvWf1ZhU) |
-| [ ] | [ ] | 1977: How Peace Pilgrim engaged people | 1:00 | [YouTube](https://www.youtube.com/watch?v=J8KGVoFpt9o) |
-| [ ] | [ ] | 1977 interview: Right eating, exercise, rest and service | 1:28 | [YouTube](https://www.youtube.com/watch?v=Yt0-6jWONK4) |
-| [ ] | [ ] | 1977 Pensacola: "Ageless" | 1:04 | [YouTube](https://www.youtube.com/watch?v=ewMQYtsUwN8) |
-| [ ] | [ ] | 1977 Pensacola: Energy from serving others | 1:22 | [YouTube](https://www.youtube.com/watch?v=YfCtVaFsqAo) |
-| [ ] | [ ] | 1977 Pensacola: "Our purpose is to learn and grow" | 1:13 | [YouTube](https://www.youtube.com/watch?v=a2y5OXREwVg) |
-| [ ] | [ ] | 1981 mini-clip: Her 15-year transition | 1:48 | [YouTube](https://www.youtube.com/watch?v=0vtP50ZPLWA) |
-| [ ] | [ ] | 1981 interview: Choosing peace | 1:36 | [YouTube](https://www.youtube.com/watch?v=7gRSBE9hmH8) |
-| [ ] | [ ] | Near-death experience | 4:28 | [YouTube](https://www.youtube.com/watch?v=xE9pCXEz3BI) |
-| [ ] | [ ] | In jail | 5:04 | [YouTube](https://www.youtube.com/watch?v=qlPLiz8y2Ho) |
-| [ ] | [ ] | Transition to a freer living | 4:28 | [YouTube](https://www.youtube.com/watch?v=vuGP2mdqprc) |
-| [ ] | [ ] | Self vs. good of the whole | 7:14 | [YouTube](https://www.youtube.com/watch?v=v_v55G60WZM) |
+| [x] | [ ] | 1955 vintage footage, Iowa · [raw transcript](../transcripts/raw/1955-vintage-footage-iowa.txt) | 1:38 | [YouTube](https://www.youtube.com/watch?v=gkasRbUNxLc) |
+| [x] | [ ] | 1964 newsreel, South Carolina · [raw transcript](../transcripts/raw/1964-newsreel-south-carolina.txt) | 0:37 | [YouTube](https://www.youtube.com/watch?v=1PIQlsRyjNE) |
+| [x] | [ ] | 1968 Ohio news interview · [raw transcript](../transcripts/raw/1968-ohio-news-interview.txt) | 1:33 | [YouTube](https://www.youtube.com/watch?v=2vERCaQt2NU) |
+| [x] | [ ] | 1968 Kentucky news video · [raw transcript](../transcripts/raw/1968-kentucky-news-video.txt) | 2:03 | [YouTube](https://www.youtube.com/watch?v=O5jDa5x3QSQ) |
+| [x] | [ ] | 1970 news clip, North Dakota · [raw transcript](../transcripts/raw/1970-news-clip-north-dakota.txt) | 1:35 | [YouTube](https://www.youtube.com/watch?v=WKzZp7GNWfQ) |
+| [x] | [ ] | 1973 Oregon news interview: Peace Department · [raw transcript](../transcripts/raw/1973-oregon-news-interview-peace-department.txt) | 0:52 | [YouTube](https://www.youtube.com/watch?v=BNmr5oyPegI) |
+| [x] | [ ] | 1977: Magic formula for resolving conflicts · [raw transcript](../transcripts/raw/1977-magic-formula-for-resolving-conflicts.txt) | 0:39 | [YouTube](https://www.youtube.com/watch?v=vZPVGqy-ACY) |
+| [x] | [ ] | 1977 mini-clip: Magic formula for solving conflicts · [raw transcript](../transcripts/raw/1977-mini-clip-magic-formula-for-solving-conflic.txt) | 0:52 | [YouTube](https://www.youtube.com/watch?v=wtrLD5ArTOg) |
+| [x] | [ ] | 1977 talk: "Friends thought she was crazy" · [raw transcript](../transcripts/raw/1977-talk-friends-thought-she-was-crazy.txt) | 0:53 | [YouTube](https://www.youtube.com/watch?v=oUF5C6Pr4Ok) |
+| [x] | [ ] | 1977: Opportunity to be of service · [raw transcript](../transcripts/raw/1977-opportunity-to-be-of-service.txt) | 1:18 | [YouTube](https://www.youtube.com/watch?v=SmJloYQ5kzE) |
+| [x] | [ ] | 1977: Oneness with all · [raw transcript](../transcripts/raw/1977-oneness-with-all.txt) | 1:03 | [YouTube](https://www.youtube.com/watch?v=MPyCjBGWDF8) |
+| [x] | [ ] | 1977 lecture: "When enough of us find inner peace" · [raw transcript](../transcripts/raw/1977-lecture-when-enough-of-us-find-inner-peace.txt) | 0:48 | [YouTube](https://www.youtube.com/watch?v=UbXOxS0TmKs) |
+| [x] | [ ] | 1977 Pensacola College: We create through thought · [raw transcript](../transcripts/raw/1977-pensacola-college-we-create-through-thought.txt) | 0:45 | [YouTube](https://www.youtube.com/watch?v=ENfGvWf1ZhU) |
+| [x] | [ ] | 1977: How Peace Pilgrim engaged people · [raw transcript](../transcripts/raw/1977-how-peace-pilgrim-engaged-people.txt) | 1:00 | [YouTube](https://www.youtube.com/watch?v=J8KGVoFpt9o) |
+| [x] | [ ] | 1977 interview: Right eating, exercise, rest and service · [raw transcript](../transcripts/raw/1977-interview-right-eating-exercise-rest-and-se.txt) | 1:28 | [YouTube](https://www.youtube.com/watch?v=Yt0-6jWONK4) |
+| [x] | [ ] | 1977 Pensacola: "Ageless" · [raw transcript](../transcripts/raw/1977-pensacola-ageless.txt) | 1:04 | [YouTube](https://www.youtube.com/watch?v=ewMQYtsUwN8) |
+| [x] | [ ] | 1977 Pensacola: Energy from serving others · [raw transcript](../transcripts/raw/1977-pensacola-energy-from-serving-others.txt) | 1:22 | [YouTube](https://www.youtube.com/watch?v=YfCtVaFsqAo) |
+| [x] | [ ] | 1977 Pensacola: "Our purpose is to learn and grow" · [raw transcript](../transcripts/raw/1977-pensacola-our-purpose-is-to-learn-and-grow.txt) | 1:13 | [YouTube](https://www.youtube.com/watch?v=a2y5OXREwVg) |
+| [x] | [ ] | 1981 mini-clip: Her 15-year transition · [raw transcript](../transcripts/raw/1981-mini-clip-her-15-year-transition.txt) | 1:48 | [YouTube](https://www.youtube.com/watch?v=0vtP50ZPLWA) |
+| [x] | [ ] | 1981 interview: Choosing peace · [raw transcript](../transcripts/raw/1981-interview-choosing-peace.txt) | 1:36 | [YouTube](https://www.youtube.com/watch?v=7gRSBE9hmH8) |
+| [x] | [ ] | Near-death experience · [raw transcript](../transcripts/raw/near-death-experience.txt) | 4:28 | [YouTube](https://www.youtube.com/watch?v=xE9pCXEz3BI) |
+| [x] | [ ] | In jail · [raw transcript](../transcripts/raw/in-jail.txt) | 5:04 | [YouTube](https://www.youtube.com/watch?v=qlPLiz8y2Ho) |
+| 🕒 | [ ] | Transition to a freer living | 4:28 | [YouTube](https://www.youtube.com/watch?v=vuGP2mdqprc) |
+| 🕒 | [ ] | Self vs. good of the whole | 7:14 | [YouTube](https://www.youtube.com/watch?v=v_v55G60WZM) |
 | [ ] | [ ] | About 120 older videos on the channel, not yet listed | ? | [Channel](https://www.youtube.com/@peacepilgrimvideo/videos) |
 
 ## 3. Documentaries and interviews about her
 
 | T | L | Item | Length | Link |
 |---|---|------|--------|------|
-| [ ] | [ ] | "The Spirit of Peace": early documentary | 1:11:33 | [YouTube](https://youtu.be/-DBEXOApbCA) |
-| [ ] | [ ] | Peace Pilgrim: An American Sage (documentary) | 1:01:43 | [YouTube](https://youtu.be/wJfkumd-Lgk) |
-| [ ] | [ ] | John Robbins: documentary interview, 1998 | ? | [YouTube](https://www.youtube.com/watch?v=_45x57eSIZU) |
-| [ ] | [ ] | UN Peace University statue dedication (intro) | 2:26 | [YouTube](https://youtu.be/ThJb1oTrb7s) |
-| [ ] | [ ] | Statue rededication | 6:57 | [YouTube](https://www.youtube.com/watch?v=Ow0B-qgBvVI) |
-| [ ] | [ ] | Her tunic and shoes (World Peace Channel) | ? | [YouTube](https://www.youtube.com/watch?v=hyIFMlZDHC4) |
-| [ ] | [ ] | "Walked over 25,000 miles" (World Peace Channel) | ? | [YouTube](https://www.youtube.com/watch?v=iG73zB-HoRQ) |
+| 🕒 | [ ] | "The Spirit of Peace": early documentary | 1:11:33 | [YouTube](https://youtu.be/-DBEXOApbCA) |
+| 🕒 | [ ] | Peace Pilgrim: An American Sage (documentary) | 1:01:43 | [YouTube](https://youtu.be/wJfkumd-Lgk) |
+| 🕒 | [ ] | John Robbins: documentary interview, 1998 | ? | [YouTube](https://www.youtube.com/watch?v=_45x57eSIZU) |
+| 🕒 | [ ] | UN Peace University statue dedication (intro) | 2:26 | [YouTube](https://youtu.be/ThJb1oTrb7s) |
+| 🕒 | [ ] | Statue rededication | 6:57 | [YouTube](https://www.youtube.com/watch?v=Ow0B-qgBvVI) |
+| 🕒 | [ ] | Her tunic and shoes (World Peace Channel) | ? | [YouTube](https://www.youtube.com/watch?v=hyIFMlZDHC4) |
+| 🕒 | [ ] | "Walked over 25,000 miles" (World Peace Channel) | ? | [YouTube](https://www.youtube.com/watch?v=iG73zB-HoRQ) |
 
 ## 4. Talks by others (secondary)
 
 | T | L | Item | Length | Link |
 |---|---|------|--------|------|
-| [ ] | [ ] | Merry Brennan, Barnegat Quakers, 2021 | ? | [YouTube](https://www.youtube.com/watch?v=lNnIClH9eqI) |
-| [ ] | [ ] | Swami Medhananda: An American Saint | ? | [YouTube](https://www.youtube.com/watch?v=rxE4iXsej3c) |
-| [ ] | [ ] | Conscious Money: Trust life to meet your needs | ? | [YouTube](https://www.youtube.com/watch?v=O7PBXWAXDOg) |
-| [ ] | [ ] | Jag Art Diaries: How this woman found inner peace | ? | [YouTube](https://www.youtube.com/watch?v=rortGpCfMeA) |
-| [ ] | [ ] | Egg Harbor City Christmas Parade 2025 | ? | [YouTube](https://www.youtube.com/watch?v=UYfNwyKEFpw) |
-| [ ] | [ ] | A Journey to Inner Peace: a pop-up book | ? | [YouTube](https://youtu.be/nL5KsYUoD4U) |
+| 🕒 | [ ] | Merry Brennan, Barnegat Quakers, 2021 | ? | [YouTube](https://www.youtube.com/watch?v=lNnIClH9eqI) |
+| 🕒 | [ ] | Swami Medhananda: An American Saint | ? | [YouTube](https://www.youtube.com/watch?v=rxE4iXsej3c) |
+| 🕒 | [ ] | Conscious Money: Trust life to meet your needs | ? | [YouTube](https://www.youtube.com/watch?v=O7PBXWAXDOg) |
+| 🕒 | [ ] | Jag Art Diaries: How this woman found inner peace | ? | [YouTube](https://www.youtube.com/watch?v=rortGpCfMeA) |
+| 🕒 | [ ] | Egg Harbor City Christmas Parade 2025 | ? | [YouTube](https://www.youtube.com/watch?v=UYfNwyKEFpw) |
+| 🕒 | [ ] | A Journey to Inner Peace: a pop-up book | ? | [YouTube](https://youtu.be/nL5KsYUoD4U) |
 
 ## 5. Her book read aloud (text already exists; no transcription needed)
 

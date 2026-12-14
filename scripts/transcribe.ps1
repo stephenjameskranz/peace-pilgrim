@@ -20,7 +20,7 @@ $wav = "$audio\$Slug.wav"
 if (-not (Test-Path $wav)) {
   $src = Get-ChildItem $audio -Filter "$Slug.src.*" -ErrorAction SilentlyContinue | Select-Object -First 1
   if (-not $src) {
-    & $ytdlp --no-playlist --quiet --no-warnings -f 'bestaudio/best' -o "$audio\$Slug.src.%(ext)s" $Url
+    & $ytdlp --no-playlist --quiet --no-warnings --js-runtimes node -f 'bestaudio/best' -o "$audio\$Slug.src.%(ext)s" $Url
     $src = Get-ChildItem $audio -Filter "$Slug.src.*" | Select-Object -First 1
   }
   if (-not $src) { throw "Download failed: $Url" }
