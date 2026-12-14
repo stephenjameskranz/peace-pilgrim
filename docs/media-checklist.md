@@ -17,7 +17,7 @@ Lengths are as the host reports them; "?" means not yet measured.
 | [x] | [ ] | Final interview, July 6, 1981 (video; likely same recording) · [raw transcript](../transcripts/raw/1981-07-06-final-interview-video.txt) | ? | [YouTube](https://www.youtube.com/watch?v=9quwdkC1PFU) |
 | [x] | [ ] | Talk: Salt Lake City, 1955 (earliest) · [transcript](../transcripts/1955-salt-lake-city-talks.md) | 0:53:34 | [SoundCloud](https://soundcloud.com/friends-of-peace-pilgrim/peace-pilgrim-salt-lake-city) |
 | [x] | [ ] | Talk: Dallas (two talks, 1980 and early 1981) · [transcript](../transcripts/1981-dallas-forest-lane-unity.md) | 1:02:38 | [SoundCloud](https://soundcloud.com/friends-of-peace-pilgrim/peace-pilgrim-dallas-complete) |
-| [x] | [ ] | Talk: Spiritual Growth | 1:05:36 | [SoundCloud](https://soundcloud.com/friends-of-peace-pilgrim/peace-pilgrim-spiritual-growth) |
+| [x] | [ ] | Talk: Spiritual Growth (Cal State LA class, 1979) · [transcript](../transcripts/1979-cal-state-la-class-spiritual-growth.md) | 1:05:36 | [SoundCloud](https://soundcloud.com/friends-of-peace-pilgrim/peace-pilgrim-spiritual-growth) |
 | [x] | [ ] | Talk: Campbell House (San Jacinto, Dec 1959; ends with the 1981 WKVI interview) · [transcript](../transcripts/1959-12-san-jacinto-campbell-house.md) | 1:24:07 | [SoundCloud](https://soundcloud.com/friends-of-peace-pilgrim/peace-pilgrim-campbell-house) |
 | [x] | [ ] | Speaks at Cal State Los Angeles · [transcript](../transcripts/1979-cal-state-la-talk.md) · [raw transcript](../transcripts/raw/talk-cal-state-la.txt) | ? | [YouTube](https://www.youtube.com/watch?v=WkAgZSGTTZY) |
 | [x] | [ ] | Speaks at WSRE-TV (Pensacola) · [transcript](../transcripts/1978-wsre-tv-pensacola.md) · [raw transcript](../transcripts/raw/talk-wsre-tv-pensacola.txt) | ? | [YouTube](https://youtu.be/IjMCrydef2w) |
@@ -153,6 +153,6 @@ From [Writings about Peace Pilgrim](https://www.peacepilgrim.org/writings-about-
 | [ ] | [ ] | Port Richey FL, Unity Church talks, 1973 (112 pages, no recording) | [PDF](https://www.peacepilgrim.org/s/TRANSCRIPT_-Unity-Church-PortRichieFL-1973.pdf) |
 | [ ] | [ ] | Whittier CA back-yard conversations, c. 1979 (38 pages, no recording) | [PDF](https://www.peacepilgrim.org/s/TRANSCRIPT-1979-Whittier-CA.pdf) |
 | [ ] | [ ] | Cal State University talk on spiritual growth, 1979 | [PDF](https://www.peacepilgrim.org/s/TRANSCRIPT-PPCalState-SpiritualGrowth1979.pdf) |
-| [ ] | [ ] | Dallas Unity Church talks, 1980 | [PDF](https://www.peacepilgrim.org/s/TRANSCRIPT-PP-DallasChurches1980.pdf) |
+| [ ] | [ ] | Dallas Unity Church talks, 1980 (despite the title, the text is the 1979 Cal State LA class, i.e. the Spiritual Growth tape) | [PDF](https://www.peacepilgrim.org/s/TRANSCRIPT-PP-DallasChurches1980.pdf) |
 | [ ] | [ ] | "Fusion" TV interview, WIFR, 1981 | [PDF](https://www.peacepilgrim.org/s/TRANSCRIPT-PP-Fusion-INterview1981.pdf) |
 | [ ] | [ ] | Interviews with her sister Helene Young, 1993 (28 pages) | [PDF](https://www.peacepilgrim.org/s/TRANSCRIPT-HeleneYoungInterview1993.pdf) |
