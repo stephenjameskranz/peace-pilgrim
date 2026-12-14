@@ -281,7 +281,7 @@ Local copies of the PDFs and extracted text are in `newsletters/` (gitignored). 
   - "north in the summer and south in winter."
 - **#18** says it took her fifteen years to find inner peace. **#19** says her life blossomed after she started living to give, fifteen years before the pilgrimage.
 
-### 303 · "My Sixth Peace Pilgrimage Route" (note, about 1973)
+### 303 · "My Sixth Peace Pilgrimage Route" (note, 1972)
 [Scan](https://www.peacepilgrim.org/s/PPnote_6thPgrimageRoute.pdf)
 
 Through the 48 states in five years, going where invited:
