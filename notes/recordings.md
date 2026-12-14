@@ -27,8 +27,8 @@ Machine transcripts mishear names. Where a name matters (Rockford, Forest Lane),
 - **1973 Oregon clip**. Her call for a **peace department** in government, to research peaceful ways of resolving conflict.
 - **1977 Pensacola clips** (ageless, energy from serving others, our purpose is to learn and grow, we create through thought) and the other **1977 short clips**. Extracts from the Pensacola visit (see WSRE above). Her standard message.
 - **1981 clips** (her 15-year transition; choosing peace). Message only.
-- **"Near-death experience"** and **"Transition to a freer living"** are **the same recording**: her story of nearly freezing in a sudden snowstorm in empty country, and her view of death as a liberation.
-- **"In jail"**. Her account of being booked for vagrancy (suspected, not convicted) and fingerprinted for the only time in her life. She treats it, and the time a disturbed teenage boy hit her, as experiences with a purpose.
+- **"Near-death experience"** and **"Transition to a freer living"** are **the same recording**, and both are an excerpt of the **Cal State LA talk** (1979): her story of nearly freezing in a sudden out-of-season snowstorm in empty country, a vision of the "unembodied side of life", and a night under a bridge in a packing box. Undated and unplaced.
+- **"In jail"** is also an excerpt of the Cal State LA talk. Booked for vagrancy (suspected, not convicted), fingerprinted for the only time in her life, questioned by two men about God and violence, a day with the women prisoners, the case dismissed next morning, and a ride back to the highway where she had been picked up. It fits the **Tucson arrest of March 1953** (E0020: vagrancy, a night in jail, case dismissed next morning). Compare the 24 hours in jail after an FBI inquiry reported in Milwaukee in 1955 (082).
 - **"Self vs. good of the whole"**. Her graph of human potential: the self-centred life, the struggle, and the life governed by the good of the whole.
 
 ## Things the recordings agree on

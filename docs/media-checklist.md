@@ -19,7 +19,7 @@ Lengths are as the host reports them; "?" means not yet measured.
 | [x] | [ ] | Talk: Dallas | 1:02:38 | [SoundCloud](https://soundcloud.com/friends-of-peace-pilgrim/peace-pilgrim-dallas-complete) |
 | [x] | [ ] | Talk: Spiritual Growth | 1:05:36 | [SoundCloud](https://soundcloud.com/friends-of-peace-pilgrim/peace-pilgrim-spiritual-growth) |
 | [x] | [ ] | Talk: Campbell House | 1:24:07 | [SoundCloud](https://soundcloud.com/friends-of-peace-pilgrim/peace-pilgrim-campbell-house) |
-| [x] | [ ] | Speaks at Cal State Los Angeles · [raw transcript](../transcripts/raw/talk-cal-state-la.txt) | ? | [YouTube](https://www.youtube.com/watch?v=WkAgZSGTTZY) |
+| [x] | [ ] | Speaks at Cal State Los Angeles · [transcript](../transcripts/1979-cal-state-la-talk.md) | ? | [YouTube](https://www.youtube.com/watch?v=WkAgZSGTTZY) |
 | [x] | [ ] | Speaks at WSRE-TV (Pensacola) · [transcript](../transcripts/1978-wsre-tv-pensacola.md) | ? | [YouTube](https://youtu.be/IjMCrydef2w) |
 | [x] | [ ] | Interview with Peace Pilgrim · [transcript](../transcripts/1981-06-rockford-fusion-interview.md) | ? | [YouTube](https://www.youtube.com/watch?v=GgCME-N5WX0) |
 | [x] | [ ] | Speaking to a college class · [raw transcript](../transcripts/raw/college-class-1.txt) | ? | [YouTube](https://www.youtube.com/watch?v=6CAsjZqYPME) |
