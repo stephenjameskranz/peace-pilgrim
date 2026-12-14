@@ -290,8 +290,8 @@
   const PILGRIMAGES = [
     { label: '1st', title: 'First pilgrimage: Los Angeles to New York, 1953', start: '1953-01-01', end: '1954-03-31' },
     { label: '2nd', title: 'Second: 100 miles in every state, plus Mexico (1955) and the Canadian provinces (1956–57, ending at Windsor), 1955–57', start: '1955-01-01', end: '1957-10-31' },
-    { label: '3rd', title: 'Third: every city over 25,000 people, from California in late 1958 to 25,000 miles at Washington in October 1964 (the Florida walk of winter 1957–58 and the quiet year of 1958 fall between pilgrimages)', start: '1958-12-01', end: '1964-10-31' },
-    { label: '4th', title: 'Fourth, 1964–68', start: '1964-11-01', end: '1968-12-31' },
+    { label: '3rd', title: 'Third: every city over 25,000 people, from California in late 1958 to 25,000 miles at Washington in October 1964 (the 1,000-mile walks in Florida and New England in 1958 fall between pilgrimages)', start: '1958-12-01', end: '1964-10-31' },
+    { label: '4th', title: 'Fourth, 1966–68', start: '1966-01-01', end: '1968-12-31' },
     { label: '5th', title: 'Fifth, 1969–72', start: '1969-01-01', end: '1972-11-30' },
     { label: '6th', title: 'Sixth, 1972–78', start: '1972-12-01', end: '1978-02-28' },
     { label: '7th', title: 'Seventh, 1978 until her death on July 7, 1981', start: '1978-03-01', end: '1981-07-31' }
