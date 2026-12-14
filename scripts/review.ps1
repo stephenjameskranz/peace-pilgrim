@@ -21,7 +21,7 @@ $ev = Import-Csv "$root\peace-pilgrim-location-events.csv" | Where-Object { $_.l
       lat = [double]$_.lat; lon = [double]$_.lon; place = (@($_.city, $_.state_province) | ? { $_ }) -join ', '
       cert = $_.certainty; src = $_.source_ids; basis = $_.date_basis }
   }
-} | Sort-Object mid
+} | Sort-Object mid, id
 
 $flags = New-Object System.Collections.Generic.List[object]
 function Add-Flag($kind, $events, $detail, $km, $days) {

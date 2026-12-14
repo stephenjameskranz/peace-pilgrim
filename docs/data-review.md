@@ -83,7 +83,7 @@ The clippings themselves explain these, so they stay as they are:
 | Known with a window over a week | 11, all stays the article states ("here for ten days") |
 | Same place, overlapping dates | 2, both real (Tucson arrival and arrest; two Oklahoma City items) |
 | Sources not cited by any event | 26: posthumous articles, general magazine features, her later newsletters and undated photos. Expected. |
-| Speed and route review (`scripts\review.ps1`) | 18 too fast, 1 doubles back, 5 date clashes. Each is a known ride (Mexico, Tacoma–Missoula, Butte–Boise, Salt Lake–Reno, Vermont–Los Angeles 1958, Hawaii) or a speaking-stop hop. |
+| Speed and route review (`scripts\review.ps1`) | 20 too fast, 1 doubles back, 5 date clashes. Each is a known ride (Mexico, Tacoma–Missoula, Butte–Boise, Salt Lake–Reno, Vermont–Los Angeles 1958, Hawaii, the Waterloo–Charles City lift in Iowa 1961) or a speaking-stop hop. The review now breaks ties between same-day events by ID, so its flags no longer change from run to run. |
 
 **What the audit changed:**
 
@@ -91,7 +91,14 @@ The clippings themselves explain these, so they stay as they are:
 - **Fifteen source dates fixed** in the new `data/source_fixes.csv`, which the build applies. The index date or place was wrong, and the clipping itself shows the right one. The biggest: Windsor (115) is September 26, 1957, not January 26; the Winnipeg article (202) is 1957, not 1973; the Fort Worth entry (152) is the Tyler paper of December 3, 1960; the "Johnson, MS" clipping (096) is the Jackson Clarion-Ledger.
 - The definition of Probable (in the build, README and map legend) now reads: a planned stop or announced talk that no later source confirms, or a stop inferred from route order.
 
-**Counts:** Known 206 → 199, Known place / approx. date 173 → 203, Probable 96 → 72.
+**Added from the recordings** (transcribed overnight; sources 305–308):
+
+- **Amana → Des Moines, Iowa, September 1955** (E0477–E0478). In the 1955 Iowa film she says her 100 Iowa miles ran along Highway 6 from Amana to the capital, before her stay in Ames.
+- **Rockford, Illinois, early June 1981** (E0479). She recorded a TV interview for the Unitarian church; the host says she was killed a month later. She lists the route ahead: Wisconsin, Michigan, Indiana, Kentucky, Tennessee and Mississippi.
+- **Pensacola, Florida, January–February 1978** (E0480). In the WSRE-TV talk she is finishing her sixth route in Pensacola, so the Probable "finish in Florida" event (E0370) is now Known place.
+- **Cal State Los Angeles, 1979** (E0481). She says she has been walking 26 years.
+
+**Counts:** Known 206 → 199, Known place / approx. date 173 → 210, Probable 96 → 71 (480 events; 479 on the map).
 
 **Still open:** Alice, TX (item 2) and Yankton, SD (item 3) need the clippings re-read for a date. One event, the 1952 Appalachian Trail hike (E0002), has no map point. The Spokane-to-Helena walk (E0212) is plotted at Spokane, its starting point.
 
