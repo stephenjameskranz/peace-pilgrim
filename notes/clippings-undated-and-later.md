@@ -35,8 +35,8 @@ Close-reading notes in our own words; verbatim text in `transcripts/undated-and-
 - **Quote:** "My appointed work is to awaken the divine nature that is within."
 
 
-## 272â€“277 Â· Thu Jan 2, 1986 Â· Hemet / Los Angeles Â· *Los Angeles Times*, Part V (View), pp. 1 and 14
-[p. 1](https://www.peacepilgrim.org/s/PPclip_1986Jan2_LosAngelesCA_Rushes.pdf) Â· [p. 14](https://www.peacepilgrim.org/s/PPclip_1986Jan2_LosAngelesCA_Rushes2.pdf) Â· [p. 14 dup.](https://www.peacepilgrim.org/s/PPclip_1986Jan2_LosAngelesCA_Rushes3.pdf) Â· [end](https://www.peacepilgrim.org/s/PPclip_1986Jan2_LosAngelesCA_Rushes4.pdf) Â· [photos](https://www.peacepilgrim.org/s/PPclip_1986Jan2_LosAngelesCA_Rushes-photo.pdf) Â· [Hemet News photo](https://www.peacepilgrim.org/s/PPclip_1986Jan2_LosAngelesCA_Rushes-photo2.pdf) Â· *Peace Pilgrim's Journey, 'on Foot and in Faith' / PILGRIM: Woman's Journey a Legacy for Peace* Â· By Ann Japenga. **The six index entries are one article plus photos.** (277's photo is from the *Hemet News*: the Rushes holding her sleeveless tunic.) **The single most revealing biographical source in the archive.**
+## 272–277 · Thu Jan 2, 1986 · Hemet / Los Angeles · *Los Angeles Times*, Part V (View), pp. 1 and 14
+[p. 1](https://www.peacepilgrim.org/s/PPclip_1986Jan2_LosAngelesCA_Rushes.pdf) · [p. 14](https://www.peacepilgrim.org/s/PPclip_1986Jan2_LosAngelesCA_Rushes2.pdf) · [p. 14 dup.](https://www.peacepilgrim.org/s/PPclip_1986Jan2_LosAngelesCA_Rushes3.pdf) · [end](https://www.peacepilgrim.org/s/PPclip_1986Jan2_LosAngelesCA_Rushes4.pdf) · [photos](https://www.peacepilgrim.org/s/PPclip_1986Jan2_LosAngelesCA_Rushes-photo.pdf) · [Hemet News photo](https://www.peacepilgrim.org/s/PPclip_1986Jan2_LosAngelesCA_Rushes-photo2.pdf) · *Peace Pilgrim's Journey, 'on Foot and in Faith' / PILGRIM: Woman's Journey a Legacy for Peace* · By Ann Japenga. **The six index entries are one article plus photos.** (277's photo is from the *Hemet News*: the Rushes holding her sleeveless tunic.) **The single most revealing biographical source in the archive.**
 
 - **Her possessions, as remembered:** "**a blue work shirt, blue trousers, cheap tennis shoes and an often-patched cotton tunic**," plus a toothbrush, comb, correspondence and copies of her aphorisms.
 - **The Rushes (key):**
@@ -45,12 +45,12 @@ Close-reading notes in our own words; verbatim text in `transcripts/undated-and-
   - they moved to **the backwoods of British Columbia**;
   - **in 1957 Peace Pilgrim spoke to them and four other Quaker families on the shore of Kootenay Lake**. That's event E0177 (Kootenay Lake, 1957), confirmed. It also explains why they were on the 1953 *Peacemaker* mailing list (057, forwarded to Argenta, BC).
   - "**she probably spent more time with the Rushes than any other family**." "For all we knew, she came from outer space."
-- **The legacy:** the Center mailed **50,000 copies of *Steps to Inner Peace* in 1984â€“85**; **almost 30,000 copies** of the book. **Swarthmore College Peace Collection** holds clippings, **one of her tunics and a pair of her sneakers** (curator Jean Soderland).
+- **The legacy:** the Center mailed **50,000 copies of *Steps to Inner Peace* in 1984–85**; **almost 30,000 copies** of the book. **Swarthmore College Peace Collection** holds clippings, **one of her tunics and a pair of her sneakers** (curator Jean Soderland).
 - **Her biography from her sister (key, new):**
   - the sister: **Helene Young, 70**, the Cologne mail contact;
   - as a child she had "a bearing that made other children listen";
   - **captain of the debating team at Egg Harbor (N.J.) high school**;
-  - "**She fancied makeup and expensive clothes â€¦ making special trips to Atlantic City to have her shoes dyed to match her hat and gloves**";
+  - "**She fancied makeup and expensive clothes … making special trips to Atlantic City to have her shoes dyed to match her hat and gloves**";
   - **a popular partner at Grange hall dances**;
   - "**ate an ice cream sundae everyday for lunch, and she loved meat**";
   - "as a youth she **disapproved of some of her sister's friends, particularly those of other races and classes**";
@@ -67,8 +67,8 @@ Close-reading notes in our own words; verbatim text in `transcripts/undated-and-
 - **Death (key):** "**killed by an inebriated driver**." This is the only source to say so. "**The day before her death she appeared on radio station WKVI in Knox, Ind.**" (E0402.) She closed: "**I certainly am a happy person. Who could know God and not be joyous? I want to wish you all peace.**"
 - Age given as 73 (wrong).
 
-## 278 Â· Sun Jan 26, 1992 Â· Enid, OK Â· *Enid News and Eagle*, A-4, "Window on the Past"
-[Scan](https://www.peacepilgrim.org/s/PPclip_1992Jan26_EnidOH-WindowOnPast-nfj2.pdf) Â· By Bill Edson. The index says "Enid OH"; it's **Enid, Oklahoma** (already in `index-corrections.md`).
+## 278 · Sun Jan 26, 1992 · Enid, OK · *Enid News and Eagle*, A-4, "Window on the Past"
+[Scan](https://www.peacepilgrim.org/s/PPclip_1992Jan26_EnidOH-WindowOnPast-nfj2.pdf) · By Bill Edson. The index says "Enid OH"; it's **Enid, Oklahoma** (already in `index-corrections.md`).
 
 - **Five Enid visits:** **1955** (second pilgrimage), **1968** (fourth), **1971**, **1975** (see 211) and **1980**.
 - **The last visit, December 1980:** invited by **Dr. and Mrs. Irving Smith** (First United Methodist). A concert at **Phillips University**, a church women's meeting, and a sociology class.
@@ -77,17 +77,17 @@ Close-reading notes in our own words; verbatim text in `transcripts/undated-and-
 - **Possessions:** a comb, "**a stub of a pencil, a stamp or two**."
 - "a network of friends who could call around the country to find her or leave a message."
 - "**Other travelers on the road gave her advice on basic survival techniques.**"
-- In the 1960sâ€“70s "her presence was considered a threat by some," and viewed with suspicion by protesters.
+- In the 1960s–70s "her presence was considered a threat by some," and viewed with suspicion by protesters.
 
-## 279 Â· Apr 5, 1996 Â· Palm Springs, CA Â· *The Desert Woman*, p. 15 (a book review)
-[Scan](https://www.peacepilgrim.org/s/PPclip_1996Apr5_ParlSpringsCA-DesertWoman.pdf) Â· *Books That Inspire: Walking Your Talk* Â· By Janis M. Wolff.
+## 279 · Apr 5, 1996 · Palm Springs, CA · *The Desert Woman*, p. 15 (a book review)
+[Scan](https://www.peacepilgrim.org/s/PPclip_1996Apr5_ParlSpringsCA-DesertWoman.pdf) · *Books That Inspire: Walking Your Talk* · By Janis M. Wolff.
 
 - Reviews *Peace Pilgrim: Her Life and Work in Her Own Words* (first published 1982; Ocean Tree Books edition 1991).
 - **A summary from the book:** preparation began in **1938**; seven pilgrimages; later **Canada, Mexico, Alaska, Hawaii**; 25,000 by 1964. A "**compartmentalized tunic**" held a comb, folding toothbrush, ballpoint pen, map, copies of her message and mail. "Never longer than three days without food, except for a self-imposed 45-day fast." "**Stale bread at a migrant worker's home**" versus the Waldorf-Astoria.
 
 ---
 
-## Status after 1964: what the clippings say (1966â€“1981 summary)
+## Status after 1964: what the clippings say (1966–1981 summary)
 
 **Counting stopped** at 25,000 (Oct 1964). Later figures: "**30,000 miles (25,000 on foot)**" (217, 1975); "**50,000 miles on foot, I know because I use road maps**" (228, 1976).
 
@@ -95,11 +95,11 @@ Close-reading notes in our own words; verbatim text in `transcripts/undated-and-
 
 | Pilgrimage | Dates | Route | Sources |
 |---|---|---|---|
-| 4th | 1965â€“68 | Midwest | |
+| 4th | 1965–68 | Midwest | |
 | 5th | from Jan 1969, LA | | |
-| 6th | Dec 1972 â€“ Feb 1978 | began in southern California; 8 months in CA | 197, 204, 239, 241 |
+| 6th | Dec 1972 – Feb 1978 | began in southern California; 8 months in CA | 197, 204, 239, 241 |
 | Alaska and Hawaii | summer 1975 | trip paid for by a businessman | 216 |
-| 7th | Mar 1978 â€“ planned to 1983/84 | "loops" instead of zig-zags; died during it | 253, 257, 267 |
+| 7th | Mar 1978 – planned to 1983/84 | "loops" instead of zig-zags; died during it | 253, 257, 267 |
 
 **Priorities:** from about 1972, **speaking first, mail second, walking third** (197, 204, 219, 250, 253).
 
@@ -131,14 +131,14 @@ Close-reading notes in our own words; verbatim text in `transcripts/undated-and-
 - "Sturdy"; then "**tiny and very thin**" by 1981 (268).
 - White hair in a **ponytail she cut herself** (256).
 - **Swollen ankles** in 1976, the only reported strain (225).
-- **No doctor's checkup**; "no ache, pain, cold or headache" for 36â€“43 years.
+- **No doctor's checkup**; "no ache, pain, cold or headache" for 36–43 years.
 - No caffeine, smoking or alcohol (239).
 - Diet: fruit, vegetables, nuts and seeds, whole grains, **yogurt and buttermilk** (246).
 
 **Shelter and food:**
 - A bed **about three-quarters** of the time.
 - Otherwise roadsides, truck stops, **used-car lots** (231), bus stations, haystacks and cemeteries (272).
-- Seldom more than **3â€“4 meals** missed; at most **3 days** (198, 256).
+- Seldom more than **3–4 meals** missed; at most **3 days** (198, 256).
 
 **Organisation:**
 - Mail via Cologne, NJ 08213, handled by her **sister Helene (Mrs. Eugene) Young** (263, 269, 272). Earlier reports called her "a farm woman," "a lady," or "the postmistress."
@@ -161,9 +161,9 @@ Close-reading notes in our own words; verbatim text in `transcripts/undated-and-
 
 - **010** = the same clipping as 077 (JPG). **030** = the same *Peace News* article as 015. **069** "1950s" = *The Churchman*, late 1953.
 - **131 and 199** = the same *Capital Journal* article, **Jun 18, 1973**.
-- **202** "1973 Canada" = **Winnipeg Free Press, Jun 30 â€“ Jul 1957**.
-- **222/223**, **241/242**, **245â€“248**, **270/271** and **272â€“277** are each one article. **231/232** = Raleigh plus a different paper's continuation. **243** = the same photo as 232.
+- **202** "1973 Canada" = **Winnipeg Free Press, Jun 30 – Jul 1957**.
+- **222/223**, **241/242**, **245–248**, **270/271** and **272–277** are each one article. **231/232** = Raleigh plus a different paper's continuation. **243** = the same photo as 232.
 - **206** Detroit "1973": probably Aug 1976.
-- **193** Bluffton "SC" = OH. **224** Evansville "IA" = IN. **234** Montgomery "AL" = Montgomery County, MD. **259** Arlington = TX. **262â€“264** Knox "TN/TX" = IN. **278** Enid "OH" = OK. (All already listed.)
+- **193** Bluffton "SC" = OH. **224** Evansville "IA" = IN. **234** Montgomery "AL" = Montgomery County, MD. **259** Arlington = TX. **262–264** Knox "TN/TX" = IN. **278** Enid "OH" = OK. (All already listed.)
 - **191** (photos by Mark Henle): probably *Arizona Republic*, 1974 or 1979.
 

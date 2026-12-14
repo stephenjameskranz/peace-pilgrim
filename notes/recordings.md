@@ -1,0 +1,43 @@
+# Recordings of her voice: what each one is, and what it adds
+
+*Notes from the machine transcripts made in December 2026. The transcripts themselves are private (`transcripts/raw/`, not on GitHub). These notes are in our own words, with only short quotes. The listening checklist is `docs/media-checklist.md`.*
+
+Machine transcripts mishear names. Where a name matters (Rockford, Forest Lane), it was checked against the rest of the recording.
+
+## Dated and placed: these add to the map
+
+| Recording | Where and when | How we know | Map events |
+|---|---|---|---|
+| **Salt Lake City tape** (SoundCloud, 53 min) | Salt Lake City, UT, **May 1955** | The introduction says Salt Lake City, 1955. She has walked **5,700 miles**, which falls between 5,100 (January) and 6,200 (Missoula, early June). | E0482 (source 309) |
+| **1955 vintage footage, Iowa** (YouTube, 1:38) | Ames, IA, **late September 1955** | She speaks to camera: **6,900 miles**, the same as the Ames clipping. Her 100 Iowa miles ran from **Amana to Des Moines on Highway 6**, and Nebraska is next. | E0477 Amana, E0478 Des Moines, and E0102 Ames (source 305) |
+| **Campbell House tape** (SoundCloud, 84 min) | San Jacinto, CA, **late December 1959** | The introduction says it was a Spiritual Mobilization group in San Jacinto, 1959. She has counted **15,300 miles**, the figure she gave in Santa Monica in mid-December 1959. She has walked in "the 48 states", the ten provinces and Mexico. | E0483 (source 312) |
+| **WSRE-TV, Pensacola** (YouTube, 31 min) | Pensacola, FL, **January–February 1978** | Recorded at Pensacola Junior College's Career Laboratory. She started "25 years ago". She is ending her **sixth route** in Pensacola, then heading to California to start the seventh in early spring. FoPP labels the short Pensacola clips 1977. | E0480, and E0370 firmed (source 307) |
+| **Cal State Los Angeles talk** (YouTube, 24 min) | Los Angeles, CA, **1979** | She has been on pilgrimage "26 years", and her change of life was 41 years ago. | E0481 (source 308) |
+| **Spiritual Growth tape** (SoundCloud, 66 min) = **"Speaking to a college class"** (YouTube, 60 min) | Cal State Los Angeles, **1979** | The introduction names the class at California State University, Los Angeles. The YouTube video is the same recording. "Speaking to a college class #2" repeats much of the Cal State LA talk word for word. | E0481 (source 311) |
+| **Dallas tape** (SoundCloud, 63 min) | Forest Lane Unity Church, Dallas, TX, **early 1981** | The introduction says 1981. She has gone "28 years" without asking for anything, and speaks at the other Unity church that evening. | E0484, and the Texas and Louisiana winter tour E0395 (source 310) |
+| **Interview with Peace Pilgrim** (YouTube, 27 min) | Rockford, IL, **early June 1981** | A TV series of the Unitarian church in Rockford. The host says she was killed **a month later**. She has covered Texas, Louisiana and the rest of Illinois this year. Next: Wisconsin, Michigan, Indiana, Kentucky, Tennessee and Mississippi. She was in Rockford "about five years ago" (about 1976; not on the map). | E0479 (source 306) |
+| **Last interview** (SoundCloud audio, 10 min) and **final interview** (YouTube) | WKVI radio, Knox, IN, **July 6, 1981** | Ted Hayes, station manager. The tape's introduction says July 7, but she died on July 7, so the interview was the day before. The two are the same recording. | Already on the map (E0402) |
+
+## Not placed: undated or no new place
+
+- **PM Magazine piece** (6 min). A TV feature from her **seventh route (1978–81)**: she says so herself. The narrator says she was born "at least 65 years ago". Her first stop is a college philosophy class.
+- **1964 newsreel, South Carolina** (0:37). She is on her **29th pair** of shoes and says each pair lasts about 1,500 miles. There is no South Carolina event for 1964 on the map yet. The newsreel's year and state come from FoPP's title.
+- **1968 Ohio** and **1968 Kentucky news clips**. Her standard answers: why she walks, how she lives without money, the tunic. Nothing to date or place them more closely.
+- **1970 North Dakota clip**. Asked whether she was a forerunner of the hippies, she says the first hippies, "about four years ago", shared her rejection of violence.
+- **1973 Oregon clip**. Her call for a **peace department** in government, to research peaceful ways of resolving conflict.
+- **1977 Pensacola clips** (ageless, energy from serving others, our purpose is to learn and grow, we create through thought) and the other **1977 short clips**. Extracts from the Pensacola visit (see WSRE above). Her standard message.
+- **1981 clips** (her 15-year transition; choosing peace). Message only.
+- **"Near-death experience"** and **"Transition to a freer living"** are **the same recording**: her story of nearly freezing in a sudden snowstorm in empty country, and her view of death as a liberation.
+- **"In jail"**. Her account of being booked for vagrancy (suspected, not convicted) and fingerprinted for the only time in her life. She treats it, and the time a disturbed teenage boy hit her, as experiences with a purpose.
+- **"Self vs. good of the whole"**. Her graph of human potential: the self-centred life, the struggle, and the life governed by the good of the whole.
+
+## Things the recordings agree on
+
+- She started on **January 1, 1953**, in Los Angeles (Pasadena), and finished counting **25,000 miles at the end of 1964**. After that she wore the short tunic: PEACE PILGRIM on the front, 25,000 MILES ON FOOT FOR PEACE on the back.
+- Her life changed about **15 years before the pilgrimage** (about 1938). Each talk gives this as "N years ago", which is a useful way to date an undated talk: subtract N from the talk's year, or add N to 1938.
+- By the later talks she has covered the **50 states, the 10 Canadian provinces and parts of Mexico**. She went to **Alaska and Hawaii in 1975**, taken by a man who wanted his relatives there to hear her.
+- In 1981 her mailing list had **about 10,000 names**, and people were told when she was coming to their area.
+
+## Still to transcribe
+
+The documentaries (*The Spirit of Peace*, *An American Sage*) and the talks by others are queued. They are about her rather than by her, so they are less likely to add map points.

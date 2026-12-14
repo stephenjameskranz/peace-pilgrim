@@ -1,4 +1,4 @@
-# Clipping notes, 1952â€“1953
+# Clipping notes, 1952–1953
 
 These are close-reading notes in our own words, not transcripts. Each entry records everything usable from the clipping: facts, figures, people, places, what she said (paraphrased), how the paper framed her, and anything to cross-check. Status figures (miles, shoes, money, age and so on) also go into `data/status_obs.csv`, one row per figure.
 
@@ -6,8 +6,8 @@ Verbatim transcripts are kept in `transcripts/` (private, not in git, because th
 
 ---
 
-## 001 Â· Dec 1952 Â· Philadelphia, PA Â· radio interview excerpt (WPEN)
-[Scan](https://www.peacepilgrim.org/s/PPclip_1952Dec_WPEN-Radio-Phili-Excerpts.pdf) Â· Headline: *First woman to walk Appalachian Trail* Â· Unknown publication (reprint of a broadcast transcript). The page carries a "may be protected by copyright" stamp.
+## 001 · Dec 1952 · Philadelphia, PA · radio interview excerpt (WPEN)
+[Scan](https://www.peacepilgrim.org/s/PPclip_1952Dec_WPEN-Radio-Phili-Excerpts.pdf) · Headline: *First woman to walk Appalachian Trail* · Unknown publication (reprint of a broadcast transcript). The page carries a "may be protected by copyright" stamp.
 
 - **What it is:** an edited extract of a radio interview by Steve Allison on WPEN Philadelphia, given after her summer 1952 hike. Allison calls her Mildred.
 - **Claims about the 1952 hike:** walked the entire Appalachian Trail, given as 2,050 miles from Maine to Georgia; Allison introduces her as the first woman to do it.
@@ -18,8 +18,8 @@ Verbatim transcripts are kept in `transcripts/` (private, not in git, because th
 - **Her message:** she'll discuss world government, economic adjustment and disarmament, but will stress the simple essentials: overcome evil with good, falsehood with truth, hatred with love; the Golden Rule would do as well. These are laws of human conduct as binding as gravity.
 - **Cross-check:** the Appalachian Trail length (2,050) differs from the 2,500 miles of 1952 walking reported in January 1953 (003, 004), which includes "other routes."
 
-## 002 Â· Dec 6, 1952 Â· *The Peacemaker* (newsletter), p. 3
-[Scan](https://www.peacepilgrim.org/s/PPclip_1952Dec6_WPEN-PhiliRadioExcerpts2.pdf) Â· Headline: *Mildred Ryder of Intentional Low Income Group, as a "Peace Pilgrim," Makes Extensive Travels* Â· Hand-labelled "Peacemaker 12/6/52 #13". Passages are underlined by hand.
+## 002 · Dec 6, 1952 · *The Peacemaker* (newsletter), p. 3
+[Scan](https://www.peacepilgrim.org/s/PPclip_1952Dec6_WPEN-PhiliRadioExcerpts2.pdf) · Headline: *Mildred Ryder of Intentional Low Income Group, as a "Peace Pilgrim," Makes Extensive Travels* · Hand-labelled "Peacemaker 12/6/52 #13". Passages are underlined by hand.
 
 - **What it is:** *The Peacemaker* (a pacifist / tax-refuser newsletter) reprints the same WPEN interview as 001, with its own introduction.
 - **New facts in the introduction:**
@@ -30,8 +30,8 @@ Verbatim transcripts are kept in `transcripts/` (private, not in git, because th
 - **Network:** a closing note says the "family" of low-income pacifists is growing; her mailing list has reached **50**, and members exchange experiences. Her address is given as **2672 White Horse Pike, Cologne, N.J.**
 - **Same page, unrelated:** a note on charges against Dick Kern (arrested at a New York A-bomb drill) being reduced; a subscription coupon (Tad Tekla, Cleveland; $2.00 a year).
 
-## 003 Â· Jan 4, 1953 Â· Los Angeles, CA Â· *Los Angeles Times*
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953Jan4_LAtimes_first-article.pdf) Â· Headline: *Peace Pilgrim to Start Hike Across U.S. as Antiwar Bid* Â· Hand-dated 1-4-53. A handwritten note reads "1st article ever printed about Peace Pilgrim." Times photo: head and shoulders in the lettered tunic.
+## 003 · Jan 4, 1953 · Los Angeles, CA · *Los Angeles Times*
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953Jan4_LAtimes_first-article.pdf) · Headline: *Peace Pilgrim to Start Hike Across U.S. as Antiwar Bid* · Hand-dated 1-4-53. A handwritten note reads "1st article ever printed about Peace Pilgrim." Times photo: head and shoulders in the lettered tunic.
 
 - **Timing:** she *plans to leave Los Angeles tomorrow morning* (i.e. **Monday, Jan 5, 1953**). That conflicts with the usual story that she set out on January 1 from the Rose Parade. Worth checking against 004 and 005, both dated Jan 5.
 - **Name:** wants to be known as Peace Pilgrim until the mission is done; says her first name is really Mildred and keeps the rest secret.
@@ -41,8 +41,8 @@ Verbatim transcripts are kept in `transcripts/` (private, not in git, because th
 - **Money:** friends have donated money for her expenses. That contradicts her later practice of carrying no money (watch for when this changes).
 - **Quote (paraphrased):** the world situation is grave; unless we wake up and move away from chaos, everything we cherish will be destroyed in a coming holocaust. Same message as 001: overcome evil with good, and so on, or the Golden Rule.
 
-## 004 Â· Jan 5, 1953 Â· Los Angeles (UP wire; South Jersey paper)
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953Jan5_LosAngelesCA.pdf) Â· Headline: *So. Jersey Woman Starts 3000-Mile Trek for Peace* Â· Dateline Los Angeles, Jan 5. Photo: United Pressâ€“Courier-Post Telephoto (so probably the Camden *Courier-Post*). Full-length photo: tunic, dark trousers, a small bag in hand, on a street with telegraph poles.
+## 004 · Jan 5, 1953 · Los Angeles (UP wire; South Jersey paper)
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953Jan5_LosAngelesCA.pdf) · Headline: *So. Jersey Woman Starts 3000-Mile Trek for Peace* · Dateline Los Angeles, Jan 5. Photo: United Press–Courier-Post Telephoto (so probably the Camden *Courier-Post*). Full-length photo: tunic, dark trousers, a small bag in hand, on a street with telegraph poles.
 
 - **Timing:** she started **today, Jan 5** on the trek, which agrees with 003.
 - **Distance planned:** a **3,000-mile** trek, coast to coast.
@@ -53,25 +53,25 @@ Verbatim transcripts are kept in `transcripts/` (private, not in git, because th
 - **Carrying:** the photo shows a small handbag or satchel, not just pockets.
 - **Quote:** the same "world situation is grave" statement as 003.
 
-## 005 Â· Jan 5, 1953 Â· Los Angeles (UP Telephoto caption)
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953_Calif_unitedpress-photo.pdf) Â· Caption headline: *Walker* Â· Hand-dated Jan 5/53. Full-length photo similar to 004: tunic over dark trousers, carrying a small bag.
+## 005 · Jan 5, 1953 · Los Angeles (UP Telephoto caption)
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953_Calif_unitedpress-photo.pdf) · Caption headline: *Walker* · Hand-dated Jan 5/53. Full-length photo similar to 004: tunic over dark trousers, carrying a small bag.
 
 - **Timing:** she will leave Los Angeles **today** on a cross-country hike to the East Coast.
 - **Identity:** a "mystery woman" known only as Peace Pilgrim. She gives her first name, Mildred, refuses her last name, and says she'll reveal her full identity when the walk ends. From Cologne, N.J.
 - **Note:** same photo session as 004. 004 printed the surname on the same day, so anonymity didn't last even a day in the Jersey press.
 
-## 006 Â· Tue Jan 6, 1953 Â· San Diego, CA Â· *Evening Tribune* (San Diego), sec. B p. 1
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953Jan6_SanDiegoCA.pdf) Â· Headline: *Woman Bound for S.D. on U.S. 'Peace Walk'* (kicker: Coast-to-Coast Tour)
+## 006 · Tue Jan 6, 1953 · San Diego, CA · *Evening Tribune* (San Diego), sec. B p. 1
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953Jan6_SanDiegoCA.pdf) · Headline: *Woman Bound for S.D. on U.S. 'Peace Walk'* (kicker: Coast-to-Coast Tour)
 
 - **Framing:** opens by calling her "a New Jersey divorcee." It's the only 1953 clipping so far to mention her marital status.
-- **Identity:** Mrs. Mildred Ryder, **39** (a third age, after "30â€“40" in 003 and 44 in 004).
+- **Identity:** Mrs. Mildred Ryder, **39** (a third age, after "30–40" in 003 and 44 in 004).
 - **Status:** en route from Los Angeles to San Diego down Highway 101, as she "toed off for the long grind." The story was written at the start, before she reached San Diego.
 - **Planned route:** after San Diego, east on Highway 80 to Yuma and Tucson, AZ, and Lordsburg, NM; then St. Louis, Chicago, Detroit, New York, Philadelphia, Baltimore and Washington.
 - **Clothing:** blue slacks, a blue tunic, rubber-soled canvas shoes. Slogans on the tunic front and back.
 - **Her words (paraphrased):** she'll talk to people in cities and the country to stir them from their lethargy.
 
-## 007 Â· Mon Jan 12, 1953 Â· Fullerton, CA Â· *Daily News Tribune* (Fullerton), p. 1
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953Jan12_FullertonCA-w-photo.pdf) Â· Headline: *Woman Denies Identity in Journey for Peace* Â· By Bill Kelly Â· Photo by Bill Kelly, walking past Purdy's Van & Storage. Continued in 008.
+## 007 · Mon Jan 12, 1953 · Fullerton, CA · *Daily News Tribune* (Fullerton), p. 1
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953Jan12_FullertonCA-w-photo.pdf) · Headline: *Woman Denies Identity in Journey for Peace* · By Bill Kelly · Photo by Bill Kelly, walking past Purdy's Van & Storage. Continued in 008.
 
 - **Visit:** came into the News Tribune office on **Saturday (Jan 10)**, walking across the country.
 - **Description:** "slightly built, grey haired," with an indomitable spirit.
@@ -82,8 +82,8 @@ Verbatim transcripts are kept in `transcripts/` (private, not in git, because th
 - **Caption:** she left Los Angeles on **January 1**. She'll present peace petitions to the UN and to President-elect Eisenhower.
 - **Reporter's tone:** admiring; it wonders about sincerity "in an age when speed and dynamism are virtues and sincerity is suspect."
 
-## 008 Â· Jan 12, 1953 Â· Fullerton, CA Â· *Daily News Tribune*, continuation (p. 3)
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953Jan12_FullertonCA-2.pdf) Â· Continuation of 007, pasted up in three pieces with hand annotations (asterisks, underlining).
+## 008 · Jan 12, 1953 · Fullerton, CA · *Daily News Tribune*, continuation (p. 3)
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953Jan12_FullertonCA-2.pdf) · Continuation of 007, pasted up in three pieces with hand annotations (asterisks, underlining).
 
 - **Itinerary, the clearest early timeline:**
   - began **January 1 at the Rose Parade site**;
@@ -92,7 +92,7 @@ Verbatim transcripts are kept in `transcripts/` (private, not in git, because th
   - reached **Fullerton the next day (Jan 9)**;
   - Saturday morning (Jan 10) talked to the paper, then went back to Spadra Road toward San Diego.
   
-  This explains why 003â€“005 report her "leaving" on Jan 5.
+  This explains why 003–005 report her "leaving" on Jan 5.
 - **Background:** has lived in **voluntary poverty for the past 15 years** (so since about 1938), including periods of employment with religious organizations in eastern cities.
 - **Vow (paraphrased):** she will remain a wanderer, walking until given shelter and fasting until given food, using money given to her only to spread the message.
 - **Possessions:** "fortified with none of the material things"; she carries only three messages besides her peace message.
@@ -103,8 +103,8 @@ Verbatim transcripts are kept in `transcripts/` (private, not in git, because th
 - **Sayings (paraphrased):** formulas for resolving conflicts (aim to resolve, not to win) and for avoiding them (worry about not offending, not about being offended); "hate the evil and love the evildoer."
 - **Her full printed message** appears, the same text as in later clippings (see 015).
 
-## 009 Â· Thu Jan [22?], 1953 Â· El Cajon, CA Â· *El Cajon Valley News*
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953Jan_ElCajonCA.pdf) Â· Headline: *Coast-To-Coast 'Peace Pilgrim' Visits Valley in Leg Trip* Â· Masthead reads "Thursday, Ja[n]â€¦" with the date cut off. Photo, captioned 'Peace Pilgrim'.
+## 009 · Thu Jan [22?], 1953 · El Cajon, CA · *El Cajon Valley News*
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953Jan_ElCajonCA.pdf) · Headline: *Coast-To-Coast 'Peace Pilgrim' Visits Valley in Leg Trip* · Masthead reads "Thursday, Ja[n]…" with the date cut off. Photo, captioned 'Peace Pilgrim'.
 
 - **Dates:** strode into El Cajon **late Tuesday afternoon**, stayed overnight, and went on east on Highway 80 Wednesday morning. She was in San Diego on Fri Jan 16 (011), so this was probably **Tue Jan 20 to Wed Jan 21**, published **Thu Jan 22**.
 - **Position at writing:** probably in the mountains near Alpine.
@@ -116,16 +116,16 @@ Verbatim transcripts are kept in `transcripts/` (private, not in git, because th
 - **Possessions:** **no money, no food**, only the clothes on her back, a few typewritten copies of her message, and three petitions. Walks until given shelter, eats only when food is offered. This is the first clear statement that she carries no money, which contradicts 003 ("friends donated money").
 - **Affiliation:** belongs to no church and no organization. Her message is that peace comes through applying basic divine law.
 
-## 011 Â· Fri Jan 16, 1953 Â· San Diego, CA Â· *Evening Tribune*, p. A-15
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953Jan16_SanDiegoCA-photo.pdf) Â· Photo with caption: *Pilgrim's Progress* Â· Handwritten in her hand: "This is a good picture of my sign." The photo shows her reflected in a mirror, so both the front ("Peace Pilgrim") and the back ("Walking Coast to Coast for Peace") of the tunic are visible.
+## 011 · Fri Jan 16, 1953 · San Diego, CA · *Evening Tribune*, p. A-15
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953Jan16_SanDiegoCA-photo.pdf) · Photo with caption: *Pilgrim's Progress* · Handwritten in her hand: "This is a good picture of my sign." The photo shows her reflected in a mirror, so both the front ("Peace Pilgrim") and the back ("Walking Coast to Coast for Peace") of the tunic are visible.
 
 - **Arrival:** reached San Diego **today, Jan 16**, on foot.
 - **Start:** says she began on **New Year's Day in Pasadena** (the Rose Parade).
 - **Name:** admits she has another name but says it isn't important.
 - **Plans:** east on Highway 80; eventually to present "thousands of petitions" to UN diplomats in New York.
 
-## 012 Â· Jan 1953 Â· Whittier, CA Â· *Whittier News*
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953_WhittierCA.pdf) Â· Headline: *Peace Pilgrim: Emissary of Peace Stays in Whittier Over Night* Â· Whittier News photo on the steps of Lou Henry Hoover Hall, Whittier College. Parts of the scan are dark and illegible.
+## 012 · Jan 1953 · Whittier, CA · *Whittier News*
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953_WhittierCA.pdf) · Headline: *Peace Pilgrim: Emissary of Peace Stays in Whittier Over Night* · Whittier News photo on the steps of Lou Henry Hoover Hall, Whittier College. Parts of the scan are dark and illegible.
 
 - **Dates:** set out **Thursday noon (Jan 8), in the rain**, from Los Angeles. Arrived in Whittier Thursday evening, the end of her first day. Published probably Fri Jan 9.
 - **First week:** first public appearance in the **Rose Parade**, in blue slacks and a jacket lettered "Peace Pilgrim, Walking Coast to Coast." Then a week in Los Angeles and Hollywood with newspapers, radio and TV: **two live television shows** plus newsreel, TV and radio recordings.
@@ -133,7 +133,7 @@ Verbatim transcripts are kept in `transcripts/` (private, not in git, because th
 - **Possessions:** nothing except leaflets with her message and **a light sweater**.
 - **Home:** says she has no home; Cologne, N.J. is only her forwarding address. Quotes her wanderer vow (see 008).
 - **Whittier hosts:** spent the evening at a peace lecture in Downey; stayed overnight with **Mr. and Mrs. Runcorn** (address partly legible), active in First Friends Church peace work and her contact in Whittier. Friday morning she talked with local ministers, including one from First Friends Church (Robert E. Cope, the minister, was out of town).
-- **Plans:** south on US 101 to San Diego. She means to **shake hands across the USâ€“Mexican border with the mayor of Tijuana** as a demonstration of a peaceful boundary, then head east toward Lake Success (the UN). Travel is very slow because of the hundreds of people.
+- **Plans:** south on US 101 to San Diego. She means to **shake hands across the US–Mexican border with the mayor of Tijuana** as a demonstration of a peaceful boundary, then head east toward Lake Success (the UN). Travel is very slow because of the hundreds of people.
 - **The petitions:**
   1. Korea: stop the slaughter. The reader is asked to use the text as a petition and mail it to the UN or whoever can end the war.
   2. UN petition for World Disarmament and Reconstruction.
@@ -141,25 +141,25 @@ Verbatim transcripts are kept in `transcripts/` (private, not in git, because th
 - **Affiliations:** not a member of any organization, but has worked with the **American Friends Service Committee, Fellowship of Reconciliation, and Women's International League for Peace and Freedom**. Her mission is self-appointed.
 - **Sayings:** the conflict formulas (as in 008); her printed message in full.
 
-## 013 Â· Jan 1953 Â· Whittier, CA Â· *Whittier News* (photo and continuation)
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953_WhittierCA-photo.pdf) Â· Full-length photo walking out of a building (Hoover Hall?), with the end of the article from 012.
+## 013 · Jan 1953 · Whittier, CA · *Whittier News* (photo and continuation)
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953_WhittierCA-photo.pdf) · Full-length photo walking out of a building (Hoover Hall?), with the end of the article from 012.
 
 - **Petition texts (summarised):**
   - The UN petition asks to free people from the burden of armaments, hatred and fear, so the hungry can be fed and broken cities mended.
   - The third petition, for the President, asks for a **Peace Department with a Secretary of Peace** who accepts her principles, to which all conflicts at home and abroad would be referred. Signers are asked to mail it to Peace Pilgrim, Cologne, N.J., and she'll present it to the President.
 
-## 014 Â· Jan 31, 1953 Â· *The Peacemaker*, vol. IV no. 16, p. 1
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953Jan31_PeacemakerNewsltr.pdf) Â· Headline: *'Peace Pilgrim' Starts Eastward on Coast to Coast Journey* Â· Signed L. D.
+## 014 · Jan 31, 1953 · *The Peacemaker*, vol. IV no. 16, p. 1
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953Jan31_PeacemakerNewsltr.pdf) · Headline: *'Peace Pilgrim' Starts Eastward on Coast to Coast Journey* · Signed L. D.
 
 - **Description:** "a very earnest young lady" making a three-fold plea, carrying her message to every city and village she passes. The paper uses only "Peace Pilgrim" at her request, so the focus stays on the message and not on her.
 - **Start:** left Los Angeles on New Year's Day and moved south toward San Diego.
-- **Route:** no definite schedule or route, but plans to cross the Southwest during the colder months, so expected in **Arizona and New Mexico over the next couple of months** (Februaryâ€“March 1953).
+- **Route:** no definite schedule or route, but plans to cross the Southwest during the colder months, so expected in **Arizona and New Mexico over the next couple of months** (February–March 1953).
 - **Petitions:** Korea (signers send it to whoever can end the war), plus disarmament (UN) and a Peace Department (President), which she'll deliver in person in Washington and New York.
 - **Appeal to readers:** send news of her whereabouts and reception, and arrange for people to hear her as she passes. Those who've met her "value highly the experience."
 - **Same issue:** Ray Arvio jailed for draft refusal; a picket against Trujillo; Danish WRI member Jens Vestergaard. This shows the radical-pacifist circle she was connected to.
 
-## 015 Â· early 1953 Â· *Peace News* (London)
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953_California.pdf) Â· Headline: *'Peace Pilgrim' is walking 3,000 miles across USA* (kicker: One-woman campaign hits headlines in California; sub: 'Stop the War in Korea'). The paper isn't named on the page, but the British spelling ("centre") and "writes to Peace News" point to the British pacifist weekly. It's written mostly from her letter.
+## 015 · early 1953 · *Peace News* (London)
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953_California.pdf) · Headline: *'Peace Pilgrim' is walking 3,000 miles across USA* (kicker: One-woman campaign hits headlines in California; sub: 'Stop the War in Korea'). The paper isn't named on the page, but the British spelling ("centre") and "writes to Peace News" point to the British pacifist weekly. It's written mostly from her letter.
 
 - **Distance:** 3,000 miles. "A young American woman."
 - **From her letter (paraphrased):**
@@ -173,10 +173,10 @@ Verbatim transcripts are kept in `transcripts/` (private, not in git, because th
 - **Affiliation:** described as a voluntary worker for the American section of **WILPF**.
 - **Her printed message** appears in full.
 
-## 016 Â· Tue [Jan 27?], 1953 Â· El Centro, CA Â· (paper unnamed)
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953-ElCentroCA.pdf) Â· Headline: *'Peace Pilgrim' Visits El Centro* Â· First reading (it was marked unread in the first pass).
+## 016 · Tue [Jan 27?], 1953 · El Centro, CA · (paper unnamed)
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953-ElCentroCA.pdf) · Headline: *'Peace Pilgrim' Visits El Centro* · First reading (it was marked unread in the first pass).
 
-- **Visit:** in El Centro **Tuesday**. After El Cajon (Jan 20â€“21) and about 90 miles of mountains and desert, this is probably **Tue Jan 27, 1953**. Unconfirmed.
+- **Visit:** in El Centro **Tuesday**. After El Cajon (Jan 20–21) and about 90 miles of mountains and desert, this is probably **Tue Jan 27, 1953**. Unconfirmed.
 - **Aim:** as many signatures as possible on the three petitions, which she'll present to US and UN officials on the East Coast. Expects **one year** of continuous walking.
 - **Petitions:** a Peace Department, an end to the Korean fighting, world disarmament. She leaves copies with people along the way, who send them to Peace Pilgrim, Cologne, N.J., where she'll gather them. The full petition texts are printed.
 - **Start:** left Los Angeles **Jan. 1**.
@@ -186,30 +186,30 @@ Verbatim transcripts are kept in `transcripts/` (private, not in git, because th
 - **Reception (paraphrased):** treated with wonderful courtesy; no one has ever accused her of being a Communist.
 - **Sayings:** the conflict formulas; the wanderer vow. Her ideas are practical though they're simple religious concepts.
 
-## 017 Â· Tue [Jan 27?], 1953 Â· El Centro, CA Â· *Post and Press* (El Centro)
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953-ElCentroCA-Photo.pdf) Â· Photo caption: *Peace Pilgrim Visits El Centro* Â· Post and Press Photo. This scan wasn't on this computer and was downloaded for this reading.
+## 017 · Tue [Jan 27?], 1953 · El Centro, CA · *Post and Press* (El Centro)
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953-ElCentroCA-Photo.pdf) · Photo caption: *Peace Pilgrim Visits El Centro* · Post and Press Photo. This scan wasn't on this computer and was downloaded for this reading.
 
 - **Photo:** **Father Bartolome Alorda, rector of St. Paul's Episcopal Church**, examines one of her petitions with her. She is in the lettered tunic.
 - **Caption:** a woman walking from Los Angeles to New York in her campaign for peace.
 - **Date:** same visit as 016 (a Tuesday in late January 1953).
 
-## 018 Â· Sat [Mayâ€“June], 1953 Â· Guthrie, OK Â· Guthrie paper (photo 1)
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953-GuthrieOK-photo.pdf) Â· Photo with caption; handwritten "SAVE." Head-and-shoulders photo, smiling broadly, hair pulled back.
+## 018 · Sat [May–June], 1953 · Guthrie, OK · Guthrie paper (photo 1)
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953-GuthrieOK-photo.pdf) · Photo with caption; handwritten "SAVE." Head-and-shoulders photo, smiling broadly, hair pulled back.
 
 - **Visit:** walked through Guthrie **Saturday** on a coast-to-coast "walkathon," "because I think the world needs peace."
 - **Plan:** headed for Washington, DC, for an interview with President Eisenhower.
 - **Shoes:** said she had walked all the way from California and had **worn out two pairs of shoes**.
 - **Framing:** "fully accustomed to publicity by now"; would identify herself only as a peace pilgrim.
 
-## 019 Â· Sat [Mayâ€“June], 1953 Â· Guthrie, OK Â· *Register-News* (Guthrie), photo 2
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953-GuthrieOK-photo2.pdf) Â· Photo by the Register-News photographer: full-length beside an **Oklahoma US 77** highway sign. She wears a **short-sleeved** tunic, so it's summer weather.
+## 019 · Sat [May–June], 1953 · Guthrie, OK · *Register-News* (Guthrie), photo 2
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953-GuthrieOK-photo2.pdf) · Photo by the Register-News photographer: full-length beside an **Oklahoma US 77** highway sign. She wears a **short-sleeved** tunic, so it's summer weather.
 
 - **Visit:** photographed approaching Guthrie on Highway 77 **from Oklahoma City, Saturday morning**.
 - **Aim:** walking across the US to deliver a peace petition to President Eisenhower and the UN.
 - **Pace:** began from Los Angeles January 1, 1953; says she can average **about 25 miles a day**.
 
-## 020 Â· Sat [Mayâ€“June], 1953 Â· Guthrie, OK Â· Guthrie paper (story)
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953-GuthrieOK.pdf) Â· Headline: *Woman Walks Through Here on Unusual Peace Pilgrimage* Â· Continued on page 6, which isn't in the scan. This scan wasn't on this computer and was downloaded for this reading.
+## 020 · Sat [May–June], 1953 · Guthrie, OK · Guthrie paper (story)
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953-GuthrieOK.pdf) · Headline: *Woman Walks Through Here on Unusual Peace Pilgrimage* · Continued on page 6, which isn't in the scan. This scan wasn't on this computer and was downloaded for this reading.
 
 - **Visit:** passed through Guthrie **Saturday morning**. A companion walked with her from Oklahoma City (the name is cut off at the page break).
 - **Age as judged by the reporter:** "appeared to be about 45." She looks like "a young grandmother."
@@ -223,8 +223,8 @@ Verbatim transcripts are kept in `transcripts/` (private, not in git, because th
 - **Mileage:** had walked **more than 1,900 miles** on reaching Guthrie.
 - **Goal:** intends to walk **5,000 miles before the year is over**, stopping to talk on the way. This is the first time 5,000 appears; before this the goal was 3,000 or 4,000.
 
-## 021 Â· [May] 1953 Â· Oklahoma City, OK Â· Oklahoma City paper (*Daily Oklahoman*?)
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953-OklahomaCity-OK.pdf) Â· Headline: *Pilgrim Hikes to City for Peace* Â· By Jim Jackson. The photo (shared with 281) is captioned *5,000-Mile Stroll Hard on Shoes*, a Times staff photo by Dick Peters.
+## 021 · [May] 1953 · Oklahoma City, OK · Oklahoma City paper (*Daily Oklahoman*?)
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953-OklahomaCity-OK.pdf) · Headline: *Pilgrim Hikes to City for Peace* · By Jim Jackson. The photo (shared with 281) is captioned *5,000-Mile Stroll Hard on Shoes*, a Times staff photo by Dick Peters.
 
 - **Arrival:** arrived in Oklahoma City **Thursday**, stopping temporarily before continuing her **5,000-mile** hike.
 - **Description:** "a graying but energetic woman from Cologne, N.J."
@@ -241,8 +241,8 @@ Verbatim transcripts are kept in `transcripts/` (private, not in git, because th
 - **Rides:** people stop to offer lifts, and she refuses by pointing to the "Walking" sign on her back.
 - **Message:** printed in full.
 
-## 022 Â· [May] 1953 Â· Oklahoma City, OK Â· Oklahoma City paper
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953_OklahomaCityOK.pdf) Â· Headline: *She's on a Peace Pilgrimage* (continued as *She's on a Peaceâ€”*) Â· Photo in the lettered tunic. A different article from 021.
+## 022 · [May] 1953 · Oklahoma City, OK · Oklahoma City paper
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953_OklahomaCityOK.pdf) · Headline: *She's on a Peace Pilgrimage* (continued as *She's on a Peace—*) · Photo in the lettered tunic. A different article from 021.
 
 - **Oklahoma City (paraphrased):** "seems to be the greatest spiritual centre I have found." Prospects for peace are better than for a long time, and she sees signs of a spiritual renaissance.
 - **Arrival:** walked into the city **last week** on her 5,000-mile hike; has covered **1,900 miles**, walking all the way. Taking **a year** to cross.
@@ -252,22 +252,22 @@ Verbatim transcripts are kept in `transcripts/` (private, not in git, because th
 - **Pilgrimage as penance:** a prayer and penance for world peace. "An effort to do all one little individual can do."
 - **Message:** printed in full.
 
-## 281 Â· [May] 1953 Â· Oklahoma City, OK Â· *Oklahoma City Times* (photo), a Friday
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953_OklahomaCityOK-Photo.pdf) Â· Photo caption: *5,000-Mile Stroll Hard on Shoes* Â· Times Staff Photo by Dick Peters. The masthead reads "FRIDAY." This is the hidden link on the archive page (see `index-corrections.md`).
+## 281 · [May] 1953 · Oklahoma City, OK · *Oklahoma City Times* (photo), a Friday
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953_OklahomaCityOK-Photo.pdf) · Photo caption: *5,000-Mile Stroll Hard on Shoes* · Times Staff Photo by Dick Peters. The masthead reads "FRIDAY." This is the hidden link on the archive page (see `index-corrections.md`).
 
 - **Photo:** sitting on a rug, lacing a canvas sneaker, in the lettered tunic.
 - **Shoes:** her canvas shoes are **the third pair since the trip began**, "ventilated for comfortable walking" (i.e. worn through).
 - **Distance:** a 5,000-mile walk across the United States.
 - **Date:** a Friday; the day after she arrived (Thursday) per 021.
 
-## 026 Â· [July] 1953 Â· St. Louis, MO (same article as 035)
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953_ag.pdf) Â· Headline: *Peace Pilgrim Here on Cross-Country Walk Against War*
+## 026 · [July] 1953 · St. Louis, MO (same article as 035)
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953_ag.pdf) · Headline: *Peace Pilgrim Here on Cross-Country Walk Against War*
 
 - **Finding:** this is the **same article** as 035 (St. Louis), word for word, in a different cut-out. The index label "Ag" has nothing to do with the content. It may be a filing code or short for "August."
 - See 035 for the notes. This scan also shows the article's last line, about working with the Quaker society in Philadelphia.
 
-## 027 Â· Apr 13, 1953 Â· *The Peacemaker*, vol. IV no. 21, p. 1
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953Ap13_Peacemaker21.pdf) Â· Headline: *"Peace Pilgrim" Continues Trek Across U.S.*
+## 027 · Apr 13, 1953 · *The Peacemaker*, vol. IV no. 21, p. 1
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953Ap13_Peacemaker21.pdf) · Headline: *"Peace Pilgrim" Continues Trek Across U.S.*
 
 - **Distance:** she has estimated about **5,000 miles** for the whole journey. As of April 13 she was reported to be in Texas.
 - **Hardships:** walked every step through desert sun and mountain storm; turned down many offers of rides.
@@ -280,14 +280,14 @@ Verbatim transcripts are kept in `transcripts/` (private, not in git, because th
   - stayed in the "open door" homes of two teachers, a preacher and a Quaker nurse.
 - **Arrest in Tucson:** leaving town, on her way to the post office to mail letters, she was picked up by a **plain-clothes policeman**, booked for **vagrancy**, fingerprinted, photographed and **jailed overnight**. Next morning she pleaded not guilty and the case was dismissed. Her effects included **a letter from the Governor of Arizona offering her safe passage**. The officer remarked on her cheerfulness. She said, in effect, that they could imprison her body but not her spirit.
 - **Letters:** the paper has received letters from her from **Benson, AZ and Deming, NM**. Hosts call themselves fortunate.
-- **Poem:** "â€¦That Some Still Walkâ€¦", to M. Ryder, by Theda L. Pobst, Leavenworth, Washington.
+- **Poem:** "…That Some Still Walk…", to M. Ryder, by Theda L. Pobst, Leavenworth, Washington.
 - **Same issue:** tax refusal (Ernest Bromley), a nonviolence workshop in Cincinnati, South African resistance.
 
-## 028 Â· Lee's Summit, MO: **not 1953**
+## 028 · Lee's Summit, MO: **not 1953**
 The content dates this clipping to 1964 or later (see the source notes and `index-corrections.md`). It will be read with the 1964 clippings.
 
-## 032 Â· Sun [Mar 22?], 1953 Â· El Paso, TX Â· *El Paso Times*
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953-ElPasoTX.pdf) Â· Headline: *Woman Makes Cross-Country Hike to Arouse World Peace Interest* Â· By Don Pinkston
+## 032 · Sun [Mar 22?], 1953 · El Paso, TX · *El Paso Times*
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953-ElPasoTX.pdf) · Headline: *Woman Makes Cross-Country Hike to Arouse World Peace Interest* · By Don Pinkston
 
 - **Arrival:** reached El Paso **Sunday**, **1,000 miles and two pairs of shoes** from Los Angeles.
   - Dating: 033 gives 40 walking days at 25 miles a day. Abilene on Apr 16 was day 58 (034), and El Paso to Abilene is about 450 miles (18 days). With her 4 days in El Paso, the Sunday works out to about **Mar 22, 1953**.
@@ -304,8 +304,8 @@ The content dates this clipping to 1964 or later (see the source notes and `inde
 - **El Paso stay:** will spend **four days**, staying nights with **four friends**, then on to Dallas, north to Kansas City and St. Louis.
 - **Companion:** a male friend walked with her **from Deming, NM**. She met him in Deming; he belongs to the **Batona Hiking Club of Philadelphia**, which she used to belong to. By El Paso his feet hurt, and she doesn't expect him to go on ("not walking on faith").
 
-## 033 Â· [Mar 22?], 1953 Â· El Paso, TX Â· *El Paso Herald-Post*
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953-ElPasoTX-Herald.pdf) Â· Headline: *Pilgrim Hikes in Search for World Peace* Â· Hand-stamped El Paso Herald-Post.
+## 033 · [Mar 22?], 1953 · El Paso, TX · *El Paso Herald-Post*
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953-ElPasoTX-Herald.pdf) · Headline: *Pilgrim Hikes in Search for World Peace* · Hand-stamped El Paso Herald-Post.
 
 - **Arrival:** "a middle-aged woman" **shuffled into El Paso**, ending a **1,000-mile lap**.
 - **Plans:** left Los Angeles Jan 1; expects to reach **New York City in December**, via Dallas, Kansas City, St. Louis, Chicago and Detroit.
@@ -314,8 +314,8 @@ The content dates this clipping to 1964 or later (see the source notes and `inde
 - **Shelter:** walks until she finds shelter. Once someone paid for an **expensive hotel suite**; the next night she slept on the **concrete floor of an all-night gas station**. Sometimes she borrows a blanket from campers and sleeps in the desert.
 - **Money and food:** solicits no money; contributions go for food. Her diet has been irregular, but she's eaten something every day.
 
-## 034 Â· Thu Apr 16, 1953 Â· Abilene, TX Â· *Abilene Reporter-News* (Fri Apr 17)
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953Apr17_AbileneTX.pdf) Â· Headline: *Peace Pilgrim, Walking from Coast to Coast, Arrives Here*
+## 034 · Thu Apr 16, 1953 · Abilene, TX · *Abilene Reporter-News* (Fri Apr 17)
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953Apr17_AbileneTX.pdf) · Headline: *Peace Pilgrim, Walking from Coast to Coast, Arrives Here*
 
 - **Arrival:** walked into Abilene **late Thursday afternoon (Apr 16)**. "A dark-clad woman" who refuses her name and says she has no home.
 - **Walking all night:** only **twice** has she had to keep walking all night. She's skipped several meals but eaten every day.
@@ -327,8 +327,8 @@ The content dates this clipping to 1964 or later (see the source notes and `inde
 - **Pace:** has averaged **25 miles a day in the 58 days** she has actually spent walking (so about **1,450 miles**).
 - **Rides and money:** accepts no rides. Uses any money she's given to have more peace messages printed.
 
-## 035 Â· [July] 1953 Â· St. Louis, MO Â· St. Louis paper (*Globe-Democrat*?)
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953-St-Louis.pdf) Â· Headline: *Peace Pilgrim Here on Cross-Country Walk Against War* Â· The same text appears as 026.
+## 035 · [July] 1953 · St. Louis, MO · St. Louis paper (*Globe-Democrat*?)
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953-St-Louis.pdf) · Headline: *Peace Pilgrim Here on Cross-Country Walk Against War* · The same text appears as 026.
 
 - **Visit:** explained her ideas "here yesterday."
 - **Start:** left Los Angeles in January **after viewing the Tournament of Roses Parade**; has followed a meandering course.
@@ -337,14 +337,14 @@ The content dates this clipping to 1964 or later (see the source notes and `inde
 - **Goal:** the rest of the **5,000-mile** hike goes via Chicago, Washington (a Department of Peace with a Secretary of Peace) and New York (the UN).
 - **Background:** became interested in helping others while working with the **Quaker society for several years in Philadelphia**.
 
-## 036 Â· [July] 1953 Â· St. Louis, MO Â· *St. Louis Globe-Democrat* (photo)
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953-StLouisMO-photo.pdf) Â· Globe-Democrat photo; hand-labelled "St. Louis." She is looking back over her shoulder to show the lettering on her back.
+## 036 · [July] 1953 · St. Louis, MO · *St. Louis Globe-Democrat* (photo)
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953-StLouisMO-photo.pdf) · Globe-Democrat photo; hand-labelled "St. Louis." She is looking back over her shoulder to show the lettering on her back.
 
 - **Clothing:** the **blue tunic** lettered "Walking Coast to Coast for Peace" is her **only garb**.
 - **Goal:** a **5,000-mile** trek she hopes to finish **late this year** with petitions to Eisenhower and the UN.
 
-## 037 Â· Tue Jun 16, 1953 Â· Wichita, KS Â· *Wichita Eagle* (evening), p. 15
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953Jun16_WichitaKS-w-photo.pdf) Â· Headline: *Woman Walks Across Nation to Promote Cause of Peace* Â· Photo: waving, with the back lettering showing. Passages are hand-marked.
+## 037 · Tue Jun 16, 1953 · Wichita, KS · *Wichita Eagle* (evening), p. 15
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953Jun16_WichitaKS-w-photo.pdf) · Headline: *Woman Walks Across Nation to Promote Cause of Peace* · Photo: waving, with the back lettering showing. Passages are hand-marked.
 
 - **Mileage:** "a tiny woman who claims she has walked **2,100 miles**."
 - **In Wichita:** contacting people whose names she got from peace-minded people further west.
@@ -363,8 +363,8 @@ The content dates this clipping to 1964 or later (see the source notes and `inde
 - **Family and past:** has a mailing address at Cologne, N.J. and a **mother, sister and brother** there. Was **once a typist**. **Hitchhiked from New Jersey to Pasadena** to begin the pilgrimage at the Tournament of Roses.
 - **Vow:** in one of her documents, to be a "wanderer on the face of the earth" until the world finds peace.
 
-## 038 Â· [Jun 17â€“24], 1953 Â· Newton, KS Â· *Harvey County News* (weekly), Thu Jun 25
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953June25_NewtonKS-w-photo.pdf) Â· Headline: *She Whipped Usâ€”And How We Liked It!* Â· An editor's column (Floyd Geymann, editor). Photo caption: "Salome or Maryâ€”which?"
+## 038 · [Jun 17–24], 1953 · Newton, KS · *Harvey County News* (weekly), Thu Jun 25
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953June25_NewtonKS-w-photo.pdf) · Headline: *She Whipped Us—And How We Liked It!* · An editor's column (Floyd Geymann, editor). Photo caption: "Salome or Mary—which?"
 
 - **What it is:** a humorous editorial about failing to get her name.
   - She came to the counter, and the staff first took her for "a grease monkey from a service station" because of the lettered shirt.
@@ -374,8 +374,8 @@ The content dates this clipping to 1964 or later (see the source notes and `inde
 - **Tone:** gruff but won over. Calls her "a God-touched waif" who stayed serene and cheerful.
 - **Facts:** few beyond the visit itself (between Wichita, Jun 16, and Topeka, Jun 26).
 
-## 039 Â· Fri Jun 26, 1953 Â· Topeka, KS Â· *Topeka State Journal*
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953June26_TopekaKS.pdf) Â· Headline: *She's Come 2,500 Miles So Far: Four Pairs of Shoes Worn Out in Her Pilgrimage for Peace* Â· Hand-labelled "Topeka State Journal, Friday June 26, 1953."
+## 039 · Fri Jun 26, 1953 · Topeka, KS · *Topeka State Journal*
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953June26_TopekaKS.pdf) · Headline: *She's Come 2,500 Miles So Far: Four Pairs of Shoes Worn Out in Her Pilgrimage for Peace* · Hand-labelled "Topeka State Journal, Friday June 26, 1953."
 
 - **Arrival:** walked into Topeka **Friday (Jun 26)**.
 - **Description:** "a small, gray-haired woman," "the tiny woman."
@@ -388,16 +388,16 @@ The content dates this clipping to 1964 or later (see the source notes and `inde
 - **Shoes:** says she has **worn out four pairs**. This conflicts with the next day's 040 ("on her fourth pair") and with Wichita (037, three worn out).
 - **Sponsorship:** none.
 
-## 040 Â· Sat Jun 27, 1953 Â· Topeka, KS Â· *Topeka Daily Capital* (photos)
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953June27_TopekaKS-photos.pdf) Â· Two Daily Capital staff photos, front and back views, short-sleeved tunic. Caption: *Walking Coast to Coast for Peace*
+## 040 · Sat Jun 27, 1953 · Topeka, KS · *Topeka Daily Capital* (photos)
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953June27_TopekaKS-photos.pdf) · Two Daily Capital staff photos, front and back views, short-sleeved tunic. Caption: *Walking Coast to Coast for Peace*
 
 - **Visit:** a tiny grey-haired woman walked through Topeka Friday.
 - **Plan:** allowing herself **a year** for the **5,000-mile** trip.
 - **Pace:** averaging **about 25 miles a day**.
 - **Shoes:** now on her **fourth pair**.
 
-## 041 Â· Wed Aug 5, 1953 Â· Chicago, IL Â· *Chicago Sun-Times*, p. 8 ("Chicago Briefs")
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953Aug5_ChicagoIL-w-photo.pdf) Â· Headline: *She Takes a Long Walk to Sound World Alarm* Â· Sun-Times photo from behind, hair in a bun, short sleeves. **042 is the same clipping** (another scan of the same page).
+## 041 · Wed Aug 5, 1953 · Chicago, IL · *Chicago Sun-Times*, p. 8 ("Chicago Briefs")
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953Aug5_ChicagoIL-w-photo.pdf) · Headline: *She Takes a Long Walk to Sound World Alarm* · Sun-Times photo from behind, hair in a bun, short sleeves. **042 is the same clipping** (another scan of the same page).
 
 - **Visit:** walked through the Chicago Loop. Would give no other name; said her home is Cologne, N.J.
 - **Aim:** walking Los Angeles to New York to call attention to the fact that "things are bad all over." Quotes the start of her message.
@@ -405,26 +405,26 @@ The content dates this clipping to 1964 or later (see the source notes and `inde
 - **Rides rule (new):** her creed **permits riding in vehicles only in cities**. On the open road she refuses all lifts. Compare 055: she rides within cities to keep radio and TV appointments, then returns to the spot where she stopped.
 - **UN:** she'll hand over "important information" to the UN in New York.
 
-## 042 Â· Aug 5, 1953 Â· *Chicago Sun-Times*
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953_ChicagoSunTimes.pdf) Â· **The same article as 041** (a second scan). Nothing new.
+## 042 · Aug 5, 1953 · *Chicago Sun-Times*
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953_ChicagoSunTimes.pdf) · **The same article as 041** (a second scan). Nothing new.
 
-## 043 Â· Mon [Jul 27?], 1953 Â· Bloomington, IL Â· Bloomington paper (*Pantagraph*?)
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953_Illinois-Heat.pdf) Â· Headline: *Heat Slows Walking Pilgrim* Â· **045 is the same clipping** (another scan).
+## 043 · Mon [Jul 27?], 1953 · Bloomington, IL · Bloomington paper (*Pantagraph*?)
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953_Illinois-Heat.pdf) · Headline: *Heat Slows Walking Pilgrim* · **045 is the same clipping** (another scan).
 
 - **Mileage:** says she has walked **3,000 miles** in all weathers since New Year's Day.
 - **Monday:** the central Illinois heat slowed her. She stopped at **Bloomington late in the afternoon** after barely **20 miles**; her usual average is **at least 25**.
 - **Heat:** at 100 degrees she has to stop and walks at night instead. Halted by heat twice before this summer:
-  - **112Â°F in southern Kansas**;
-  - **115Â°F in northern Oklahoma**.
+  - **112°F in southern Kansas**;
+  - **115°F in northern Oklahoma**.
 - **Aim:** en route from California to Washington to petition the President for a Peace Department.
 - **Penance:** the usual statement. "Has shed all other identity."
 - **Dating:** a Monday, before Chicago on Aug 5 and after St. Louis. Probably **Jul 20 or Jul 27**.
 
-## 045 Â· [Jul] 1953 Â· Bloomington, IL
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953Aug_BloomingtonIL.pdf) Â· **The same article as 043.** Nothing new.
+## 045 · [Jul] 1953 · Bloomington, IL
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953Aug_BloomingtonIL.pdf) · **The same article as 043.** Nothing new.
 
-## 046 Â· Thu [Jul 30?], 1953 Â· Dwight, IL Â· Dwight paper (weekly)
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953-Dwight-IL.pdf) Â· Headline: *Peace Pilgrim Stops in Dwight, Walking Coast to Coast*
+## 046 · Thu [Jul 30?], 1953 · Dwight, IL · Dwight paper (weekly)
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953-Dwight-IL.pdf) · Headline: *Peace Pilgrim Stops in Dwight, Walking Coast to Coast*
 
 - **Visit:** in Dwight **last Thursday**, between Bloomington and Chicago.
 - **Possessions:** no sponsor; only the clothes on her back and three petitions (to the President and the UN). No other possessions. Walks until given shelter, fasts until given food, uses money only to carry the message.
@@ -436,14 +436,14 @@ The content dates this clipping to 1964 or later (see the source notes and `inde
 - **Pace:** averages **25 miles a day**, but often stops in larger cities to visit friends.
 - **Petitions:** Korea, a Peace Department, world disarmament and reconstruction.
 
-## 044, 047 Â· Tue Aug 25, 1953 Â· Kalamazoo, MI Â· *Kalamazoo Gazette*, front page
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953Aug25_KalamazooMI-w-photo.pdf) Â· Headline: *PEACE* Â· Gazette photo: standing under the **Kalamazoo City Limit** sign in a short-sleeved tunic. Caption: *'Peace Pilgrim' Walking Coast to Coast; Making 5,000-Mile Hike to Dramatize Her Goal*. The index lists this scan twice (044 with no place, and 047).
+## 044, 047 · Tue Aug 25, 1953 · Kalamazoo, MI · *Kalamazoo Gazette*, front page
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953Aug25_KalamazooMI-w-photo.pdf) · Headline: *PEACE* · Gazette photo: standing under the **Kalamazoo City Limit** sign in a short-sleeved tunic. Caption: *'Peace Pilgrim' Walking Coast to Coast; Making 5,000-Mile Hike to Dramatize Her Goal*. The index lists this scan twice (044 with no place, and 047).
 
 - **Content:** photo and caption only. A 5,000-mile hike to dramatize her goal.
 - **Photo note:** she's carrying something light at her side (a folder?).
 
-## 048, 049 Â· Wed Aug 26, 1953 Â· Kalamazoo, MI Â· UP wire story and AP Wirephoto (Kalamazoo paper)
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953Aug26_KalamazooMI-w-photo.pdf) Â· Headlines: *Hiking for Peace* (photo) and *Mystery Woman: Nameless 'Peace Pilgrim' Walking Toward Detroit* (UP, dateline Kalamazoo Aug 26). The index lists this scan twice (048, 049).
+## 048, 049 · Wed Aug 26, 1953 · Kalamazoo, MI · UP wire story and AP Wirephoto (Kalamazoo paper)
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953Aug26_KalamazooMI-w-photo.pdf) · Headlines: *Hiking for Peace* (photo) and *Mystery Woman: Nameless 'Peace Pilgrim' Walking Toward Detroit* (UP, dateline Kalamazoo Aug 26). The index lists this scan twice (048, 049).
 
 - **Photo:** AP Wirephoto, the same City Limit pose as 044. She leaves Kalamazoo for Detroit.
 - **Dates:** headed for Detroit **today (Aug 26)**.
@@ -455,8 +455,8 @@ The content dates this clipping to 1964 or later (see the source notes and `inde
 - **Danger:** no trouble so far on her **5,000-mile** hike. No fear: love everyone and you're in no danger; smile and you get a smile back.
 - **Spread:** this UP story carried her across the country.
 
-## 050, 051 Â· Thu Sep 17, 1953 Â· Toledo, OH Â· *Toledo Blade*
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953Sept17-ToledoOh-w-photo.pdf) Â· Headline: *'Peace Pilgrim' in Toledo; She's Hiking 5,000 Miles* (sub: Anonymous Woman Plans to Present Pleas to Ike, U.N.) Â· Blade photo: *Anonymous Pilgrim rests on handy curbstone*. Passages are hand-underlined.
+## 050, 051 · Thu Sep 17, 1953 · Toledo, OH · *Toledo Blade*
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953Sept17-ToledoOh-w-photo.pdf) · Headline: *'Peace Pilgrim' in Toledo; She's Hiking 5,000 Miles* (sub: Anonymous Woman Plans to Present Pleas to Ike, U.N.) · Blade photo: *Anonymous Pilgrim rests on handy curbstone*. Passages are hand-underlined.
 **File-name note:** in `clippings/` the file named `_TIMES` contains this *Blade* article, and `_BLADE` contains the *Times* article. The names are swapped.
 
 - **Visit:** stopping in Toledo **today (Sep 17)**. "A little woman dressed in blue."
@@ -470,8 +470,8 @@ The content dates this clipping to 1964 or later (see the source notes and `inde
 - **Diet:** she's a **vegetarian** and often feeds herself on **fruits, nuts and vegetables growing along the wayside**. This is the first mention of vegetarianism.
 - **Host:** staying with **Mrs. Orville G. Knoke, 538 Austin St.**, executive secretary of the Toledo **Fellowship of Reconciliation**.
 
-## 051 Â· Sep 17, 1953 Â· Toledo, OH Â· *Toledo Times*
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953Sept17-ToledoOH-w-photo.pdf) Â· Headline: *Woman Hiking Across U.S. in Plea for World Peace* (sub: Arrives in Toledo; Going to Washington) Â· Hand-labelled "Toledo Times"; a handwritten margin note reads "After end of Korean War." Photo: *Peace Pilgrim resting weary feet*, holding a shoe.
+## 051 · Sep 17, 1953 · Toledo, OH · *Toledo Times*
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953Sept17-ToledoOH-w-photo.pdf) · Headline: *Woman Hiking Across U.S. in Plea for World Peace* (sub: Arrives in Toledo; Going to Washington) · Hand-labelled "Toledo Times"; a handwritten margin note reads "After end of Korean War." Photo: *Peace Pilgrim resting weary feet*, holding a shoe.
 
 - **Arrival:** arrived in Toledo **yesterday (Sep 16)**.
 - **Description:** "a slim, graying, middle-aged woman."
@@ -482,10 +482,10 @@ The content dates this clipping to 1964 or later (see the source notes and `inde
 - **Plans:** Washington (a disarmament petition for Eisenhower), then New York.
 - **Host:** stayed **last night** with Mrs. Orville G. Knoke (as 050).
 
-## 052 Â· Sepâ€“Oct 1953 Â· *The Blaze* (newsletter of DU), p. 3
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953Sept_TheBlazeNwsletter.pdf) Â· Headline: *DU-ers Meet the Peace Pilgrim* Â· Typewritten (mimeographed). Handwritten "from 'The Blaze'". A margin note reads "Week vacation from pilgrimage in Arkansas."
+## 052 · Sep–Oct 1953 · *The Blaze* (newsletter of DU), p. 3
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953Sept_TheBlazeNwsletter.pdf) · Headline: *DU-ers Meet the Peace Pilgrim* · Typewritten (mimeographed). Handwritten "from 'The Blaze'". A margin note reads "Week vacation from pilgrimage in Arkansas."
 
-- **What DU is:** a young peace organization (the page doesn't spell out the name). The Januaryâ€“February *Blaze* printed an article by Peace Pilgrim on the start of her walk.
+- **What DU is:** a young peace organization (the page doesn't spell out the name). The January–February *Blaze* printed an article by Peace Pilgrim on the start of her walk.
 - **St. Louis:** DU members arranged an informal outdoor meeting with members of DU, the **Fellowship of Reconciliation, WILPF, the Camps Farthest Out**, and an "Internes-in-Industry" project sponsored by the AFSC.
 - **The Arkansas break:** earlier she had **a week's "vacation"** from the pilgrimage at **a Camps Farthest Out camp in Arkansas**. There her three petitions were signed by **Dr. Glenn Clark**, head of the CFO movement and a member of DU's National Committee.
 - **Chicago:** spent **"ten very full and interesting days"** there and met DU National Committee member **Fred D. L. Squires** and member **Darrell Randall**.
@@ -497,8 +497,8 @@ The content dates this clipping to 1964 or later (see the source notes and `inde
 - **Independence:** she isn't a member of DU or any group; the pilgrimage is her own initiative. The newsletter stresses this because of some "misunderstanding."
 - **Why she walks (paraphrased):** when she has a conviction, like world peace, she can't help acting on it.
 
-## 053 Â· Wed Oct 14, 1953 Â· Canton, OH Â· *Canton Repository* (Thu Oct 15)
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953Oct15_CantonOH-w-photo.pdf) Â· Headline: *Peace Pilgrim on Visit* Â· Photo: holding up a worn-out shoe sole.
+## 053 · Wed Oct 14, 1953 · Canton, OH · *Canton Repository* (Thu Oct 15)
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953Oct15_CantonOH-w-photo.pdf) · Headline: *Peace Pilgrim on Visit* · Photo: holding up a worn-out shoe sole.
 
 - **Arrival:** walked into Canton **Wednesday (Oct 14)**.
 - **Shoes:** photographed looking at **the broken soles of the fifth pair of shoes** she's worn since leaving Los Angeles.
@@ -509,8 +509,8 @@ The content dates this clipping to 1964 or later (see the source notes and `inde
 - **Plan:** expects to finish the **5,000-mile** walk **late this year** at Washington and New York.
 - **Host:** **Rev. and Mrs. Curtis Dubble, 1131 Hoover Pl. NW**.
 
-## 054 Â· [Oct] 1953 Â· Wayne, PA Â· *The Suburban and Wayne Times*
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953-N-Pennsylvania.pdf) Â· Headline: *'Peace Pilgrim' Walks to Nation's Capital* Â· Hand-labelled "The Suburban & Wayne Times, Wayne Pa." The index calls it "North PA". The story is advance notice, written before she arrived.
+## 054 · [Oct] 1953 · Wayne, PA · *The Suburban and Wayne Times*
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953-N-Pennsylvania.pdf) · Headline: *'Peace Pilgrim' Walks to Nation's Capital* · Hand-labelled "The Suburban & Wayne Times, Wayne Pa." The index calls it "North PA". The story is advance notice, written before she arrived.
 
 - **Status:** she'll soon be passing through Pennsylvania on her way to visit President Eisenhower.
 - **Mileage:** has **already walked 5,000 miles** and worn out **five pairs of shoes**. The 5,000 is suspicious: Toledo reported 4,000 in mid-September and Shadyside "the last 500 miles" of 5,000 (055). It may be the goal confused with the total.
@@ -518,8 +518,8 @@ The content dates this clipping to 1964 or later (see the source notes and `inde
 - **Possessions:** her clothes, a few copies of her message, and **two petitions** (UN disarmament and a Peace Department), confirming the Korea petition was dropped after the armistice.
 - **Local contacts:** **Mrs. Rebecca Winsor Evans and Miss Ellen Winsor, of Radnor**, can give further information. These are likely the Winsor sisters, Main Line Quaker activists.
 
-## 055 Â· [late Octâ€“early Nov] 1953 Â· Pittsburgh (Shadyside), PA Â· Shadyside paper
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953-ShadysidePA.pdf) Â· Headline: *Peace Pilgrim Halts 5000 Mile Trek to Rest at Home of Shadyside Family* (continued on p. 4, included)
+## 055 · [late Oct–early Nov] 1953 · Pittsburgh (Shadyside), PA · Shadyside paper
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953-ShadysidePA.pdf) · Headline: *Peace Pilgrim Halts 5000 Mile Trek to Rest at Home of Shadyside Family* (continued on p. 4, included)
 
 - **Status:** reached Pittsburgh, "the steel center of the world," **this week**, to go on with **the last 500 miles** of her **5,000-mile** pilgrimage (so about **4,500 miles** walked). She has just left for Washington, then the UN.
 - **Host:** **Mr. and Mrs. Willard Mead, 5800 Walnut St., Shadyside**.
@@ -537,8 +537,8 @@ The content dates this clipping to 1964 or later (see the source notes and `inde
 - **Mail:** it took her **a full week in Pittsburgh to answer the mail** waiting for her.
 - **Petition:** a Peace Department with a Secretary of Peace.
 
-## 031 Â· [early Nov] 1953 Â· Cumberland, MD Â· Cumberland paper
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953-Cumberland.pdf) Â· Headline: *Cross-Country Woman Walker Stops in City*
+## 031 · [early Nov] 1953 · Cumberland, MD · Cumberland paper
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953-Cumberland.pdf) · Headline: *Cross-Country Woman Walker Stops in City*
 
 - **Visit:** walked through Cumberland **yesterday**. No state is printed, but Washington is the next stop and she came from Pittsburgh, so Cumberland, MD fits. The date is probably **early November 1953** (see `docs/data-review.md`, item 4).
 - **Description:** "a thirtyish **California** woman" who calls herself "Pilgrim for Peace." The paper gets both her age and where she's from wrong.
@@ -547,8 +547,8 @@ The content dates this clipping to 1964 or later (see the source notes and `inde
   - New York: the UN, for a concerted effort for world disarmament.
 - **Media:** interviewed by a **local radio station** while in the city.
 
-## 061 Â· [Nov] 1953 Â· Laurel, MD Â· *Laurel Leader* (?)
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953-LaurelMD-w-photo.pdf) Â· Headline: *The Editor Has a Caller* Â· First-person editor's column; continued on page 8, which isn't in the scan. A faint masthead suggests the *Laurel Leader*.
+## 061 · [Nov] 1953 · Laurel, MD · *Laurel Leader* (?)
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953-LaurelMD-w-photo.pdf) · Headline: *The Editor Has a Caller* · First-person editor's column; continued on page 8, which isn't in the scan. A faint masthead suggests the *Laurel Leader*.
 
 - **Visit:** "the other day" she came into the editor's office, passing through Laurel, because someone had suggested he interview her.
 - **Description:** "a compelling countenance," "a soft-spoken, refined and educated voice." The editor has little patience for publicity-seekers, but "this woman was different somehow."
@@ -558,10 +558,10 @@ The content dates this clipping to 1964 or later (see the source notes and `inde
 - **Possessions:** "only the clothes on my back, my peace petitions and a few copies of my message."
 - **Fasting:** **36 hours is the longest she's gone without food** (the same figure as in Wilmington).
 
-## 056 Â· Mon Nov 30, 1953 Â· Chester, PA Â· *Chester Times*
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953-ChesterPA-w-photo.pdf) Â· Headline: *'Peace Pilgrim' Halts Here on 5,000 Mile Hike to UN* Â· Times photo: lunch at the Cello home.
+## 056 · Mon Nov 30, 1953 · Chester, PA · *Chester Times*
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953-ChesterPA-w-photo.pdf) · Headline: *'Peace Pilgrim' Halts Here on 5,000 Mile Hike to UN* · Times photo: lunch at the Cello home.
 
-- **Visit:** walked through Chester **yesterday**, stopped only for lunch, then began **the last 100 miles** of her 5,000-mile trip. That's Mon Nov 30 if published Tue Dec 1; the timeline places it Nov 30â€“Dec 1.
+- **Visit:** walked through Chester **yesterday**, stopped only for lunch, then began **the last 100 miles** of her 5,000-mile trip. That's Mon Nov 30 if published Tue Dec 1; the timeline places it Nov 30–Dec 1.
 - **Description:** "the blue-clad, gray haired woman."
 - **Family slip:** she let slip that **her parents, brothers and sisters live in Cologne, N.J.** She may walk down to see them before going to New York.
 - **Host:** interviewed at the home of **Mrs. Stanley Cello, 605 E. 13th St.**, who said she didn't know her identity either but gave her lunch.
@@ -571,8 +571,8 @@ The content dates this clipping to 1964 or later (see the source notes and `inde
 - **Shoes:** has **worn out five pairs** of canvas rubber-soled shoes; her **sixth pair is cracking**, but she'll wear them on to New York, "then my mission will be finished."
 - **Sayings:** the conflict formulas.
 
-## 057 Â· Nov 26, 1953 Â· *The Peacemaker*, vol. V no. 12 (Yellow Springs, Ohio)
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953Nov26_PeacemakerNewsletter.pdf) Â· Headline: *Peace Pilgrim Nears Washington; To Present Petition to Eisenhower* Â· Mailing panel: postmarked Yellow Springs, Ohio, **Nov 24, 1953**, addressed to **Anne & John Rush, Rt. #1, Box 815, Tracy, California**, with handwritten forwarding to Argenta, BC, Canada. Passages are hand-underlined.
+## 057 · Nov 26, 1953 · *The Peacemaker*, vol. V no. 12 (Yellow Springs, Ohio)
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953Nov26_PeacemakerNewsletter.pdf) · Headline: *Peace Pilgrim Nears Washington; To Present Petition to Eisenhower* · Mailing panel: postmarked Yellow Springs, Ohio, **Nov 24, 1953**, addressed to **Anne & John Rush, Rt. #1, Box 815, Tracy, California**, with handwritten forwarding to Argenta, BC, Canada. Passages are hand-underlined.
 
 - **Status:** nearing Washington, where she expects to present Eisenhower a petition for a **Peace Department** in the cabinet, signed by people all across America.
 - **Pace:** about 25 miles a day on foot; fasts until offered food; sleeps outdoors when no shelter is offered; stops at cities, villages and crossroads to speak.
@@ -581,8 +581,8 @@ The content dates this clipping to 1964 or later (see the source notes and `inde
 - **Plans:** after Washington, New York to present the disarmament petition to the UN.
 - **Same page:** Dulles on nonviolence behind the Iron Curtain; Patrick Duncan jailed in South Africa; a Christian peace conference (A. J. Muste, Homer Jack and others).
 
-## 058, 059 Â· Mon Nov 30, 1953 Â· Wilmington, DE Â· *Journal-Every Evening*
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953Nov30_WilmingtonDE-w-photo3.pdf) Â· Headline: *Pilgrim of Peace Here on Long Hike*
+## 058, 059 · Mon Nov 30, 1953 · Wilmington, DE · *Journal-Every Evening*
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953Nov30_WilmingtonDE-w-photo3.pdf) · Headline: *Pilgrim of Peace Here on Long Hike*
 
 - **Visit:** in Wilmington **today (Mon Nov 30)**, on the last lap.
 - **Description:** "an easterner"; "a **gray-flecked blonde**, with **blue eyes** and a cheerful voice."
@@ -592,12 +592,12 @@ The content dates this clipping to 1964 or later (see the source notes and `inde
 - **Shelter range:** concrete floors of **bus stations**, and one **$15-a-night suite in Arizona**.
 - **Luggage:** in the News-Journal newsroom her only luggage was **a brown paper bag of unanswered mail** from people who had written to her.
 
-## 060 Â· Mon Nov 30, 1953 Â· Wilmington, DE Â· *Morning News*
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953Nov30_WilmingtonDE-w-photo.pdf) Â· Headline: *Peace Pilgrim Stops in City on 5,000 Mile Coastal Hike* Â· Morning News photo: pointing at a map of her route. Passages are hand-marked.
+## 060 · Mon Nov 30, 1953 · Wilmington, DE · *Morning News*
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953Nov30_WilmingtonDE-w-photo.pdf) · Headline: *Peace Pilgrim Stops in City on 5,000 Mile Coastal Hike* · Morning News photo: pointing at a map of her route. Passages are hand-marked.
 
 - **Visit:** stopped in Wilmington **last night (Sun Nov 29)**, **only 100 miles from her goal** of 5,000.
 - **Money:** left Los Angeles Jan 1 "without a cent." Disdains hitch-hiking.
-- **Press:** says **all three major wire services** have been "very kind to meâ€”even printing my picture with its accompanying message."
+- **Press:** says **all three major wire services** have been "very kind to me—even printing my picture with its accompanying message."
 - **The tunic, now a windbreaker:** white lettering **sewn** front and back on the **waterproof windbreaker** she wears.
 - **Luggage:** **a brown paper bag strapped with a rubber band**, holding unanswered mail.
 - **Accent:** no home, only a forwarding address, but she's clearly from the East, with **"the typical accent of people who live between Brooklyn and Baltimore."**
@@ -612,8 +612,8 @@ The content dates this clipping to 1964 or later (see the source notes and `inde
 - **Shelter range:** from a **$15-a-night suite in Arizona** one night to the **concrete floor of an all-night gas station in Texas** the next.
 - **Quote (paraphrased):** we'll never find peace unless we work for the whole human family, with one set of principles every day of the week, not one for Sunday and another for the rest.
 
-## 062 Â· Sat Nov 28, 1953 Â· Elkton, MD Â· *Cecil Democrat* (Thu Dec 3)
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953Dec3_CecilMD-w-photo.pdf) Â· Headline: *Woman Treks 5000 Miles to Dramatize Plea for Peace* Â· The printed "Friday" is hand-corrected to "Saturday." The photo is the same one as in 061.
+## 062 · Sat Nov 28, 1953 · Elkton, MD · *Cecil Democrat* (Thu Dec 3)
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953Dec3_CecilMD-w-photo.pdf) · Headline: *Woman Treks 5000 Miles to Dramatize Plea for Peace* · The printed "Friday" is hand-corrected to "Saturday." The photo is the same one as in 061.
 
 - **Visit:** visited Elkton **Saturday (Nov 28)**, part of the 5,000-mile trek; called at the paper late in the afternoon and talked with staff member **Mary Kay Cooke**.
 - **Pace:** says she averages **about 29 miles a day**. That's higher than the usual 25; it may be a misprint.
@@ -622,20 +622,20 @@ The content dates this clipping to 1964 or later (see the source notes and `inde
 - **That day:** she hadn't gone as far as usual, because **so many motorists stopped her to talk**. She left as the street and store lights came on; next stop Wilmington.
 - **Proposal:** a federal Peace Department with a secretary who accepts the principles of love and nonviolence.
 
-## 063 Â· [Nov] 1953 Â· Washington, DC (as indexed) Â· the same *Peacemaker* article as 057, plus the St. Louis photo
-[Scan](https://www.peacepilgrim.org/s/PPclip_1950s_GlobeDemocrat_WashDC.pdf) Â· The index calls this "Washington DC Globe Democrat." **Finding:** it's a paste-up of two things already read:
+## 063 · [Nov] 1953 · Washington, DC (as indexed) · the same *Peacemaker* article as 057, plus the St. Louis photo
+[Scan](https://www.peacepilgrim.org/s/PPclip_1950s_GlobeDemocrat_WashDC.pdf) · The index calls this "Washington DC Globe Democrat." **Finding:** it's a paste-up of two things already read:
   - the *Peacemaker* article *Peace Pilgrim Nears Washington* (057), word for word;
   - the **St. Louis Globe-Democrat photo** (036).
   
   It isn't a Washington newspaper. Nothing new.
 
-## 064 Â· [Nov] 1953 Â· Washington, DC Â· United Press photo
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953_WashingtonDC.pdf) Â· Headline: *Pilgrim's Progress* Â· United Press Photo, a close-up of her face.
+## 064 · [Nov] 1953 · Washington, DC · United Press photo
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953_WashingtonDC.pdf) · Headline: *Pilgrim's Progress* · United Press Photo, a close-up of her face.
 
 - **Status:** in **Washington this week**. Started last January from Los Angeles on "a coast-to-coast, **border-to-border** pilgrimage on foot."
 
-## 065 Â· Sat Dec 5, 1953 Â· Atlantic City, NJ Â· *Atlantic City Press* (Sun Dec 6?)
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953-AtlanticCityNJ-w-photo.pdf) Â· Headline: *'Peace' Wanderer Visits Mother Here After Long Trek* Â· Hand-labelled "Atlantic City Press." The text is partly obscured at the foot.
+## 065 · Sat Dec 5, 1953 · Atlantic City, NJ · *Atlantic City Press* (Sun Dec 6?)
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953-AtlanticCityNJ-w-photo.pdf) · Headline: *'Peace' Wanderer Visits Mother Here After Long Trek* · Hand-labelled "Atlantic City Press." The text is partly obscured at the foot.
 
 - **Visit:** took a "break" from the 5,000-mile march **yesterday** to visit **her mother in Atlantic City**.
 - **Origin:** revealed she's **a native of Atlantic County**, but wouldn't give her name.
@@ -647,11 +647,11 @@ The content dates this clipping to 1964 or later (see the source notes and `inde
 - **Pace:** about **25 miles a day without a mishap**.
 - **Shoes:** wore out **six pairs**, the **sixth giving out in this city**. As at other times, **she received money to buy a new pair** (so a seventh pair begins in Atlantic City, early December).
 - **Background:** has **worked for peace for over 12 years** (about 1941) and felt "guided" to make the walk.
-- **Petitions (new):** she is **not circulating them for signatures**, only spreading her message. That contradicts the Januaryâ€“November reports of collecting signatures.
+- **Petitions (new):** she is **not circulating them for signatures**, only spreading her message. That contradicts the January–November reports of collecting signatures.
 - **Plans:** about a week in Philadelphia, then on to arrive in **New York the week before Christmas**. After presenting a copy of her petition to the UN, **her course is undecided**.
 
-## 066 Â· Fri Dec 4, 1953 Â· Egg Harbor City, NJ Â· *Egg Harbor News* (weekly)
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953Dec_EggHarborCityNJ-w-photo.pdf) Â· Headline: *Former Resident Engaged in Lone Fight as 'Peace Pilgrim' to Bring Peace to World* Â· Continued on the last page, which isn't in the scan.
+## 066 · Fri Dec 4, 1953 · Egg Harbor City, NJ · *Egg Harbor News* (weekly)
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953Dec_EggHarborCityNJ-w-photo.pdf) · Headline: *Former Resident Engaged in Lone Fight as 'Peace Pilgrim' to Bring Peace to World* · Continued on the last page, which isn't in the scan.
 
 - **Visit:** paused **last Friday (Dec 4)** to visit the News office. Talked with **Editor George E. Gries, writer Alford Gants Perry and office worker Oscar Preidt**.
 - **Origin:** **born in Egg Harbor**, moved away **more than 10 years ago**.
@@ -661,8 +661,8 @@ The content dates this clipping to 1964 or later (see the source notes and `inde
 - **Media:** appeared on "countless radio and television programs"; ample coverage by the press and news agencies.
 - **Clothing:** her only clothes: canvas rubber-soled shoes, dark blue slacks, shirt and tunic, with white-painted lettering.
 
-## 067 Â· Wed Dec 16, 1953 Â· Newark, NJ Â· *Newark Evening News*
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953Dec16_NewarkNJ-w-photo.pdf) Â· Headline: *Peace Pilgrim Arrives* (sub: Native N.J. Woman Who Walked Here from Coast Hopes to Get Disarmament Plea to UN) Â· By Irwin Moskowitz. Hand-dated 12-16-53.
+## 067 · Wed Dec 16, 1953 · Newark, NJ · *Newark Evening News*
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953Dec16_NewarkNJ-w-photo.pdf) · Headline: *Peace Pilgrim Arrives* (sub: Native N.J. Woman Who Walked Here from Coast Hopes to Get Disarmament Plea to UN) · By Irwin Moskowitz. Hand-dated 12-16-53.
 
 - **Arrival:** walked into Newark **this morning (Wed Dec 16)**, carrying a batch of newspaper clippings about her year-long walk.
 - **Description:** "a slim, blue-eyed Jerseyan with **gray-blond hair** and an engaging smile."
@@ -684,8 +684,8 @@ The content dates this clipping to 1964 or later (see the source notes and `inde
 - **About herself:** a native of New Jersey and **not married**.
 - **Future:** intends to live in voluntary poverty, without a permanent home, until a way is found to abolish hatred and the other causes of war.
 
-## 068 Â· [Dec 17â€“31], 1953 Â· New York, NY Â· New York Catholic paper (probably *The Catholic Worker*)
-[Scan](https://www.peacepilgrim.org/s/PPclip_1953Dec-NewYork.pdf) Â· A column excerpt (the masthead isn't in the scan). Handwritten note: "After completion of her 1st coast to coast walk." The writer jokes that **Bob Ludlow** slid under the table. Ludlow was an editor of *The Catholic Worker*, so this is almost certainly a column in that paper describing her visit to its lunch table.
+## 068 · [Dec 17–31], 1953 · New York, NY · New York Catholic paper (probably *The Catholic Worker*)
+[Scan](https://www.peacepilgrim.org/s/PPclip_1953Dec-NewYork.pdf) · A column excerpt (the masthead isn't in the scan). Handwritten note: "After completion of her 1st coast to coast walk." The writer jokes that **Bob Ludlow** slid under the table. Ludlow was an editor of *The Catholic Worker*, so this is almost certainly a column in that paper describing her visit to its lunch table.
 
 - **Visit:** "at lunch **last week**" a blue-eyed, gray-haired lady appeared. She **declined a seat**, preferring to stand and speak.
 - **Clothing (new):** **blue jeans**, blue sneakers and a **blue shirt** lettered in large white letters front and back.
@@ -706,14 +706,14 @@ The content dates this clipping to 1964 or later (see the source notes and `inde
 | Date | Place | Miles | Source |
 |---|---|---|---|
 | Mar 22 (est.) | El Paso | 1,000 | 032, 033 |
-| Apr 16 | Abilene | ~1,450 (58 walking days Ã— 25) | 034 |
-| mid-May | Oklahoma City / Guthrie | 1,900 | 020â€“022 |
+| Apr 16 | Abilene | ~1,450 (58 walking days × 25) | 034 |
+| mid-May | Oklahoma City / Guthrie | 1,900 | 020–022 |
 | Jun 16 | Wichita | 2,100 | 037 |
 | Jun 26 | Topeka | ~2,500 | 039 |
 | late Jul | Bloomington | 3,000 | 043 |
 | Sep 16 | Toledo | 4,000 | 051 |
 | late Oct | Pittsburgh | ~4,500 ("last 500") | 055 |
-| Nov 29â€“Dec 4 | Wilmington / Egg Harbor | ~4,900 ("100 to go") | 060, 066 |
+| Nov 29–Dec 4 | Wilmington / Egg Harbor | ~4,900 ("100 to go") | 060, 066 |
 | Dec 17 | New York | 5,000 (completed) | 068 |
 
 **Shoes (pairs worn out, or the pair she was on):**
@@ -747,13 +747,13 @@ The content dates this clipping to 1964 or later (see the source notes and `inde
 - 2 vagrancy arrests: Tucson AZ (~Mar 2) and Texas (027, 037, 067).
 - Longest fast: 36 hours (060, 061).
 - Walked all night only twice (034, 039).
-- Heat stops at 112Â°F (southern Kansas) and 115Â°F (northern Oklahoma) (043).
+- Heat stops at 112°F (southern Kansas) and 115°F (northern Oklahoma) (043).
 
-**The goal grew:** 3,000 miles (Jan) â†’ 4,000 (Whittier, Jan) â†’ 5,000 (from May).
+**The goal grew:** 3,000 miles (Jan) → 4,000 (Whittier, Jan) → 5,000 (from May).
 
 **Age as given or judged:**
-- "30â€“40" (003), 44 (004), 39 (006);
-- "about 45" (020), "30â€“45" (037), "thirtyish" (031), "36â€“52" (065).
+- "30–40" (003), 44 (004), 39 (006);
+- "about 45" (020), "30–45" (037), "thirtyish" (031), "36–52" (065).
 - Actual: 44, turning 45 on Jul 18, 1953.
 
 ## Archive index notes found in this reading (for `index-corrections.md`)
