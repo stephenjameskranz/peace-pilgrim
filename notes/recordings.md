@@ -30,6 +30,11 @@ Machine transcripts mishear names. Where a name matters (Rockford, Forest Lane),
 - **"Near-death experience"** and **"Transition to a freer living"** are **the same recording**, and both are an excerpt of the **Cal State LA talk** (1979): her story of nearly freezing in a sudden out-of-season snowstorm in empty country, a vision of the "unembodied side of life", and a night under a bridge in a packing box. Undated and unplaced.
 - **"In jail"** is also an excerpt of the Cal State LA talk. Booked for vagrancy (suspected, not convicted), fingerprinted for the only time in her life, questioned by two men about God and violence, a day with the women prisoners, the case dismissed next morning, and a ride back to the highway where she had been picked up. It fits the **Tucson arrest of March 1953** (E0020: vagrancy, a night in jail, case dismissed next morning). Compare the 24 hours in jail after an FBI inquiry reported in Milwaukee in 1955 (082).
 - **"Self vs. good of the whole"**. Her graph of human potential: the self-centred life, the struggle, and the life governed by the good of the whole.
+- ***The Spirit of Peace*** (early FoPP documentary, 71 min). Friends remember her, with clips of her talks. New details, none dated closely enough for the map:
+  - On her **1957 Canadian walk** (100 miles in every province) she was at first **refused entry at the border** because she carried no money. Her sister sent money; once across, she sent it back. The crossing is not named (her 1957 route enters British Columbia; see E0177–E0178).
+  - A woman who waitressed at a **Howard Johnson's in Plattsburgh, New York** served her there; another person picked her up on the road. No year.
+  - The **Alaska tour group** (1979, E0485) met at the **Seattle airport** and flew up together; it lasted about two weeks. The **Hawaii tour** (1980, E0384) went to the **Fern Grotto on Kauai**, among other places.
+  - Friends' reactions to her death in 1981; an "inner peace" programme in a prison said to have run since about 1989.
 
 ## Things the recordings agree on
 
@@ -41,4 +46,4 @@ Machine transcripts mishear names. Where a name matters (Rockford, Forest Lane),
 
 ## Still to transcribe
 
-The documentaries (*The Spirit of Peace*, *An American Sage*) and the talks by others are queued. They are about her rather than by her, so they are less likely to add map points.
+*The Spirit of Peace* is done (above). *An American Sage* and the talks by others are queued. They are about her rather than by her, so they are less likely to add map points.

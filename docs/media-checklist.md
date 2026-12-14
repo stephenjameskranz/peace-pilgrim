@@ -19,9 +19,9 @@ Lengths are as the host reports them; "?" means not yet measured.
 | [x] | [ ] | Talk: Dallas (two talks, 1980 and early 1981) · [transcript](../transcripts/1981-dallas-forest-lane-unity.md) | 1:02:38 | [SoundCloud](https://soundcloud.com/friends-of-peace-pilgrim/peace-pilgrim-dallas-complete) |
 | [x] | [ ] | Talk: Spiritual Growth | 1:05:36 | [SoundCloud](https://soundcloud.com/friends-of-peace-pilgrim/peace-pilgrim-spiritual-growth) |
 | [x] | [ ] | Talk: Campbell House | 1:24:07 | [SoundCloud](https://soundcloud.com/friends-of-peace-pilgrim/peace-pilgrim-campbell-house) |
-| [x] | [ ] | Speaks at Cal State Los Angeles · [transcript](../transcripts/1979-cal-state-la-talk.md) | ? | [YouTube](https://www.youtube.com/watch?v=WkAgZSGTTZY) |
-| [x] | [ ] | Speaks at WSRE-TV (Pensacola) · [transcript](../transcripts/1978-wsre-tv-pensacola.md) | ? | [YouTube](https://youtu.be/IjMCrydef2w) |
-| [x] | [ ] | Interview with Peace Pilgrim · [transcript](../transcripts/1981-06-rockford-fusion-interview.md) | ? | [YouTube](https://www.youtube.com/watch?v=GgCME-N5WX0) |
+| [x] | [ ] | Speaks at Cal State Los Angeles · [transcript](../transcripts/1979-cal-state-la-talk.md) · [raw transcript](../transcripts/raw/talk-cal-state-la.txt) | ? | [YouTube](https://www.youtube.com/watch?v=WkAgZSGTTZY) |
+| [x] | [ ] | Speaks at WSRE-TV (Pensacola) · [transcript](../transcripts/1978-wsre-tv-pensacola.md) · [raw transcript](../transcripts/raw/talk-wsre-tv-pensacola.txt) | ? | [YouTube](https://youtu.be/IjMCrydef2w) |
+| [x] | [ ] | Interview with Peace Pilgrim · [transcript](../transcripts/1981-06-rockford-fusion-interview.md) · [raw transcript](../transcripts/raw/interview-with-peace-pilgrim.txt) | ? | [YouTube](https://www.youtube.com/watch?v=GgCME-N5WX0) |
 | [x] | [ ] | Speaking to a college class · [raw transcript](../transcripts/raw/college-class-1.txt) | ? | [YouTube](https://www.youtube.com/watch?v=6CAsjZqYPME) |
 | [x] | [ ] | Speaking to a college class #2 · [raw transcript](../transcripts/raw/college-class-2.txt) | ? | [YouTube](https://www.youtube.com/watch?v=Hx3oEOVgzyQ) |
 | [x] | [ ] | PM Magazine piece · [raw transcript](../transcripts/raw/pm-magazine.txt) | ? | [YouTube](https://www.youtube.com/watch?v=6qRWhm2ShoA) |
@@ -52,15 +52,15 @@ Lengths are as the host reports them; "?" means not yet measured.
 | [x] | [ ] | 1981 interview: Choosing peace · [raw transcript](../transcripts/raw/1981-interview-choosing-peace.txt) | 1:36 | [YouTube](https://www.youtube.com/watch?v=7gRSBE9hmH8) |
 | [x] | [ ] | Near-death experience · [raw transcript](../transcripts/raw/near-death-experience.txt) | 4:28 | [YouTube](https://www.youtube.com/watch?v=xE9pCXEz3BI) |
 | [x] | [ ] | In jail · [raw transcript](../transcripts/raw/in-jail.txt) | 5:04 | [YouTube](https://www.youtube.com/watch?v=qlPLiz8y2Ho) |
-| 🕒 | [ ] | Transition to a freer living | 4:28 | [YouTube](https://www.youtube.com/watch?v=vuGP2mdqprc) |
-| 🕒 | [ ] | Self vs. good of the whole | 7:14 | [YouTube](https://www.youtube.com/watch?v=v_v55G60WZM) |
+| [x] | [ ] | Transition to a freer living · [raw transcript](../transcripts/raw/transition-to-a-freer-living.txt) | 4:28 | [YouTube](https://www.youtube.com/watch?v=vuGP2mdqprc) |
+| [x] | [ ] | Self vs. good of the whole · [raw transcript](../transcripts/raw/self-vs-good-of-the-whole.txt) | 7:14 | [YouTube](https://www.youtube.com/watch?v=v_v55G60WZM) |
 | [ ] | [ ] | About 120 older videos on the channel, not yet listed | ? | [Channel](https://www.youtube.com/@peacepilgrimvideo/videos) |
 
 ## 3. Documentaries and interviews about her
 
 | T | L | Item | Length | Link |
 |---|---|------|--------|------|
-| 🕒 | [ ] | "The Spirit of Peace": early documentary | 1:11:33 | [YouTube](https://youtu.be/-DBEXOApbCA) |
+| [x] | [ ] | "The Spirit of Peace": early documentary · [raw transcript](../transcripts/raw/the-spirit-of-peace-early-documentary.txt) | 1:11:33 | [YouTube](https://youtu.be/-DBEXOApbCA) |
 | 🕒 | [ ] | Peace Pilgrim: An American Sage (documentary) | 1:01:43 | [YouTube](https://youtu.be/wJfkumd-Lgk) |
 | 🕒 | [ ] | John Robbins: documentary interview, 1998 | ? | [YouTube](https://www.youtube.com/watch?v=_45x57eSIZU) |
 | 🕒 | [ ] | UN Peace University statue dedication (intro) | 2:26 | [YouTube](https://youtu.be/ThJb1oTrb7s) |
