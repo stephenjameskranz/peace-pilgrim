@@ -20,8 +20,8 @@ Lengths are as the host reports them; "?" means not yet measured.
 | [x] | [ ] | Talk: Spiritual Growth | 1:05:36 | [SoundCloud](https://soundcloud.com/friends-of-peace-pilgrim/peace-pilgrim-spiritual-growth) |
 | [x] | [ ] | Talk: Campbell House | 1:24:07 | [SoundCloud](https://soundcloud.com/friends-of-peace-pilgrim/peace-pilgrim-campbell-house) |
 | [x] | [ ] | Speaks at Cal State Los Angeles · [raw transcript](../transcripts/raw/talk-cal-state-la.txt) | ? | [YouTube](https://www.youtube.com/watch?v=WkAgZSGTTZY) |
-| [x] | [ ] | Speaks at WSRE-TV (Pensacola) · [raw transcript](../transcripts/raw/talk-wsre-tv-pensacola.txt) | ? | [YouTube](https://youtu.be/IjMCrydef2w) |
-| [x] | [ ] | Interview with Peace Pilgrim · [raw transcript](../transcripts/raw/interview-with-peace-pilgrim.txt) | ? | [YouTube](https://www.youtube.com/watch?v=GgCME-N5WX0) |
+| [x] | [ ] | Speaks at WSRE-TV (Pensacola) · [transcript](../transcripts/1978-wsre-tv-pensacola.md) | ? | [YouTube](https://youtu.be/IjMCrydef2w) |
+| [x] | [ ] | Interview with Peace Pilgrim · [transcript](../transcripts/1981-06-rockford-fusion-interview.md) | ? | [YouTube](https://www.youtube.com/watch?v=GgCME-N5WX0) |
 | [x] | [ ] | Speaking to a college class · [raw transcript](../transcripts/raw/college-class-1.txt) | ? | [YouTube](https://www.youtube.com/watch?v=6CAsjZqYPME) |
 | [x] | [ ] | Speaking to a college class #2 · [raw transcript](../transcripts/raw/college-class-2.txt) | ? | [YouTube](https://www.youtube.com/watch?v=Hx3oEOVgzyQ) |
 | [x] | [ ] | PM Magazine piece · [raw transcript](../transcripts/raw/pm-magazine.txt) | ? | [YouTube](https://www.youtube.com/watch?v=6qRWhm2ShoA) |
