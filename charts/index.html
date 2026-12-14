@@ -157,6 +157,8 @@
 </main>
 
 <script>
+  // same as VERSION in map/map.js: bump both when the data changes, so browsers fetch the new copies
+  const VERSION = '20261214o';
 (function () {
   const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
   const DAY = 86400000;
@@ -267,7 +269,7 @@
     el.innerHTML = `<table><thead><tr>${cols.map(c => `<th>${c}</th>`).join('')}</tr></thead><tbody>${rows.join('')}</tbody></table>`;
   }
 
-  fetch('../peace-pilgrim-status.json').then(r => r.json()).then(data => {
+  fetch('../peace-pilgrim-status.json?v=' + VERSION).then(r => r.json()).then(data => {
     LAST_YEAR = Math.max(...data.miles.map(o => +o.d.slice(0, 4)), ...data.shoes.map(o => +o.d.slice(0, 4)));
     // ---- miles ----
     const milesReports = data.miles.map(o => {
@@ -374,8 +376,8 @@
 
 
   Promise.all([
-    fetch('../peace-pilgrim-status.json').then(r => r.json()),
-    fetch('../peace-pilgrim-events.geojson').then(r => r.json())
+    fetch('../peace-pilgrim-status.json?v=' + VERSION).then(r => r.json()),
+    fetch('../peace-pilgrim-events.geojson?v=' + VERSION).then(r => r.json())
   ]).then(([S, G]) => {
     const ev = G.features.map(f => Object.assign({ ll: f.geometry && f.geometry.coordinates }, f.properties)).filter(p => p.date_start);
     const mid = p => (t(p.date_start) + t(p.date_end || p.date_start)) / 2;

@@ -1,7 +1,7 @@
 // Peace Pilgrim map, step 3: evidence-styled dots, grouped places, legend, time filters, event list, play.
 (function () {
-  // bump VERSION (and the ?v= in index.html) when the files change, so browsers fetch the new copies
-  const VERSION = '20261214n';
+  // bump VERSION (and the ?v= in index.html, and VERSION in timeline/ and charts/) when the files change, so browsers fetch the new copies
+  const VERSION = '20261214o';
   const DATA_URL = '../peace-pilgrim-events.geojson?v=' + VERSION;
 
   const map = L.map('map', { zoomControl: false, worldCopyJump: true }).setView([39.5, -97], 4);
@@ -108,7 +108,7 @@
       const meta = [s.publication, s.date].filter(Boolean).map(esc).join(' · ');
       const head = esc(s.headline || `Source ${s.id}`);
       const link = s.url
-        ? `<a href="${esc(s.url)}" target="_blank" rel="noopener" aria-label="${head} (opens scan in a new tab)">${head}</a>`
+        ? `<a href="${esc(s.url)}" target="_blank" rel="noopener" aria-label="${head} (${/youtu\.?be|soundcloud/i.test(s.url) ? 'opens the recording' : 'opens the document'} in a new tab)">${head}</a>`
         : `<span class="pp-src-head">${head}</span> <span class="pp-src-meta">(no working link)</span>`;
       const k = kindOf(s);
       const kind = colorMode === 'source' && s.type ? `<span class="pp-src-kind" style="background:${KINDS[k].color}">${esc(KIND_SHORT[k])}</span> ` : '';

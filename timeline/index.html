@@ -140,6 +140,8 @@
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 
 <script>
+  // same as VERSION in map/map.js: bump both when the data changes, so browsers fetch the new copies
+  const VERSION = '20261214o';
 (function () {
   const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -223,14 +225,16 @@
     if (s) parts.push(`shoes: ${esc(s.text)} (reported ${ref(s)})`);
     return parts.length ? `<p class="ev-status">${parts.join(' · ')}</p>` : '';
   }
+// what a source link opens: a scanned page (PDF on peacepilgrim.org) or a recording
+  const opensWhat = url => /youtu\.?be|soundcloud/i.test(url || '') ? 'opens the recording in a new tab' : 'opens the document in a new tab';
   function sourcesHtml(p) {
     const items = (p.sources || []).map(s => {
-      const head = esc(s.headline || `Clipping ${s.id}`);
+      const head = esc(s.headline || `Source ${s.id}`);
       const meta = [s.publication, s.date].filter(Boolean).map(esc).join(' · ');
-      const link = s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${head}<span class="sr-only"> (opens the scan in a new tab)</span></a>` : `${head} <span class="m">(no working link)</span>`;
+      const link = s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${head}<span class="sr-only"> (${opensWhat(s.url)})</span></a>` : `${head} <span class="m">(no working link)</span>`;
       return `<li>${link} <span class="m">${meta}${meta ? ' · ' : ''}#${esc(s.id)}</span></li>`;
     }).join('');
-    return items ? `<ul class="ev-src" aria-label="Clippings">${items}</ul>` : '';
+    return items ? `<ul class="ev-src" aria-label="Sources">${items}</ul>` : '';
   }
 
   function entryHtml(p) {
@@ -407,8 +411,8 @@
   }
 
   Promise.all([
-    fetch('../peace-pilgrim-events.geojson').then(r => r.json()),
-    fetch('../peace-pilgrim-status.json').then(r => r.ok ? r.json() : null).catch(() => null)
+    fetch('../peace-pilgrim-events.geojson?v=' + VERSION).then(r => r.json()),
+    fetch('../peace-pilgrim-status.json?v=' + VERSION).then(r => r.ok ? r.json() : null).catch(() => null)
   ]).then(([geo, status]) => {
     if (status) STATUS = { miles: status.miles || [], shoes: status.shoes || [] };
     const events = geo.features
