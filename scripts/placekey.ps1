@@ -52,6 +52,14 @@ $script:PlaceOverrides = @{
   'Great Smoky Mountains' = 'Cherokee, North Carolina, USA|region'
   'Conowingo Dam - Chesapeake Bay Bridge - Annapolis' = 'Conowingo, Maryland, USA|city (first of several)'
   'Oklahoma' = 'Oklahoma, USA|state'
+  'Colorado' = 'Colorado, USA|state'
+  'Wyoming' = 'Wyoming, USA|state'
+  'West Virginia' = 'West Virginia, USA|state'
+  'Georgia' = 'Georgia, USA|state'
+  'South Carolina' = 'South Carolina, USA|state'
+  'Tennessee' = 'Tennessee, USA|state'
+  'Thousand Springs (Hagerman)' = 'Hagerman, Idaho, USA|city'
+  'Canterbury Shaker Village' = 'Canterbury Shaker Village, New Hampshire, USA|landmark'
 }
 
 function Get-PlaceKey($city, $state, $country) {

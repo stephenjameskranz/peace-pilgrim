@@ -307,12 +307,41 @@ Through the 48 states in five years, going where invited:
 
 ---
 
+## Second batch of map events (added later in Dec 2026)
+
+These come from the same newsletters. Most have years inferred from route order, so they are **Probable** unless she names the place in a dated walk. State-level events are drawn at the state's centre.
+
+| Event | Place | Window | Certainty | Source | Why this date |
+|---|---|---|---|---|---|
+| E0462 | Colorado (state) | May 15 – Jul 15, 1960 | Probable | 291 | Between Farmington NM (May 1960) and Mitchell SD (Aug 25, 1960) |
+| E0463 | Wyoming (state) | Jun 15 – Aug 20, 1960 | Probable | 291 | Same |
+| E0464 | Thousand Springs (Hagerman), ID | Aug 18–24, 1959 | Probable | 291 | On the Boise – Twin Falls road, after Boise Aug 17 |
+| E0465 | Los Angeles, CA | Apr 12 – May 5, 1959 | Known place / approx. date | 289 | End of the California oval; after Orange, before Salem OR |
+| E0466 | Fort Worth, TX | Dec 25, 1960 | Probable | 293 | Christmas in Fort Worth; the Texas walk began there mid-Dec 1960 |
+| E0467 | Laredo, TX | Dec 15, 1960 – Mar 6, 1961 | Known place / approx. date | 293 | Named in the Texas walk |
+| E0468–E0471 | Socorro, Portales, Roswell, Carlsbad, NM | Feb 20 – May 15, 1960 | Known place / approx. date | 292 | Named visits in the 1960 New Mexico walk; order not given |
+| E0472 | West Virginia (state) | Jul 15 – Aug 31, 1962 | Probable | 298 | Between Kentucky (summer) and Michigan (September) |
+| E0473 | Georgia (state) | Feb 10 – Mar 15, 1963 | Probable | 295 | After Bay St. Louis MS (Feb 9), before New York (April) |
+| E0474 | South Carolina (state) | Feb 20 – Mar 31, 1963 | Probable | 295 | Same |
+| E0475 | Canterbury Shaker Village, NH | Jun 10 – Aug 31, 1963 | Probable | 296 | Between New York City (June) and Pennsylvania (Sept); year not stated |
+| E0476 | Tennessee (state) | Jan 15 – Feb 29, 1964 | Probable | 298 | Before the North Carolina walk ended in the Smokies |
+
+Also **E0227 Phoenix** (Nov 1959) was upgraded to Known place / approx. date: newsletter #10 confirms "a good stay in Phoenix".
+
+**Left off the map on purpose:**
+- New Orleans Christmas Day (year unknown);
+- the Episcopal convent on the Hudson (not named);
+- Kansas, Nebraska and Missouri visits (no dates);
+- the sixth-route state plan (a plan, not a record).
+
+---
+
 ## Open questions collected
 
 1. **El Cajon 1953:** Jan 27 (inferred from her letter) or Jan 20 (the old estimate)? A full copy of clipping 009 would settle it.
 2. **New Orleans Christmas Day:** 1955 or 1957?
-3. **Fort Worth Christmas:** most likely 1960.
-4. **Colorado and Wyoming walk:** probably summer 1960.
-5. **Shaker visit, Canterbury NH:** 1963?
-6. **Fourth route:** she says it took three years and ended in 1968. The map's 4th-pilgrimage button starts Nov 1964. Was 1965 a gap year, as she implies?
+3. **Fort Worth Christmas:** placed at 1960 (E0466, Probable).
+4. **Colorado and Wyoming walk:** placed in summer 1960 (E0462, E0463, Probable).
+5. **Shaker visit, Canterbury NH:** placed in summer 1963 (E0475, Probable); the year is not stated.
+6. **Fourth route:** resolved. The map now uses 1966–68, with 1965 between pilgrimages.
 7. **Dothan, Alabama:** Christmas 1962 (inferred).
