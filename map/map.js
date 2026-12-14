@@ -55,6 +55,43 @@
   const sizeOf = p => ({ cls: 's-week', z: (CERTAINTY[p.certainty] || CERTAINTY['Probable']).rank * 100 });
   const placeOf = p => [p.city, p.state_province, p.country && p.country !== 'USA' ? p.country : ''].filter(Boolean).join(', ');
 
+  // alternate colouring: where the information came from (record_type of each source)
+  // colours checked for colour-blind separation (dataviz validator, all pairs pass)
+  const KINDS = {
+    clip: { color: '#1fa67a', label: 'Newspaper clippings' },
+    own: { color: '#a3162c', label: 'Her own newsletters, letters and notes' },
+    other: { color: '#c026d3', label: 'Other: magazines, other groups’ newsletters, radio, a brochure' }
+  };
+  const KIND_ORDER = ['clip', 'own', 'other'];
+  const kindOf = type => /^Her own|Typed notes of a talk/i.test(type || '') ? 'own'
+    : /Newspaper|Wire|Death report|Posthumous|Undated photo/i.test(type || '') ? 'clip' : 'other';
+  const KIND_SHORT = { clip: 'clipping', own: 'her own', other: 'other' };
+  const kindsOf = events => KIND_ORDER.filter(k => events.some(p => (p.sources || []).some(s => kindOf(s.type) === k)));
+  // certainty -> shade: Known full colour, approximate date pastel, probable faded
+  const LEVEL = { 3: { cls: 'lv-known', mix: 0 }, 2: { cls: 'lv-approx', mix: .5 }, 1: { cls: 'lv-probable', mix: .75 } };
+  const tint = (hex, a) => {
+    const n = parseInt(hex.slice(1), 16), ch = [n >> 16, (n >> 8) & 255, n & 255].map(c => Math.round(c + (255 - c) * a));
+    return '#' + ch.map(c => c.toString(16).padStart(2, '0')).join('');
+  };
+  function srcBg(kinds, mix) {
+    const cs = (kinds.length ? kinds : ['other']).map(k => tint(KINDS[k].color, mix));
+    if (cs.length === 1) return cs[0];
+    const step = 100 / cs.length;
+    return `linear-gradient(90deg, ${cs.map((c, i) => `${c} ${(i * step).toFixed(1)}% ${((i + 1) * step).toFixed(1)}%`).join(', ')})`;
+  }
+  let colorMode = 'certainty';
+  // classes and inline style for a dot or swatch covering these events, coloured by the current mode
+  function paint(events, ring) {
+    const rank = Math.max(...events.map(p => certOf(p).rank));
+    const best = events.find(p => certOf(p).rank === rank);
+    if (colorMode !== 'source') return { cls: `${certOf(best).cls}${ring ? ' ring' : ''}`, style: '' };
+    const lv = LEVEL[rank];
+    // a thin ring needs more colour than a filled dot to stay visible on the map
+    const mix = ring ? lv.mix * 0.7 : lv.mix;
+    return { cls: `src ${lv.cls}${ring ? ' ring' : ''}`, style: `--src-bg:${srcBg(kindsOf(events), mix)}` };
+  }
+  const kindsLabel = events => kindsOf(events).map(k => KIND_SHORT[k]).join(' and ');
+
   // ---------- popup content ----------
   function detailHtml(p, backTo) {
     const cert = certOf(p);
@@ -64,7 +101,9 @@
       const link = s.url
         ? `<a href="${esc(s.url)}" target="_blank" rel="noopener" aria-label="${head} (opens scan in a new tab)">${head}</a>`
         : `<span class="pp-src-head">${head}</span> <span class="pp-src-meta">(no working link)</span>`;
-      return `<li>${link}<div class="pp-src-meta">${meta}${meta ? ' · ' : ''}#${esc(s.id)}</div></li>`;
+      const k = kindOf(s.type);
+      const kind = colorMode === 'source' && s.type ? `<span class="pp-src-kind" style="background:${KINDS[k].color}">${esc(KIND_SHORT[k])}</span> ` : '';
+      return `<li>${link}<div class="pp-src-meta">${kind}${meta}${meta ? ' · ' : ''}#${esc(s.id)}</div></li>`;
     }).join('');
     return `
       ${backTo ? `<button type="button" class="pp-back">← All ${backTo} events here</button>` : ''}
@@ -122,9 +161,9 @@
 
   function listHtml(group) {
     const items = group.map((p, i) => {
-      const cert = certOf(p);
+      const cert = certOf(p), pt = paint([p], isApproxPlace(p));
       return `<li><button type="button" class="pp-item" data-i="${i}">
-          <span class="pp-swatch ${cert.cls} ${isApproxPlace(p) ? 'ring' : ''}" aria-hidden="true"></span>
+          <span class="pp-swatch ${pt.cls}" style="${pt.style}" aria-hidden="true"></span>
           <span class="pp-item-body"><span class="pp-item-date">${esc(formatRange(p.date_start, p.date_end))}</span>
           <span class="pp-item-text">${esc(p.activity || '')}</span></span>
           <span class="sr-only">. ${esc(cert.label)}</span>
@@ -140,18 +179,18 @@
   function dotIcon(group) {
     const p = group[0];
     if (group.length === 1) {
-      const c = certOf(p), s = sizeOf(p);
+      const s = sizeOf(p), pt = paint([p], isApproxPlace(p));
       return L.divIcon({
         className: 'pp-marker', iconSize: [28, 28], iconAnchor: [14, 14], popupAnchor: [0, -8],
-        html: `<span class="pp-dot ${c.cls} ${s.cls} ${isApproxPlace(p) ? 'ring' : ''}"></span>`
+        html: `<span class="pp-dot ${pt.cls} ${s.cls}" style="${pt.style}"></span>`
       });
     }
     // several events at one point: numbered dot in the colour of the strongest evidence
-    const best = group.reduce((a, b) => certOf(b).rank > certOf(a).rank ? b : a);
-    const allApprox = group.every(isApproxPlace);
+    // (by source: every kind of source among the events, shaded by the strongest certainty)
+    const pt = paint(group, group.every(isApproxPlace));
     return L.divIcon({
       className: 'pp-marker', iconSize: [30, 30], iconAnchor: [15, 15], popupAnchor: [0, -10],
-      html: `<span class="pp-dot pp-count ${certOf(best).cls} ${allApprox ? 'ring' : ''}">${group.length}</span>`
+      html: `<span class="pp-dot pp-count ${pt.cls}" style="${pt.style}">${group.length}</span>`
     });
   }
 
@@ -160,7 +199,8 @@
     if (group.length > 1) {
       return `${placeOf(p)}: ${group.length} events, ${formatRange(group[0].date_start, group[group.length - 1].date_end)}. Open list.`;
     }
-    return `${formatRange(p.date_start, p.date_end)}, ${placeOf(p)}. ${certOf(p).label}${isApproxPlace(p) ? ', approximate point' : ''}. Open details.`;
+    const from = colorMode === 'source' ? ` Source: ${kindsLabel([p])}.` : '';
+    return `${formatRange(p.date_start, p.date_end)}, ${placeOf(p)}. ${certOf(p).label}${isApproxPlace(p) ? ', approximate point' : ''}.${from} Open details.`;
   }
 
   // Keep popups clear of the intro panel: on wide screens reserve its width on the left, on narrow screens its height at the top
@@ -261,12 +301,25 @@
     div.innerHTML = `
       <details open>
         <summary>How to read the dots</summary>
+        <div class="lg-cert">
         <div class="lg-h">Color: certainty of time and place</div>
         <ul>
           <li><span class="pp-dot c-known s-week"></span>Known: a source places her there then</li>
           <li><span class="pp-dot c-approx s-week"></span>Known place, approximate date</li>
           <li><span class="pp-dot c-probable s-week"></span>Probable: on a reported or planned route</li>
         </ul>
+        </div>
+        <div class="lg-src" hidden>
+        <div class="lg-h">Color: where the information comes from</div>
+        <ul>
+          ${KIND_ORDER.map(k => `<li><span class="pp-dot src lv-known s-week" style="--src-bg:${KINDS[k].color}"></span>${esc(KINDS[k].label)}</li>`).join('')}
+          <li><span class="pp-dot src lv-known s-week" style="--src-bg:${srcBg(['clip', 'own'], 0)}"></span>Split: more than one kind of source</li>
+        </ul>
+        <div class="lg-h">Shade: certainty of time and place</div>
+        <ul>
+          ${[[3, 'Known'], [2, 'Known place, approximate date'], [1, 'Probable']].map(([r, t]) => `<li><span class="pp-dot src ${LEVEL[r].cls} s-week" style="--src-bg:${srcBg(['clip'], LEVEL[r].mix)}"></span>${t}</li>`).join('')}
+        </ul>
+        </div>
         <div class="lg-h">Shape: how exact the place is</div>
         <ul>
           <li><span class="pp-dot c-approx s-week"></span>Town or site</li>
@@ -394,6 +447,14 @@
   }
   showPathEl.addEventListener('change', () => render());
 
+  // dot colour: by certainty (default) or by kind of source
+  function readColorMode() {
+    colorMode = (document.querySelector('input[name="color-mode"]:checked') || {}).value || 'certainty';
+    document.querySelector('.pp-legend .lg-cert').hidden = colorMode === 'source';
+    document.querySelector('.pp-legend .lg-src').hidden = colorMode !== 'source';
+  }
+  document.querySelectorAll('input[name="color-mode"]').forEach(r => r.addEventListener('change', () => { readColorMode(); render(); }));
+
   // ---------- event list: a toggle, closed by default ----------
   const listToggle = document.getElementById('list-toggle');
   listToggle.addEventListener('click', () => {
@@ -429,9 +490,9 @@
 
     listCount.textContent = `${shown.length} of ${allEvents.length}`;
     listEl.innerHTML = shown.map(p => {
-      const cert = certOf(p);
+      const cert = certOf(p), pt = paint([p], isApproxPlace(p));
       return `<li><button type="button" class="ev" data-id="${esc(p.event_id)}">
-          <span class="pp-swatch ${cert.cls} ${isApproxPlace(p) ? 'ring' : ''}" aria-hidden="true"></span>
+          <span class="pp-swatch ${pt.cls}" style="${pt.style}" aria-hidden="true"></span>
           <span class="ev-body">
             <span class="ev-date">${esc(formatRange(p.date_start, p.date_end))}</span>
             <span class="ev-place">${esc(placeOf(p))}</span>
@@ -483,6 +544,7 @@
       allEvents = data.features
         .map(f => Object.assign({ __coords: f.geometry.coordinates }, f.properties))
         .sort((a, b) => a.date_start.localeCompare(b.date_start) || a.event_id.localeCompare(b.event_id));
+      readColorMode();   // a browser may restore the radio after a reload
       render();
       // first view: the lower 48 states, framed in the part of the map not covered by the sidebar
       const pad = panelPadding();

@@ -116,6 +116,21 @@ p, li, .pp-item-text, .pp-src-meta, .pp-note, .pp-activity, .lede, .credit { tex
 }
 .pp-dot.pp-count.c-probable { color: var(--ink); }
 .pp-dot.pp-count.ring { color: var(--ink); }
+/* alternate colouring: by kind of source (--src-bg is set per dot; split dots have more than one kind) */
+.pp-dot.src, .pp-swatch.src { background: var(--src-bg); }
+.pp-dot.src.lv-approx, .pp-dot.src.lv-probable,
+.pp-swatch.src.lv-approx, .pp-swatch.src.lv-probable { border-color: #fff; box-shadow: 0 0 0 1px rgba(0,0,0,.45); }
+.pp-dot.src.ring, .pp-swatch.src.ring {
+  background: var(--src-bg); border-color: transparent; border-style: solid; box-shadow: none;
+  -webkit-mask: radial-gradient(circle closest-side, transparent calc(100% - 3px), #000 calc(100% - 2.5px));
+          mask: radial-gradient(circle closest-side, transparent calc(100% - 3px), #000 calc(100% - 2.5px));
+}
+.pp-dot.pp-count.src { color: #fff; text-shadow: 0 0 2px rgba(0,0,0,.5); }
+.pp-dot.pp-count.src.lv-approx, .pp-dot.pp-count.src.lv-probable { color: var(--ink); text-shadow: none; }
+.pp-dot.pp-count.src.ring { -webkit-mask: none; mask: none; background: #fff; border: 2.5px solid transparent;
+  background: linear-gradient(#fff, #fff) padding-box, var(--src-bg) border-box; color: var(--ink); text-shadow: none; }
+.pp-legend .lg-src[hidden], .pp-legend .lg-cert[hidden] { display: none; }
+.pp-src-kind { display: inline-block; font-size: 11px; padding: 0 5px; border-radius: 3px; color: #fff; vertical-align: 1px; }
 /* hover, keyboard focus, selected */
 .pp-marker:hover .pp-dot { transform: scale(1.2); }
 .pp-marker:focus-visible .pp-dot, .pp-marker.is-selected .pp-dot {

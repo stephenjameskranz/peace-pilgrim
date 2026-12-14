@@ -1,5 +1,5 @@
 # Writes peace-pilgrim-events.geojson (one point per geocoded event) for the web map.
-# Each feature carries its event fields plus a "sources" list (id, date, headline, publication, place, url).
+# Each feature carries its event fields plus a "sources" list (id, date, headline, publication, place, url, type = record_type).
 param($root = (Split-Path $PSScriptRoot -Parent))
 $src = @{}
 Import-Csv "$root\peace-pilgrim-sources.csv" | ForEach-Object { $src[$_.id] = $_ }
@@ -12,7 +12,7 @@ $features = foreach ($e in $ev) {
       $s = $src[$id]
       if ($s) {
         $place = (@($s.city, $s.state_province) | Where-Object { $_ }) -join ' '
-        [ordered]@{ id = $id; date = $s.date; headline = $s.headline; publication = $s.publication; place = $place; url = $s.source_url }
+        [ordered]@{ id = $id; date = $s.date; headline = $s.headline; publication = $s.publication; place = $place; url = $s.source_url; type = $s.record_type }
       } else { [ordered]@{ id = $id } }
     }
   )
