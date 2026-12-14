@@ -50,6 +50,13 @@ Machine transcripts mishear names. Where a name matters (Rockford, Forest Lane),
 
 - **New Port Richey, Florida, Unity Church, 1973** (112 pages). Several mornings of talks and questions, plus a local radio broadcast one morning. Dated by the news she mentions: the Vietnam cease-fire is in place, the US is "still bombing Laos and Cambodia", and a questioner says a Laos cease-fire is on the verge (signed February 21, 1973). So about **February 15–21, 1973** (E0486). She has been a wanderer for 20 years; her mail is forwarded from Cologne, New Jersey, and her forwarder knows her stops through the end of November. She mentions speaking to a class at the University of Tampa (undated).
 - **Whittier, California, January 13, 1979** (38 pages). A conversation in the back yard of John and Ann Rush, with Webster Cotten (the Cal State LA teacher) present. 41 years since her change, 26 years on pilgrimage (E0487). Ann had taken her one muddy Saturday morning to a viewpoint over Los Angeles and the snow-capped mountains.
+- **Interviews with her sister Helene Young, about 1993** (28 pages; filmed for *The Spirit of Peace*). Family background, mostly undated for the map:
+  - The family lived in a township outside **Egg Harbor City, NJ**, where their ancestors had settled; Mildred went to the small Egg Harbor High School and was active in the local Grange. She was six and a half years older than Helene and two years older than their brother Alfred.
+  - She **graduated from high school in 1926** and went straight to work at the **Liberty Glass Works**; a year or so before Prohibition ended (December 1933) she moved to the **Renault Winery**.
+  - Before the pilgrimage she lived for a time in **Philadelphia** and helped people at places "where people went for their health". Helene dates one visit by her son's birth in **1949**.
+  - Helene forwarded her mail from the start, and the small local post office kept forwarding it even after her death.
+  - She came home **whenever her route brought her to the East Coast**, and spent the visits at the typewriter answering mail, even on holidays.
+  - The last time the family saw her was their **mother's 97th birthday**, which was also the mother's last. The year is not given.
 
 ## Still to transcribe
 

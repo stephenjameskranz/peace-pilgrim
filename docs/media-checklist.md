@@ -155,4 +155,4 @@ From [Writings about Peace Pilgrim](https://www.peacepilgrim.org/writings-about-
 | [ ] | [ ] | Cal State University talk on spiritual growth, 1979 | [PDF](https://www.peacepilgrim.org/s/TRANSCRIPT-PPCalState-SpiritualGrowth1979.pdf) |
 | [x] | [ ] | Dallas Unity Church talks, 1980 (despite the title, the text is the 1979 Cal State LA class, i.e. the Spiritual Growth tape) | [PDF](https://www.peacepilgrim.org/s/TRANSCRIPT-PP-DallasChurches1980.pdf) |
 | [ ] | [ ] | "Fusion" TV interview, WIFR, 1981 | [PDF](https://www.peacepilgrim.org/s/TRANSCRIPT-PP-Fusion-INterview1981.pdf) |
-| [ ] | [ ] | Interviews with her sister Helene Young, 1993 (28 pages) | [PDF](https://www.peacepilgrim.org/s/TRANSCRIPT-HeleneYoungInterview1993.pdf) |
+| [x] | [ ] | Interviews with her sister Helene Young, 1993 (28 pages; notes in notes/recordings.md) | [PDF](https://www.peacepilgrim.org/s/TRANSCRIPT-HeleneYoungInterview1993.pdf) |
