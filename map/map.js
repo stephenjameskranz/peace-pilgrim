@@ -1,7 +1,7 @@
 // Peace Pilgrim map, step 3: evidence-styled dots, grouped places, legend, time filters, event list, play.
 (function () {
   // bump VERSION (and the ?v= in index.html) when the files change, so browsers fetch the new copies
-  const VERSION = '20261214';
+  const VERSION = '20261214b';
   const DATA_URL = '../peace-pilgrim-events.geojson?v=' + VERSION;
 
   const map = L.map('map', { zoomControl: false, worldCopyJump: true }).setView([39.5, -97], 4);
@@ -454,7 +454,27 @@
     colorMode = (document.querySelector('input[name="color-mode"]:checked') || {}).value || 'certainty';
     document.querySelector('.pp-legend .lg-cert').hidden = colorMode === 'source';
     document.querySelector('.pp-legend .lg-src').hidden = colorMode !== 'source';
+    kindFilterEl.hidden = colorMode !== 'source';
   }
+
+  // filter by kind of source (only while dots are coloured by source)
+  // an event stays if any of its sources is of a ticked kind
+  const kindFilterEl = document.getElementById('kind-filter');
+  const kindOn = { clip: true, own: true, other: true };
+  function buildKindFilter() {
+    kindFilterEl.insertAdjacentHTML('beforeend', KIND_ORDER.map(k => {
+      const n = allEvents.filter(p => kindsOf([p]).includes(k)).length;
+      return `<label class="toggle"><input type="checkbox" data-kind="${k}" checked>
+        <span class="pp-swatch src lv-known" style="--src-bg:${KINDS[k].color};margin-top:0" aria-hidden="true"></span>
+        <span>${esc(KINDS[k].label)} <span class="kind-n">(${n})</span></span></label>`;
+    }).join(''));
+    kindFilterEl.addEventListener('change', e => {
+      const k = e.target.dataset.kind; if (!k) return;
+      kindOn[k] = e.target.checked;
+      render();
+    });
+  }
+  const kindShown = p => colorMode !== 'source' || kindsOf([p]).some(k => kindOn[k]);
   document.querySelectorAll('input[name="color-mode"]').forEach(r => r.addEventListener('change', () => { readColorMode(); render(); }));
 
   // ---------- event list: a toggle, closed by default ----------
@@ -476,7 +496,7 @@
     map.closePopup();
     markerLayer.clearLayers();
     index = new Map();
-    const shown = allEvents.filter(overlaps);
+    const shown = allEvents.filter(p => overlaps(p) && kindShown(p));
 
     // group events that share a map point, keep each group in date order
     const groups = new Map();
@@ -502,7 +522,7 @@
           </span>
           <span class="sr-only">. ${esc(cert.label)}</span>
         </button></li>`;
-    }).join('') || '<li class="ev-empty">No documented events in this period.</li>';
+    }).join('') || `<li class="ev-empty">No documented events in this period${colorMode === 'source' && !KIND_ORDER.every(k => kindOn[k]) ? ' from the ticked kinds of source' : ''}.</li>`;
   }
 
   // open an event from the list: centre its dot and show its details
@@ -546,6 +566,7 @@
       allEvents = data.features
         .map(f => Object.assign({ __coords: f.geometry.coordinates }, f.properties))
         .sort((a, b) => a.date_start.localeCompare(b.date_start) || a.event_id.localeCompare(b.event_id));
+      buildKindFilter();
       readColorMode();   // a browser may restore the radio after a reload
       render();
       // first view: the lower 48 states, framed in the part of the map not covered by the sidebar
