@@ -46,6 +46,11 @@ Machine transcripts mishear names. Where a name matters (Rockford, Forest Lane),
 - **The young man who hit her.** In 1979 (Cal State LA) she calls it "the only time on my pilgrimage that I was ever hit". In December 1959 (Campbell House) she says she can look back on it "over a period of more than 10 years now", which would put it before 1949, before the pilgrimage. The two tellings disagree; the 1959 one is closer to the event. Both agree on the hike, the thunder shower, and the mother who had been beaten badly enough to go to hospital.
 - **Early-1953 desert stories.** The man in the parked car who "meant me no good" but could not touch her once she fell asleep, and the radio interviewer who asked what weapon she carried, both come from the desert crossing at the start of the pilgrimage (January–March 1953).
 
+## FoPP's published transcripts with no recording online
+
+- **New Port Richey, Florida, Unity Church, 1973** (112 pages). Several mornings of talks and questions, plus a local radio broadcast one morning. Dated by the news she mentions: the Vietnam cease-fire is in place, the US is "still bombing Laos and Cambodia", and a questioner says a Laos cease-fire is on the verge (signed February 21, 1973). So about **February 15–21, 1973** (E0486). She has been a wanderer for 20 years; her mail is forwarded from Cologne, New Jersey, and her forwarder knows her stops through the end of November. She mentions speaking to a class at the University of Tampa (undated).
+- **Whittier, California, January 13, 1979** (38 pages). A conversation in the back yard of John and Ann Rush, with Webster Cotten (the Cal State LA teacher) present. 41 years since her change, 26 years on pilgrimage (E0487). Ann had taken her one muddy Saturday morning to a viewpoint over Los Angeles and the snow-capped mountains.
+
 ## Still to transcribe
 
 *The Spirit of Peace* is done (above). *An American Sage* and the talks by others are queued. They are about her rather than by her, so they are less likely to add map points.

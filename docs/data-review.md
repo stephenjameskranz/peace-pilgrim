@@ -100,9 +100,15 @@ The clippings themselves explain these, so they stay as they are:
 - **Cal State Los Angeles, 1979** (E0481). She says she has been walking 26 years. The "Spiritual Growth" tape and the YouTube "college class" video are the same class.
 - **Salt Lake City, May 1955** (E0482). The tape says it was recorded there in 1955, at 5,700 miles, which places it between Cheyenne and Tacoma.
 - **San Jacinto, California, late December 1959** (E0483). The "Campbell House" tape: a Spiritual Mobilization group, at 15,300 miles (the same figure as Santa Monica that month). It removes the review's only "doubles back" flag.
-- **Dallas, early 1981** (E0484). Forest Lane Unity Church, during the Texas and Louisiana winter tour.
+- **Dallas, late January – February 1981** (E0484). Forest Lane Unity Church, during the Texas and Louisiana winter tour. She speaks of the Iran hostages as just released (January 20, 1981). A second talk on the tape is from 1980; it is noted on the Dallas plan events (E0391, E0394) but does not say which visit, so they stay Probable.
 
-**Counts:** Known 206 → 199, Known place / approx. date 173 → 215, Probable 96 → 70 (484 events; 483 on the map).
+Added from FoPP's published transcripts (no recording online):
+
+- **New Port Richey, Florida, about February 15–21, 1973** (E0486, source 313). Several mornings of talks at the Unity Church. She speaks of the Vietnam cease-fire, and a questioner says a Laos cease-fire is on the verge; it was signed on February 21, 1973. This fills the gap between Southern California (January) and Grass Valley (May).
+- **Whittier, California, January 13, 1979** (E0487, source 314). A back-yard conversation at the home of John and Ann Rush. Webster Cotten, whose Cal State LA class is on the Spiritual Growth tape, is there, so the Cal State LA window (E0481) now starts in January 1979.
+- FoPP's "Dallas Churches Audio – 1980" transcript turned out to be the text of the 1979 Cal State LA class, so it is not evidence for Dallas in 1980.
+
+**Counts:** Known 206 → 200, Known place / approx. date 173 → 216, Probable 96 → 70 (486 events; 485 on the map).
 
 **Still open:** all twelve items from the first review are now settled (items 2 and 3 were applied after the 1970–81 reading; item 6, Medicine Hat, now has a window of May 29 – June 5, 1957, since the clipping's order can't be walked). One event, the 1952 Appalachian Trail hike (E0002), has no map point. The Spokane-to-Helena walk (E0212) is plotted at Spokane, its starting point.
 

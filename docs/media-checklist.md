@@ -150,9 +150,9 @@ From [Writings about Peace Pilgrim](https://www.peacepilgrim.org/writings-about-
 | [ ] | [ ] | Last radio interview, Knox IN, July 6, 1981 | [PDF](https://www.peacepilgrim.org/s/TRANSCRIPT-PPLast-Interview1981.pdf) |
 | [ ] | [ ] | Salt Lake City talk, 1955 | [PDF](https://www.peacepilgrim.org/s/TRANSCRIPT-Salt-Lake-City-1955.pdf) |
 | [ ] | [ ] | Campbell House talk, San Jacinto CA, 1959 | [PDF](https://www.peacepilgrim.org/s/TRANSCRIPT-CampbellHouse-1959.pdf) |
-| [ ] | [ ] | Port Richey FL, Unity Church talks, 1973 (112 pages, no recording) | [PDF](https://www.peacepilgrim.org/s/TRANSCRIPT_-Unity-Church-PortRichieFL-1973.pdf) |
-| [ ] | [ ] | Whittier CA back-yard conversations, c. 1979 (38 pages, no recording) | [PDF](https://www.peacepilgrim.org/s/TRANSCRIPT-1979-Whittier-CA.pdf) |
+| [x] | [ ] | Port Richey FL, Unity Church talks, 1973 (112 pages, no recording; dated to about Feb 15–21, 1973: map E0486) | [PDF](https://www.peacepilgrim.org/s/TRANSCRIPT_-Unity-Church-PortRichieFL-1973.pdf) |
+| [x] | [ ] | Whittier CA back-yard conversations, January 13, 1979 (38 pages, no recording: map E0487) | [PDF](https://www.peacepilgrim.org/s/TRANSCRIPT-1979-Whittier-CA.pdf) |
 | [ ] | [ ] | Cal State University talk on spiritual growth, 1979 | [PDF](https://www.peacepilgrim.org/s/TRANSCRIPT-PPCalState-SpiritualGrowth1979.pdf) |
-| [ ] | [ ] | Dallas Unity Church talks, 1980 (despite the title, the text is the 1979 Cal State LA class, i.e. the Spiritual Growth tape) | [PDF](https://www.peacepilgrim.org/s/TRANSCRIPT-PP-DallasChurches1980.pdf) |
+| [x] | [ ] | Dallas Unity Church talks, 1980 (despite the title, the text is the 1979 Cal State LA class, i.e. the Spiritual Growth tape) | [PDF](https://www.peacepilgrim.org/s/TRANSCRIPT-PP-DallasChurches1980.pdf) |
 | [ ] | [ ] | "Fusion" TV interview, WIFR, 1981 | [PDF](https://www.peacepilgrim.org/s/TRANSCRIPT-PP-Fusion-INterview1981.pdf) |
 | [ ] | [ ] | Interviews with her sister Helene Young, 1993 (28 pages) | [PDF](https://www.peacepilgrim.org/s/TRANSCRIPT-HeleneYoungInterview1993.pdf) |
