@@ -82,12 +82,12 @@ The clippings themselves explain these, so they stay as they are:
 | Plan dated before the article that announces it | 8, all fine: these are confirmed by later or retrospective articles (for example the 1992 Enid column) |
 | Known with a window over a week | 11, all stays the article states ("here for ten days") |
 | Same place, overlapping dates | 2, both real (Tucson arrival and arrest; two Oklahoma City items) |
-| Sources not cited by any event | 26: posthumous articles, general magazine features, her later newsletters and undated photos. Expected. |
+| Sources not cited by any event | 25: posthumous articles, general magazine features, her later newsletters and undated photos. Expected. |
 | Speed and route review (`scripts\review.ps1`) | 19 too fast, 0 doubles back, 5 date clashes. Each is a known ride (Mexico, Tacoma–Missoula, Butte–Boise, Salt Lake–Reno, Vermont–Los Angeles 1958, Hawaii, the Waterloo–Charles City lift in Iowa 1961) or a speaking-stop hop. The review now breaks ties between same-day events by ID, so its flags no longer change from run to run. |
 
 **What the audit changed:**
 
-- **Seven announced talks are now Probable, not Known.** Horsham 1954, Pasadena 1966, Seattle 1969, Coronado 1974, and Newfield, Atlantic City and Absecon 1977 rest only on an advance notice. Other planned stops were already Probable, so these now match.
+- **Six announced talks are now Probable, not Known.** Pasadena 1966, Seattle 1969, Coronado 1974, and Newfield, Atlantic City and Absecon 1977 rest only on an advance notice. Other planned stops were already Probable, so these now match. A seventh, Horsham 1954, stays Known: a Doylestown paper (072) reported afterwards that she had spoken there.
 - **Fifteen source dates fixed** in the new `data/source_fixes.csv`, which the build applies. The index date or place was wrong, and the clipping itself shows the right one. The biggest: Windsor (115) is September 26, 1957, not January 26; the Winnipeg article (202) is 1957, not 1973; the Fort Worth entry (152) is the Tyler paper of December 3, 1960; the "Johnson, MS" clipping (096) is the Jackson Clarion-Ledger.
 - The definition of Probable (in the build, README and map legend) now reads: a planned stop or announced talk that no later source confirms, or a stop inferred from route order.
 
@@ -101,7 +101,7 @@ The clippings themselves explain these, so they stay as they are:
 - **San Jacinto, California, late December 1959** (E0483). The "Campbell House" tape: a Spiritual Mobilization group, at 15,300 miles (the same figure as Santa Monica that month). It removes the review's only "doubles back" flag.
 - **Dallas, early 1981** (E0484). Forest Lane Unity Church, during the Texas and Louisiana winter tour.
 
-**Counts:** Known 206 → 198, Known place / approx. date 173 → 214, Probable 96 → 71 (483 events; 482 on the map).
+**Counts:** Known 206 → 199, Known place / approx. date 173 → 214, Probable 96 → 70 (483 events; 482 on the map).
 
 **Still open:** all twelve items from the first review are now settled (items 2 and 3 were applied after the 1970–81 reading; item 6, Medicine Hat, now has a window of May 29 – June 5, 1957, since the clipping's order can't be walked). One event, the 1952 Appalachian Trail hike (E0002), has no map point. The Spokane-to-Helena walk (E0212) is plotted at Spokane, its starting point.
 

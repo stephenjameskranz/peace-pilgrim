@@ -1,7 +1,7 @@
 // Peace Pilgrim map, step 3: evidence-styled dots, grouped places, legend, time filters, event list, play.
 (function () {
   // bump VERSION (and the ?v= in index.html) when the files change, so browsers fetch the new copies
-  const VERSION = '20261214h';
+  const VERSION = '20261214i';
   const DATA_URL = '../peace-pilgrim-events.geojson?v=' + VERSION;
 
   const map = L.map('map', { zoomControl: false, worldCopyJump: true }).setView([39.5, -97], 4);
