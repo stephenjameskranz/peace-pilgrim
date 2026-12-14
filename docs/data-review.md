@@ -54,7 +54,7 @@ The clippings themselves explain these, so they stay as they are:
   - **Cumberland, MD** (E0050) narrowed to Nov 1–6, 1953 (item 4).
   - **Tacoma, WA** (E0089) narrowed to May 28 – Jun 1, 1955 (item 7). The Missoula clipping says she rode Tacoma → Missoula, arriving Thu Jun 2.
   - **Mississippi, January 1956** (item 5): the nights reordered by geography. Port Gibson is now Sat Jan 7 and Vicksburg Sun Jan 8, both marked approximate. This removes the 101-km-in-a-day flag.
-  - **Not yet applied:** Alice TX and Yankton SD. Those years haven't been re-read yet.
+  - **Applied after the 1970–81 close reading:** Alice, TX (E0347) moved to Feb 6–11, 1976, after Edinburg (item 2). Yankton, SD (E0387) moved to Aug 20 – Sep 30, 1980, after Hawaii and Bismarck (item 3).
   - **Stamps, AR (item 1) withdrawn:** the 1962 re-reading shows I misread the clipping. It says this visit was her *first* swing through Stamps, so the 1962 date stands. The jump to Fort Wayne was a ride between states.
 
 ## Firming pass and audit, December 13, 2026
@@ -83,7 +83,7 @@ The clippings themselves explain these, so they stay as they are:
 | Known with a window over a week | 11, all stays the article states ("here for ten days") |
 | Same place, overlapping dates | 2, both real (Tucson arrival and arrest; two Oklahoma City items) |
 | Sources not cited by any event | 26: posthumous articles, general magazine features, her later newsletters and undated photos. Expected. |
-| Speed and route review (`scripts\review.ps1`) | 20 too fast, 0 doubles back, 5 date clashes. Each is a known ride (Mexico, Tacoma–Missoula, Butte–Boise, Salt Lake–Reno, Vermont–Los Angeles 1958, Hawaii, the Waterloo–Charles City lift in Iowa 1961) or a speaking-stop hop. The review now breaks ties between same-day events by ID, so its flags no longer change from run to run. |
+| Speed and route review (`scripts\review.ps1`) | 19 too fast, 0 doubles back, 5 date clashes. Each is a known ride (Mexico, Tacoma–Missoula, Butte–Boise, Salt Lake–Reno, Vermont–Los Angeles 1958, Hawaii, the Waterloo–Charles City lift in Iowa 1961) or a speaking-stop hop. The review now breaks ties between same-day events by ID, so its flags no longer change from run to run. |
 
 **What the audit changed:**
 
@@ -101,9 +101,9 @@ The clippings themselves explain these, so they stay as they are:
 - **San Jacinto, California, late December 1959** (E0483). The "Campbell House" tape: a Spiritual Mobilization group, at 15,300 miles (the same figure as Santa Monica that month). It removes the review's only "doubles back" flag.
 - **Dallas, early 1981** (E0484). Forest Lane Unity Church, during the Texas and Louisiana winter tour.
 
-**Counts:** Known 206 → 199, Known place / approx. date 173 → 213, Probable 96 → 71 (483 events; 482 on the map).
+**Counts:** Known 206 → 198, Known place / approx. date 173 → 214, Probable 96 → 71 (483 events; 482 on the map).
 
-**Still open:** Alice, TX (item 2) and Yankton, SD (item 3) need the clippings re-read for a date. One event, the 1952 Appalachian Trail hike (E0002), has no map point. The Spokane-to-Helena walk (E0212) is plotted at Spokane, its starting point.
+**Still open:** all twelve items from the first review are now settled (items 2 and 3 were applied after the 1970–81 reading; item 6, Medicine Hat, now has a window of May 29 – June 5, 1957, since the clipping's order can't be walked). One event, the 1952 Appalachian Trail hike (E0002), has no map point. The Spokane-to-Helena walk (E0212) is plotted at Spokane, its starting point.
 
 ## Patterns worth knowing
 
