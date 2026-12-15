@@ -82,8 +82,16 @@
   .tu-pics figcaption { font-size: 12px; color: var(--ink-2); text-align: center; margin-top: 2px; }
   .tu-h { font-size: 16px; font-weight: 600; margin: 26px 0 0; }
   .tu-h + .sub { margin-top: 4px; }
-  .tu-group { font-size: 12px; font-weight: 600; fill: var(--ink); }
-  .tu-rule { stroke: var(--rule); stroke-width: 1; }
+  .tu-h + .chart { margin-top: 8px; }
+  .tu-yr { display: grid; grid-template-columns: 64px 3fr 2fr; gap: 14px; padding: 12px 0; border-top: 1px solid var(--rule); }
+  .tu-yr h4 { margin: 0; font-size: 14px; }
+  .tu-yr > div { display: flex; flex-wrap: wrap; gap: 12px 10px; align-content: flex-start; min-width: 0; }
+  .tu-yh { font-size: 12px; font-weight: 600; border-top: 0; padding: 4px 0; position: sticky; top: 0; background: var(--paper); z-index: 1; }
+  .tu-yr figure { margin: 0; width: 112px; }
+  .tu-yr img { display: block; width: 112px; height: 124px; object-fit: contain; object-position: left bottom; border-radius: 3px; }
+  .tu-yr figcaption { font-size: 12px; line-height: 1.35; color: var(--ink-2); margin-top: 4px; overflow-wrap: anywhere; }
+  .tu-none { font-size: 12px; color: var(--ink-2); }
+  @media (max-width: 640px) { .tu-yr { grid-template-columns: 1fr 1fr; } .tu-yr h4 { grid-column: 1 / -1; } .tu-yh span:first-child { display: none; } }
   .tu-card h3 { margin: 0 0 2px; font-size: 14px; font-weight: 600; }
   .tu-card .yrs { font-size: 12px; color: var(--ink-3); margin: 0 0 6px; }
   .tu-card ul { margin: 0; padding-left: 16px; font-size: 13px; line-height: 1.45; color: var(--ink-2); }
@@ -107,7 +115,6 @@
   <section aria-labelledby="tunic-h" id="tunic">
     <h2 id="tunic-h">Her tunic, year by year</h2>
     <p class="sub">The front always read PEACE PILGRIM, but the lettering changed over the years. The back changed its wording five times, following her goals. Together they can date a photo to within a few years. Each bar runs from the first to the last dated sighting of that wording or lettering. The hatched stretch before it is when the change happened: after the last sighting of the old one and before the first sighting of the new one. Every mark is a dated newspaper clipping or a dated photo from Friends of Peace Pilgrim (FoPP). Hover over a mark, or open the tables below, to see the source.</p>
-    <div class="chart" id="tunic-chart"></div>
     <ul class="key" aria-label="How to read the marks">
       <li><svg viewBox="0 0 26 18" aria-hidden="true"><circle class="dot" cx="13" cy="9" r="4.5"/></svg>Clipping photo shows it</li>
       <li><svg viewBox="0 0 26 18" aria-hidden="true"><circle class="dot est" cx="13" cy="9" r="4"/></svg>Clipping text quotes or describes it</li>
@@ -115,11 +122,14 @@
       <li><svg viewBox="0 0 26 18" aria-hidden="true"><line class="err" x1="2" y1="9" x2="24" y2="9"/><circle class="dot est" cx="13" cy="9" r="4"/></svg>Known only to the year or month</li>
       <li><svg viewBox="0 0 26 18" aria-hidden="true"><rect x="1" y="4" width="24" height="10" fill="url(#tu-hatch-key)"/><defs><pattern id="tu-hatch-key" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="5" height="5" fill="#eef3fd"/><line x1="0" y1="0" x2="0" y2="5" stroke="#9db8ea" stroke-width="2"/></pattern></defs></svg>When it changed</li>
     </ul>
-    <h3 class="tu-h">The wording on the back, with the front she wore at the time</h3>
-    <div class="tu-cards" id="tunic-cards"></div>
     <h3 class="tu-h">The front: same two words, different lettering</h3>
+    <div class="chart" id="tunic-front-chart"></div>
     <p class="sub">The drawings are sketches of the letter shapes, size and placement in the photos, not tracings; the links go to the real thing. She wore out about a tunic a year and friends made the new ones, so letters varied from one tunic to the next. These groups are our reading of the photos. All the tunics are drawn navy here, though several in 1956–68 were light blue.</p>
     <div class="tu-cards" id="tunic-fronts"></div>
+    <h3 class="tu-h">The back: the wording followed her goals</h3>
+    <div class="chart" id="tunic-chart"></div>
+    <div class="tu-cards" id="tunic-cards"></div>
+    <div id="tunic-strip"></div>
     <details><summary>Every dated sighting, with sources</summary><div class="tu-scroll" id="tunic-table"></div></details>
     <details><summary>Dating FoPP's photos by the tunic</summary>
       <p class="sub" style="margin-top:8px">FoPP's two galleries, <a href="https://www.peacepilgrim.org/photos-of-peace-pilgrim" target="_blank" rel="noopener">Photos of Peace Pilgrim</a> and <a href="https://www.peacepilgrim.org/photos-her-pilgrimage/tavam4dfbgshpms4ggvyr9fdfqq3yc" target="_blank" rel="noopener">Photos – Her Pilgrimage</a>, and what the tunic says about when each photo was taken. "Agrees" means the tunic matches FoPP's caption. Photos where the tunic gives no clue (close-up portraits, distant shots) are left out.</p>
@@ -439,6 +449,6 @@
   }).catch(err => console.error(err));
 })();
 </script>
-<script src="tunic.js?v=20261215"></script>
+<script src="tunic.js?v=20261215b"></script>
 </body>
 </html>

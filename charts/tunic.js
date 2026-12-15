@@ -42,6 +42,8 @@
     '176': ['UPI Telephoto, San Jose Mercury-News', 'PPclip_1964Nov1-SanJoseCA-photo.pdf'],
     '177': ['Miami Herald', 'PPclip_1965Feb13_MiamiFL.pdf'],
     '028': ['Friends of Unity (Unity School)', 'PPclip_1950s_LeesSummitMO-photo-PINK.pdf'],
+    '178': ['Los Angeles Times', 'PPclip_1965Dec31_LosAngelesCA-Times-w-photo.pdf'],
+    '019': ['Guthrie paper', 'PPclip_1953-GuthrieOK-photo2.pdf'],
     '179': ['Santa Fe New Mexican', 'PPclip_1966-SantaFe-NM-New.pdf'],
     '180': ['Chicago Tribune', 'PPclip_1967May12_ChicagoIL-w-photo.pdf'],
     '181': ['Milwaukee Journal', 'PPclip_1967July21_MilwaukeeWI-w-photo.pdf'],
@@ -157,19 +159,19 @@
   const F = [
     { k: 1, short: 'Tall, sign-painted', yrs: 'January 1953', items: [
       `Tall, narrow, slanting letters, the two lines set well apart and large enough to fill the chest. This is the tunic she set out in: Los Angeles, Jan 4 and 5 (${clips('003', '005')}), and San Diego, Jan 16 (${clip('011')}).`,
-      `Gone by June 1953. That fits her own account: the first tunic was in ribbons by Tucson and a replacement was waiting in Dallas (${clip('055')}).`
+      `Gone by spring 1953. That fits her own account: the first tunic was in ribbons by Tucson and a replacement was waiting in Dallas (${clip('055')}).`
     ] },
-    { k: 2, short: 'Small, high on chest', yrs: 'June 1953 – 1957', items: [
-      `Small hand lettering set high on the chest, about a third of the width of the tunic. The size and spacing vary a little from one tunic to the next; in 1956 the letters are spread wide (${clips('111', '114')}).`,
-      `Photos from Topeka, Jun 1953 (${clip('040')}) to Windsor, Sep 1957 (${clip('115')}). Papers call the letters painted in 1953 and sewn from Nov 1953 (${clips('051', '060')}).`
+    { k: 2, short: 'Small, high on chest', yrs: 'spring 1953 – 1957', items: [
+      `Small hand lettering set high on the chest, about a third of the width of the tunic. The size and spacing vary a little from one tunic to the next; in 1956 the letters are usually spread wide (${clips('111', '114')}).`,
+      `Photos from Guthrie and Topeka, spring 1953 (${clips('019', '040')}) to Windsor, Sep 1957 (${clip('115')}). Papers call the letters painted in 1953 and sewn from Nov 1953 (${clips('051', '060')}).`
     ] },
-    { k: 3, short: 'Larger, rounded', yrs: '1959 – 1964', items: [
+    { k: 3, short: 'Larger, rounded', yrs: '1959 – 1966', items: [
       `Bigger, heavier letters with round curves, set lower on the chest: San Diego, Mar 1959 (${clip('128')}), Tyler, Dec 1960 (${clip('152')}), St. Paul, Jun 1961 (${clip('159')}). Arrives with the 25,000-mile tunics.`,
       `A Salem reporter remembered the 1959 letters as cut from a handmade stencil (${clip('199')}). The step from the style before is gradual, so this is the least sharp dividing line.`
     ] },
     { k: 4, short: 'Wide, squared', yrs: '1967 – 1968', items: [
       `The most distinctive lettering: low, very wide letters with squared-off corners. The back matches (Salina, Oct 1967, ${clip('182')}).`,
-      `Chicago, May 1967 (${clip('180')}) to Silver Spring, Oct 1968 (${clip('187')}). No clear front photo is known between Jun 1964 and May 1967, so it may have started earlier.`
+      `Chicago, May 1967 (${clip('180')}) to Silver Spring, Oct 1968 (${clip('187')}). The change came after Oct 1966, when a Santa Fe photo still shows the older lettering (${clip('179')}).`
     ] },
     { k: 5, short: 'Block, cut corners', yrs: '1969 – July 1981', items: [
       `Large varsity-style block letters with cut-off corners, sewn on. In FoPP's ${img('1505833416655-GP9VN3KVJGX2SK09NL7Q/PPphoto_1972_BuffaloLowRes.jpg', '1972 Buffalo photo')} you can see the stitching around each letter.`,
@@ -180,14 +182,13 @@
       `Thinner letters with rounded corners: San Rafael, Sep 1973 (${clip('203')}) and FoPP's ${img('1505833436647-ZP5COA9L5V8L1Y2EPQ1A/PPphoto_1973_flyerfrontsideLowRes.jpg', '1973 flyer photo')}. Two months earlier in Seattle she wore block letters (${clip('201')}), so this was probably a second tunic, not a change of style.`
     ] }
   ];
-  // which front styles go with each back wording
-  const FRONT_OF = { 1: [1, 2], 2: [2], 3: [2], 4: [3], 5: [4, 5], 6: [5] };
 
   const FS = [
     { k: 1, d: '1953-01-04', prec: 'day', kind: 'photo', src: '003', place: 'Los Angeles, CA', what: 'Tall letters filling the chest. Her note: "1st article ever printed about Peace Pilgrim."' },
     { k: 1, d: '1953-01-05', prec: 'day', kind: 'photo', src: '005', place: 'Los Angeles, CA', what: 'Full-length photo of the tunic she set out in.' },
     { k: 1, d: '1953-01-16', prec: 'day', kind: 'photo', src: '011', place: 'San Diego, CA', what: 'The front, reversed in a mirror: tall, narrow, slanting letters.' },
 
+    { k: 2, d: '1953-05-20', prec: 'month', kind: 'photo', src: '019', place: 'Guthrie, OK', what: 'Small letters on a short-sleeved shirt. Undated; a Saturday between early May and early June 1953.' },
     { k: 2, d: '1953-06-27', prec: 'day', kind: 'photo', src: '040', place: 'Topeka, KS', what: 'Small letters high on the chest of a short-sleeved shirt.' },
     { k: 2, d: '1953-11-30', prec: 'day', kind: 'photo', src: '059', place: 'Wilmington, DE', what: 'Small, narrow letters; the paper says they were sewn on a windbreaker.' },
     { k: 2, d: '1954-07-01', prec: 'year', kind: 'fopp', file: '1505833342377-XOC7F0CR1VAFKT4UHLGU/PPphoto_1954_North+Carolina_fasting_frontLowRes.jpg', place: 'North Carolina', caption: '1954 – North Carolina (while fasting)', what: 'Small letters on a light tunic.' },
@@ -208,6 +209,9 @@
     { k: 3, d: '1964-03-26', prec: 'day', kind: 'photo', src: '172', place: 'Charlotte, NC', what: 'Seen from above, walking.' },
     { k: 3, d: '1964-05-04', prec: 'day', kind: 'photo', src: '173', place: 'Newport News, VA', what: 'Her 12th tunic, light blue.' },
     { k: 3, d: '1964-06-17', prec: 'day', kind: 'photo', src: '174', place: 'New Brunswick, NJ', what: 'Clear front view; hand-cut, slightly uneven letters.' },
+    { k: 3, d: '1965-02-13', prec: 'day', kind: 'photo', src: '177', place: 'Palm Beach, FL', what: 'Front and back photos; heavy, rounded letters on both.' },
+    { k: 3, d: '1965-12-31', prec: 'day', kind: 'photo', src: '178', place: 'Los Angeles, CA', what: 'Partly hidden by her arm ("ACE / GRIM"), but the letters are the narrower, rounded kind, not the wide ones.' },
+    { k: 3, d: '1966-10-13', prec: 'day', kind: 'photo', src: '179', place: 'Santa Fe, NM', what: 'Small in the picture; heavy letters of ordinary width, not the wide ones.' },
 
     { k: 4, d: '1967-05-12', prec: 'day', kind: 'photo', src: '180', place: 'Chicago, IL', what: 'Wide, squared letters.' },
     { k: 4, d: '1968-03-28', prec: 'day', kind: 'photo', src: '183', place: 'Lafayette, IN', what: 'Wide, squared letters. The paper calls them "bold white letters".' },
@@ -272,7 +276,7 @@
   // FoPP photos dated (or checked) by the tunic. g: 1 or 2 (gallery). verdict: agrees | narrows | fix
   const P = [
     { g: 1, cap: '1953 (beside an old car)', file: '1505833310757-WPF5HKYGFRM0048ADHH4/PPphoto_1953_old+carLowRes.jpg', see: 'Front: small painted letters high on the chest', est: '1953', v: 'agrees', why: 'Small hand-painted letters match the first tunic (clippings call the 1953 letters painted, #051, #069).' },
-    { g: 2, cap: 'first tunic, full-length portrait (sepia)', file: '1505837321991-AIITOB1YFARPZE02N0C2/PPphotos_+first+tunic+full+length+portrait+SEPIALowRes.jpg', see: 'Front: small letters, high on the chest', est: 'mid-1953 or later', v: 'narrows', why: 'FoPP\'s file name says "first tunic", but the tunic she set out in had tall letters filling the chest (#003, #005, #011). Small letters first appear by June 1953 (#040), and the trees are in full leaf.' },
+    { g: 2, cap: 'first tunic, full-length portrait (sepia)', file: '1505837321991-AIITOB1YFARPZE02N0C2/PPphotos_+first+tunic+full+length+portrait+SEPIALowRes.jpg', see: 'Front: small letters, high on the chest', est: 'mid-1953 or later', v: 'narrows', why: 'FoPP\'s file name says "first tunic", but the tunic she set out in had tall letters filling the chest (#003, #005, #011). Small letters first appear in spring 1953 (#019, #040), and the trees are in full leaf.' },
     { g: 2, cap: 'with a garden globe (no date)', file: '1505838507020-ETGHWL73LDZYPHOZ87OM/PPphotos_PP+w+garden+globeLowRes.jpg', see: 'Back: WALKING COAST TO COAST FOR PEACE', est: '1953–54', v: 'narrows', why: 'The first wording, Jan 1953 to 1954.' },
     { g: 1, cap: '1954 – North Carolina', file: '1505833327599-T68QCG9XY8RWCVSE6H2B/PPphoto_1954_North+Carolina_early+tunicLowRes.jpg', see: 'Back: WALKING COAST TO COAST FOR PEACE', est: '1954', v: 'agrees', why: 'The first wording, worn until the Jan 1, 1955 change.' },
     { g: 1, cap: '1956 / Peace Pilgrim 1956 (studio)', file: '1595544292125-THOLK2QEIFCMQGFL5WNW/PeacePilgrim+1956.jpg', see: 'Back: WALKING 10,000 MILES FOR WORLD DISARMAMENT', est: '1955–56', v: 'agrees', why: 'Disarmament wording: first seen Jan 1, 1955 (#074), last Dec 23, 1956 (#114).' },
@@ -368,35 +372,35 @@
   const kindLabel = { photo: 'photo', text: 'text', fopp: 'FoPP photo' };
 
   // ---- chart ----
-  const ROW = 34, HEAD = 26, X0 = t('1952-10-01'), X1 = t('1982-01-01'), DEATH = t('1981-07-07');
-  function render() {
-    const el = document.getElementById('tunic-chart');
+  const ROW = 34, X0 = t('1952-10-01'), X1 = t('1982-01-01'), DEATH = t('1981-07-07');
+  const GROUPS = [
+    { id: 'tunic-front-chart', side: 'f', rows: F, data: FS, label: 'Timeline of the six lettering styles on the front of her tunic' },
+    { id: 'tunic-chart', side: 'b', rows: L, data: S, label: 'Timeline of the six wordings on the back of her tunic' }
+  ];
+  const render = () => GROUPS.forEach(draw);
+  function draw(g) {
+    const el = document.getElementById(g.id);
     if (!el) return;
     const W = Math.max(320, el.clientWidth), narrow = W < 600;
     const m = { t: 8, r: 14, b: 28, l: narrow ? 132 : 168 };
-    const GROUPS = [{ title: 'Back: the wording', side: 'b', rows: L, data: S }, { title: 'Front: the lettering of PEACE PILGRIM', side: 'f', rows: F, data: FS }];
-    const H = m.t + m.b + GROUPS.reduce((a, g) => a + HEAD + ROW * g.rows.length, 0);
+    const H = m.t + m.b + ROW * g.rows.length;
     const sx = v => m.l + (v - X0) / (X1 - X0) * (W - m.l - m.r);
-    let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Timeline of the six wordings on the back of her tunic and the six lettering styles on the front, 1953 to 1981, with ${S.length + FS.length} dated sightings.">`;
-    s += `<defs><pattern id="tu-hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="5" height="5" fill="#eef3fd"/><line x1="0" y1="0" x2="0" y2="5" stroke="#9db8ea" stroke-width="2"/></pattern></defs>`;
+    let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${g.label}, 1953 to 1981, with ${g.data.length} dated sightings.">`;
+    s += `<defs><pattern id="tu-hatch-${g.side}" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="5" height="5" fill="#eef3fd"/><line x1="0" y1="0" x2="0" y2="5" stroke="#9db8ea" stroke-width="2"/></pattern></defs>`;
     s += '<g class="grid">';
     for (let y = 1955; y <= 1980; y += 5) s += `<line x1="${sx(t(y + '-01-01'))}" x2="${sx(t(y + '-01-01'))}" y1="${m.t}" y2="${H - m.b}"/>`;
     s += '</g><g class="axis">';
     const step = narrow ? 10 : 5;
     for (let y = 1955; y <= 1980; y += step) s += `<text x="${sx(t(y + '-01-01'))}" y="${H - m.b + 18}" text-anchor="middle">${y}</text>`;
     s += `</g><line class="baseline" x1="${m.l}" x2="${W - m.r}" y1="${H - m.b}" y2="${H - m.b}"/>`;
-    let top0 = m.t;
-    GROUPS.forEach(g => {
-    s += `<text class="tu-group" x="0" y="${top0 + 17}">${esc(g.title)}</text><line class="tu-rule" x1="0" x2="${W - m.r}" y1="${top0 + HEAD - 2}" y2="${top0 + HEAD - 2}"/>`;
-    const base = top0 + HEAD;
-    top0 = base + ROW * g.rows.length;
+    const base = m.t;
     g.rows.forEach((lg, i) => {
       const cy = base + ROW * i + ROW / 2;
       const mine = g.data.filter(q => q.k === lg.k).sort((a, b) => t(a.d) - t(b.d));
       const prev = i && !(g.side === 'f' && lg.k === 6) ? g.data.filter(q => q.k === lg.k - 1).sort((a, b) => t(a.d) - t(b.d)).pop() : null;
       const a = t(mine[0].d), b = t(mine[mine.length - 1].d);
       s += `<text class="tu-row-label" x="${m.l - 10}" y="${cy + 4}" text-anchor="end">${esc(narrow ? lg.short.replace(' · ', ' ') : lg.short)}</text>`;
-      if (prev) s += `<rect x="${sx(t(prev.d))}" y="${cy - 7}" width="${Math.max(1, sx(a) - sx(t(prev.d)))}" height="14" fill="url(#tu-hatch)"/>`;
+      if (prev) s += `<rect x="${sx(t(prev.d))}" y="${cy - 7}" width="${Math.max(1, sx(a) - sx(t(prev.d)))}" height="14" fill="url(#tu-hatch-${g.side})"/>`;
       s += `<rect class="tu-bar" x="${sx(a)}" y="${cy - 7}" width="${Math.max(3, sx(b) - sx(a))}" height="14" rx="3"/>`;
       if (g.side === 'b' && lg.k === 6) s += `<line class="tu-assumed" x1="${sx(b)}" x2="${sx(DEATH)}" y1="${cy}" y2="${cy}"/><line x1="${sx(DEATH)}" x2="${sx(DEATH)}" y1="${cy - 7}" y2="${cy + 7}" stroke="var(--ink-3)" stroke-width="1"/>`;
       mine.forEach(q => {
@@ -410,7 +414,6 @@
         const idx = g.side + g.data.indexOf(q);
         s += `<circle class="hit" data-i="${idx}" cx="${x}" cy="${cy}" r="8" tabindex="0" role="button" aria-label="${esc(fmt(q) + ', ' + (q.place || '') + ': ' + lg.short)}"/>`;
       });
-    });
     });
     el.innerHTML = s + '</svg><div class="tip" role="status" aria-live="polite"></div>';
     const tip = el.querySelector('.tip');
@@ -429,7 +432,7 @@
   }
 
   // ---- cards ----
-  document.getElementById('tunic-cards').innerHTML = L.map(lg => `<div class="tu-card"><div class="tu-pics"><figure>${tunicSVG(lg.lines)}<figcaption>Back</figcaption></figure>${FRONT_OF[lg.k].map((f, i, a) => `<figure>${frontSVG(f)}<figcaption>Front${a.length > 1 ? (i ? ', then' : ', first') : ''}</figcaption></figure>`).join('')}</div><div><h3>${esc(lg.lines.join(' ').replace(/ for /, ' FOR '))}</h3><p class="yrs">${esc(EV[lg.k].yrs)}</p><ul>${EV[lg.k].items.map(x => `<li>${x}</li>`).join('')}</ul></div></div>`).join('');
+  document.getElementById('tunic-cards').innerHTML = L.map(lg => `<div class="tu-card"><div class="tu-pics"><figure>${tunicSVG(lg.lines)}</figure></div><div><h3>${esc(lg.lines.join(' ').replace(/ for /, ' FOR '))}</h3><p class="yrs">${esc(EV[lg.k].yrs)}</p><ul>${EV[lg.k].items.map(x => `<li>${x}</li>`).join('')}</ul></div></div>`).join('');
 
   document.getElementById('tunic-fronts').innerHTML = F.map(f => `<div class="tu-card"><div class="tu-pics"><figure>${frontSVG(f.k)}</figure></div><div><h3>${esc(f.short)}</h3><p class="yrs">${esc(f.yrs)}</p><ul>${f.items.map(x => `<li>${x}</li>`).join('')}</ul></div></div>`).join('');
 
@@ -438,6 +441,20 @@
   document.getElementById('tunic-table').innerHTML = `<table><thead><tr><th>Date</th><th>Place</th><th>Side</th><th>Wording or lettering</th><th>What the source shows</th><th>Source</th></tr></thead><tbody>${sorted.map(q => `<tr><td>${esc(fmt(q))}</td><td>${esc(q.place)}</td><td>${q.side}</td><td>${esc(q.lab)}</td><td>${esc(q.what)}</td><td>${q.kind === 'fopp' ? img(q.file, 'FoPP photo') + ` <span class="tu-tag">"${esc(q.caption)}"</span>` : `${esc(SRC[q.src][0])} ${clip(q.src)} <span class="tu-tag">${kindLabel[q.kind]}</span>`}</td></tr>`).join('')}</tbody></table>`;
   const VERDICT = { agrees: 'agrees', narrows: 'narrowed', fix: 'FoPP date doubtful' };
   document.getElementById('tunic-photos').innerHTML = `<table><thead><tr><th>FoPP photo</th><th>What the tunic shows</th><th>Date</th><th>Evidence</th></tr></thead><tbody>${P.map(p => `<tr><td>${img(p.file, esc(p.cap))}<br><a href="${p.g === 1 ? G1 : G2}" target="_blank" rel="noopener" style="font-size:12px">gallery ${p.g}</a></td><td>${esc(p.see)}</td><td><b>${esc(p.est)}</b><br><span class="tu-tag${p.v === 'fix' ? ' fix' : ''}">${VERDICT[p.v]}</span></td><td>${esc(p.why)}</td></tr>`).join('')}</tbody></table>`;
+
+  // ---- photo timeline: local preview only. The crops live in clippings/ (gitignored), so the public site never has them. ----
+  // To hide it, delete this block and <div id="tunic-strip"> in index.html.
+  const strip = document.getElementById('tunic-strip');
+  if (strip && ['localhost', '127.0.0.1'].includes(location.hostname)) {
+    const DIR = '../clippings/tunic-crops/';
+    fetch(DIR + 'manifest.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(list => {
+      if (!list) return;
+      const years = [...new Set(list.map(q => q.d.slice(0, 4)))].sort((a, b) => (a || '9').localeCompare(b || '9'));
+      const pic = q => { const name = q.k ? (q.side === 'F' ? F : L)[q.k - 1].short : '', side = q.side === 'F' ? 'Front' : 'Back';
+        return `<figure><a href="${esc(q.url)}" target="_blank" rel="noopener"><img loading="lazy" src="${DIR + q.f}" alt="${side} of the tunic, ${esc(q.date)}"></a><figcaption><b>${esc(q.date)}</b>${q.place ? '<br>' + esc(q.place) : ''}<br>${name ? esc(name) + ' · ' : ''}${esc(q.src)}</figcaption></figure>`; };
+      strip.innerHTML = `<h3 class="tu-h">Every photo of the tunic, front and back</h3><p class="sub">${list.length} photos in date order, cropped to the tunic, from the clippings and FoPP's galleries. Click one for the source. Mirror shots are flipped so they read the right way. <strong>Only visible in the local preview, not on the public site.</strong></p><div class="tu-strip"><div class="tu-yr tu-yh" aria-hidden="true"><span></span><span>Front</span><span>Back</span></div>${years.map(y => { const of = s => list.filter(q => q.d.slice(0, 4) === y && q.side === s).map(pic).join('') || '<span class="tu-none">no photo</span>'; return `<div class="tu-yr"><h4>${y || 'Undated'}</h4><div>${of('F')}</div><div>${of('B')}</div></div>`; }).join('')}</div>`;
+    }).catch(() => {});
+  }
 
   render();
   let raf; window.addEventListener('resize', () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(render); });

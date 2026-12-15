@@ -25,15 +25,16 @@ Read from the photos in December 2026. The groups are our reading; she wore out 
 | Style | Dated photos | What it looks like | Evidence |
 |---|---|---|---|
 | A. Tall, sign-painted | Jan 4 – 16, 1953 | tall, narrow, slanting letters filling the chest, lines far apart | 003, 005, 011; also Whittier (013) and El Centro (017) |
-| B. Small, high on chest | Jun 1953 – Sep 1957 | small hand lettering high on the chest; widely spaced in 1956 | 040, 059, 074, 111, 114, 116, 120, 115 |
-| C. Larger, rounded | Jan 1959 – Jun 1964 | bigger, heavier, round curves, lower on the chest; 1959 letters came from a handmade stencil (199) | 127, 128, 152, 153, 159, 170, 172, 173, 174 |
+| B. Small, high on chest | spring 1953 – Sep 1957 | small hand lettering high on the chest; widely spaced in 1956 | 019, 040, 059, 074, 111, 114, 116, 120, 115 |
+| C. Larger, rounded | Jan 1959 – Oct 1966 | bigger, heavier, round curves, lower on the chest; 1959 letters came from a handmade stencil (199) | 127, 128, 152, 153, 159, 170, 172, 173, 174, 177, 178, 179 |
 | D. Wide, squared | May 1967 – Oct 1968 | low, very wide letters with squared corners; the back matches (181, 182, 184) | 180, 183, 185, 186, 187; FoPP 1968 vigil |
 | E. Block, cut corners | Jan 1969 – Jul 1981 | large varsity-style block letters, sewn on | 189, 192, 199, 201, 207, 226, 256, 260, 266; FoPP 1969 Portland, 1972 Buffalo |
 | F. Rounded (1973) | Sep 1973 | thinner, rounded corners; probably a second tunic worn alongside E | 203; FoPP 1973 flyer |
 
 - **A to B** fits her own account: the first tunic was in ribbons by Tucson, and a replacement was waiting in Dallas (055). So FoPP's "first tunic" portrait, which has small letters, is probably not the tunic she set out in.
 - **B to C** is gradual and is the least sharp dividing line.
-- **C to D:** no clear front photo is known between Jun 1964 and May 1967.
+- **C to D:** the change came between Oct 13, 1966 (179, Santa Fe, small but not the wide letters) and May 12, 1967 (180). Palm Beach, Feb 1965 (177) and Los Angeles, Dec 1965 (178, partly hidden) still show C.
+- **One photo printed three times:** Whittier (013, Jan 1953), Oklahoma City (022, spring 1953) and Newton, KS (038, Jun 25, 1953) all print the same picture of the first tunic, coat over her arm. So 022 and 038 do not show that tunic still in use after January.
 - **FoPP's "1972 – Virginia" mirror photo** shows style D on both sides. Every dated photo of D is from 1967–68, and dated photos from 1969 on show E. The photo is probably from 1967–68, though she could have worn an old tunic in 1972. **OPEN:** worth asking FoPP.
 
 ---
@@ -205,6 +206,12 @@ Read from the photos in December 2026. The groups are our reading; she wore out 
 ## Related facts
 
 - **How many tunics:** at least 3 replacements by Nov 1953 (055); "the fifth" by Aug 1956 (108); six "uniforms" worn out by Jun 1957 (117); the 12th tunic by May 1964 (173). That is roughly one a year, with new ones copied from the original (180).
+- **Estimate (ours, not documented):** 20–30 tunics in 28 years. The low end allows for her walking less after 1964. By back wording, very roughly: coast to coast 3–4; Disarmament 2–3; 10,000 on foot 1–2; Walking 25,000 4–5; 25,000 … World Peace 5–8; 25,000 … Peace 5–8. The last count found in print is 1964.
+- **Do the front and back change together?** Photos of single tunics suggest yes: each new tunic brought its own lettering on both sides. What didn't line up is the *wording*, which changed only with her goals.
+  - Disarmament tunics come in at least three layouts. Thin letters with "10,000 MILES" on one line (074, Jan 1955). Widely spaced letters with "10,000 / MILES" on two lines (088, 089, 103, Nov 1955 – May 1956). Heavy letters, again with "10,000 MILES" on one line (107, 108, Jul – Aug 1956), with matching heavy fronts (105, 106).
+  - In Nov – Dec 1956 the widely spaced kind is back, front and back (112, 114). So she probably had more than one tunic in use at a time.
+  - The wide letters (181, 182, 184) and the block letters (189) also appear on both sides.
+- **Photo strip:** crops of every tunic photo are in `clippings/tunic-crops/` (not published). The Charts page shows them only in the local preview. Rebuild the list with `node clippings/tunic-crops/build-manifest.js`.
 - **Why the tunic:** it made people notice her and come over to talk. She later called it a selective device that screened out the scoffers (192, Pine Bluff, 1971).
 - **Pockets:** a band of pockets around the hem, "like a carpenter's apron". In them she carried a comb, a folding toothbrush, a pen, a map, her mail and copies of her message. Late in life the pockets also held the clippings she was collecting for Swarthmore.
 - **Where one survives:** the **Swarthmore College Peace Collection** holds one of her tunics and a pair of her sneakers (270–271, Hemet 1984).
