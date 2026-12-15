@@ -113,7 +113,11 @@ Added from recordings of other people's memories:
 
 - FoPP's "Dallas Churches Audio – 1980" transcript turned out to be the text of the 1979 Cal State LA class, so it is not evidence for Dallas in 1980.
 
-**Counts:** Known 206 → 200, Known place / approx. date 173 → 218, Probable 96 → 70 (488 events; 487 on the map).
+Added from the FBI documents ([notes](../notes/fbi-documents.md)):
+
+- **Beaumont, Texas, March 3, 1967** (E0490, source 317). A letter to J. Edgar Hoover says she will walk through. A plan, with the state inferred, so Probable.
+
+**Counts:** Known 206 → 200, Known place / approx. date 173 → 218, Probable 96 → 71 (489 events; 488 on the map).
 
 **Still open:** all twelve items from the first review are now settled (items 2 and 3 were applied after the 1970–81 reading; item 6, Medicine Hat, now has a window of May 29 – June 5, 1957, since the clipping's order can't be walked). One event, the 1952 Appalachian Trail hike (E0002), has no map point. The Spokane-to-Helena walk (E0212) is plotted at Spokane, its starting point.
 

@@ -1,7 +1,7 @@
 // Peace Pilgrim map, step 3: evidence-styled dots, grouped places, legend, time filters, event list, play.
 (function () {
   // bump VERSION (and the ?v= in index.html, and VERSION in timeline/ and charts/) when the files change, so browsers fetch the new copies
-  const VERSION = '20261214o';
+  const VERSION = '20261214p';
   const DATA_URL = '../peace-pilgrim-events.geojson?v=' + VERSION;
 
   const map = L.map('map', { zoomControl: false, worldCopyJump: true }).setView([39.5, -97], 4);
@@ -61,20 +61,23 @@
   //   clip  = the newspaper clippings page (every item there, magazines and newsletters included; sources 001-281)
   //   own   = the Pilgrimage Newsletters page (her newsletters, letters, notes, press release, 1953 brochure)
   //   media = audio, video and photos (FoPP's YouTube and SoundCloud) and FoPP's typed transcripts of talks
+  //   fbi   = the FBI documents on the About Peace Pilgrim page
   // colours checked for colour-blind separation (dataviz validator, all pairs pass)
   const KINDS = {
     clip: { color: '#1fa67a', label: 'Newspaper clippings page' },
     own: { color: '#a3162c', label: 'Pilgrimage Newsletters page: her newsletters, letters and notes' },
-    media: { color: '#c026d3', label: 'Audio, video and photos, and transcripts of her talks' }
+    media: { color: '#c026d3', label: 'Audio, video and photos, and transcripts of her talks' },
+    fbi: { color: '#b7791f', label: 'About Peace Pilgrim page: FBI documents' }
   };
-  const KIND_ORDER = ['clip', 'own', 'media'];
+  const KIND_ORDER = ['clip', 'own', 'media', 'fbi'];
   const kindOf = s => {
     const url = s.url || '', id = parseInt(s.id, 10);
+    if (/\/s\/FBI[_-]/i.test(url)) return 'fbi';
     if (/\/s\/PPclip_/i.test(url) || (!url && id <= 281)) return 'clip';
     if (/peacepilgrim\.org\/s\//i.test(url) && !/TRANSCRIPT/i.test(url)) return 'own';
     return 'media';
   };
-  const KIND_SHORT = { clip: 'clippings page', own: 'newsletters page', media: 'audio/video' };
+  const KIND_SHORT = { clip: 'clippings page', own: 'newsletters page', media: 'audio/video', fbi: 'FBI file' };
   const kindsOf = events => KIND_ORDER.filter(k => events.some(p => (p.sources || []).some(s => kindOf(s) === k)));
   // certainty -> shade: Known full colour, approximate date pastel, probable faded
   const LEVEL = { 3: { cls: 'lv-known', mix: 0 }, 2: { cls: 'lv-approx', mix: .5 }, 1: { cls: 'lv-probable', mix: .75 } };
@@ -467,7 +470,7 @@
   // filter by kind of source (only while dots are coloured by source)
   // an event stays if any of its sources is of a ticked kind
   const kindFilterEl = document.getElementById('kind-filter');
-  const kindOn = { clip: true, own: true, media: true };
+  const kindOn = { clip: true, own: true, media: true, fbi: true };
   function buildKindFilter() {
     kindFilterEl.insertAdjacentHTML('beforeend', KIND_ORDER.map(k => {
       const n = allEvents.filter(p => kindsOf([p]).includes(k)).length;
