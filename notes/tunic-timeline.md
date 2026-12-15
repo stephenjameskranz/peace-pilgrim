@@ -5,18 +5,36 @@ What the tunic looked like over the years, worked out from the dated newspaper c
 
 The same timeline, with every date linked to its evidence, is drawn on the Charts page (`charts/index.html#tunic`, data in `charts/tunic.js`). Photos from FoPP's second gallery ("Photos – Her Pilgrimage") are covered in their own section below.
 
-**Short version.** The front always read **PEACE PILGRIM**. The back changed five times, so if you can read the back you can usually date a photo to within a few years:
+**Short version.** The front always read **PEACE PILGRIM**, but its lettering changed (see "The front" below). The back changed its wording five times, so if you can read the back you can usually date a photo to within a few years:
 
 | # | Back of the tunic | Worn | Change happened between |
 |---|---|---|---|
 | 1 | WALKING COAST TO COAST FOR PEACE | Jan 1953 – end of 1954 | (first legend; planned Dec 1952) |
 | 2 | WALKING 10,000 MILES FOR WORLD DISARMAMENT | Jan 1955 – early 1957 | late 1954 and Jan 1, 1955 |
-| 3 | 10,000 MILES ON FOOT FOR WORLD PEACE | mid-1957 – 1958 | Dec 23, 1956 and Jun 30, 1957 |
+| 3 | 10,000 MILES ON FOOT FOR WORLD PEACE | mid-1957 – 1958 | Dec 23, 1956 and Jun 7, 1957 |
 | 4 | WALKING 25,000 MILES FOR WORLD PEACE | Dec 1958 – early 1965 | Sep 1957 and Dec 12, 1958 |
 | 5 | 25,000 MILES ON FOOT FOR WORLD PEACE | c. 1965 – 1973 | Feb 1965 and May 1967 |
-| 6 | 25,000 MILES ON FOOT FOR PEACE | 1973 – Jul 1981 | 1972 and Dec 1973 |
+| 6 | 25,000 MILES ON FOOT FOR PEACE | late 1973 – Jul 1981 | Jul 19 and Dec 15, 1973 |
 
 The legends follow her goals. The first pilgrimage was coast to coast. In 1955 the goal became 10,000 miles, first for disarmament and then for world peace. From late 1958 the goal was 25,000 miles. She reached 25,000 in Oct 1964 and dropped "Walking", because the miles were done but she kept going. In 1973 she dropped "World", which papers linked to her growing stress on inner peace (212).
+
+## The front: same words, different lettering
+
+Read from the photos in December 2026. The groups are our reading; she wore out about a tunic a year and friends made the new ones, so letters vary within a group too.
+
+| Style | Dated photos | What it looks like | Evidence |
+|---|---|---|---|
+| A. Tall, sign-painted | Jan 4 – 16, 1953 | tall, narrow, slanting letters filling the chest, lines far apart | 003, 005, 011; also Whittier (013) and El Centro (017) |
+| B. Small, high on chest | Jun 1953 – Sep 1957 | small hand lettering high on the chest; widely spaced in 1956 | 040, 059, 074, 111, 114, 116, 120, 115 |
+| C. Larger, rounded | Jan 1959 – Jun 1964 | bigger, heavier, round curves, lower on the chest; 1959 letters came from a handmade stencil (199) | 127, 128, 152, 153, 159, 170, 172, 173, 174 |
+| D. Wide, squared | May 1967 – Oct 1968 | low, very wide letters with squared corners; the back matches (181, 182, 184) | 180, 183, 185, 186, 187; FoPP 1968 vigil |
+| E. Block, cut corners | Jan 1969 – Jul 1981 | large varsity-style block letters, sewn on | 189, 192, 199, 201, 207, 226, 256, 260, 266; FoPP 1969 Portland, 1972 Buffalo |
+| F. Rounded (1973) | Sep 1973 | thinner, rounded corners; probably a second tunic worn alongside E | 203; FoPP 1973 flyer |
+
+- **A to B** fits her own account: the first tunic was in ribbons by Tucson, and a replacement was waiting in Dallas (055). So FoPP's "first tunic" portrait, which has small letters, is probably not the tunic she set out in.
+- **B to C** is gradual and is the least sharp dividing line.
+- **C to D:** no clear front photo is known between Jun 1964 and May 1967.
+- **FoPP's "1972 – Virginia" mirror photo** shows style D on both sides. Every dated photo of D is from 1967–68, and dated photos from 1969 on show E. The photo is probably from 1967–68, though she could have worn an old tunic in 1972. **OPEN:** worth asking FoPP.
 
 ---
 
@@ -47,8 +65,8 @@ The legends follow her goals. The first pilgrimage was coast to coast. In 1955 t
 ## 3. "10,000 MILES ON FOOT FOR WORLD PEACE" (mid-1957 – 1958)
 
 - **Front:** PEACE PILGRIM. **Back:** 10,000 MILES ON FOOT FOR WORLD PEACE, with "FOR" smaller.
-- **First seen:** Jun 30, 1957, Winnipeg (202). That paper prints it spelled out, "TEN THOUSAND", as her mileage passed 10,000. Then Windsor, ON, Sep 26, 1957 (115), which also notes pockets all round the bottom.
-- **Change window:** after Dec 23, 1956 (still "Disarmament") and by Jun 30, 1957. That fits her switch from a disarmament message to a broader peace message in 1957.
+- **First seen:** Jun 7, 1957, Calgary (117): a back view on the front page, and the caption quotes it. Then Jun 30, Winnipeg (202). That paper prints it spelled out, "TEN THOUSAND", as her mileage passed 10,000. Then Windsor, ON, Sep 26, 1957 (115), which also notes pockets all round the bottom.
+- **Change window:** after Dec 23, 1956 (still "Disarmament") and by Jun 7, 1957. That fits her switch from a disarmament message to a broader peace message in 1957.
 - **Make:** hand-painted letters on a dark navy tunic, worn over a long-sleeved navy shirt.
 - **Key photo:** FoPP **"1950s"**, the colour photo of her talking to a driver beside a pale-green early-1950s convertible ([image](https://images.squarespace-cdn.com/content/v1/57fd0b4a59cc68f193ae8ee9/1505838505686-T2Z5CQY7VJ5W2EAZH8AF/PPphotos_PP+talking+to+driver+old+carLowRes.jpg)). The back legend dates it to **1957 or 1958**. The full foliage points to summer, so it could be the Canada walk (summer 1957) or the New England 1,000-mile walk (summer 1958).
 
@@ -74,7 +92,7 @@ The legends follow her goals. The first pilgrimage was coast to coast. In 1955 t
 - **First seen:**
   - Undated: the Unity School newsletter (028), which says she had finished the miles but kept walking.
   - First dated in text: Chicago, May 1967 (180). First dated in a photo: Milwaukee, Jul 1967 (181).
-  - Later: Fort Wayne, Apr 1968 (184); Los Angeles, Jan 1969 (189); remembered as still in place at Stillwater in Dec 1970 (212).
+  - Later: Fort Wayne, Apr 1968 (184); Los Angeles, Jan 1969 (189); remembered as still in place at Stillwater in Dec 1970 (212); Salem, Jun 18, 1973 (199). **Last seen:** Seattle, Jul 19, 1973 (201), quoted in full with "World".
 - **Change window:** after Feb 1965 (still "Walking…", 177) and by May 1967. It came after she reached 25,000 in Oct 1964 and stopped counting.
 - **Make:**
   - Hip-length, with white "football-uniform" block letters (187, Oct 1968). By about 1973 the letters were **factory-made** (131).
@@ -82,7 +100,7 @@ The legends follow her goals. The first pilgrimage was coast to coast. In 1955 t
   - By Oct 1968 her tunic had large holes around the edge (187).
 - **Papers shorten it** to "25,000 Miles for Peace" (179, 181) while the photos still show "World". Again, trust the photo.
 - **Key photos:**
-  - FoPP **"1972 – Virginia"** / **"Peace Pilgrim Mirror Image"** ([image](https://images.squarespace-cdn.com/content/v1/57fd0b4a59cc68f193ae8ee9/1595545248649-RN8KAF5TRVH9ZUEX2ETD/LR_PeacePilgrim1972_VA_25kmirror.jpg)). Back to the camera, front in the mirror, and it clearly still says **WORLD PEACE**. This is the latest firmly dated "World" photo.
+  - FoPP **"1972 – Virginia"** / **"Peace Pilgrim Mirror Image"** ([image](https://images.squarespace-cdn.com/content/v1/57fd0b4a59cc68f193ae8ee9/1595545248649-RN8KAF5TRVH9ZUEX2ETD/LR_PeacePilgrim1972_VA_25kmirror.jpg)). Back to the camera, front in the mirror, and it clearly still says **WORLD PEACE**. The wide lettering suggests 1967–68 rather than 1972 (see "The front" above).
   - FoPP **"1968 – Virginia"** candlelight vigil ([image](https://images.squarespace-cdn.com/content/v1/57fd0b4a59cc68f193ae8ee9/1595544088269-CF0WOJIZHYSVK3PVT4U0/LR_PeacePilgrim1968_VA_candlewalk.jpg)). Only the front shows, in neat block letters. **The hem looks visibly ragged**, which matches the Oct 1968 report of holes around the edge.
   - FoPP **"1969 – Portland, OR"** ([image](https://images.squarespace-cdn.com/content/v1/57fd0b4a59cc68f193ae8ee9/1505833409708-BOBVD3TPUHOVAUVGH89P/PPphoto_1969_PortlandLowRes.jpg)). Large, clean, sans-serif block letters over a dark collared shirt, and white hair.
 
@@ -90,9 +108,9 @@ The legends follow her goals. The first pilgrimage was coast to coast. In 1955 t
 
 - **Front:** PEACE PILGRIM, "sewed" on (205). **Back:** 25,000 MILES ON FOOT FOR PEACE. "World" is gone.
 - **First seen:** Pasadena, Dec 1973 (205, a staff photo of the back). Then Tempe, Apr 1974 (210); Enid and Stillwater, Mar 1975 (211–213, Stillwater noting that "world" had been dropped since 1970); O'Neill, NE, Jun 1975 (216, front and back photos); Austin, Jan 1976 (218); El Cerrito, 1978 (244). It was still worn in Jul 1981.
-- **Change window:** after the 1972 Virginia photo and by Dec 1973.
-  - The Salem follow-up (131), hand-dated 6-28-7[3?], still describes "World". If that date is right, the change was in the second half of 1973.
-  - Grass Valley, May 1973 (197), says "25,000 miles for peace", but that may be the same kind of shortening as in section 5.
+- **Change window:** between Jul 19, 1973 (Seattle, 201, still "World") and Dec 15, 1973 (205).
+  - The Salem follow-up (131) is the same article as 199, whose printed date is Monday, June 18, 1973. It still describes "World".
+  - Grass Valley, May 1973 (197), says "25,000 miles for peace", but that must be the same kind of shortening as in section 5, since Salem and Seattle quote "World" later.
 - **Make:**
   - Hand-cut, hand-stitched letters (225, Jun 1976), sometimes described as thick felt (243).
   - Sometimes called a navy smock (236) or a vest (197).
@@ -111,7 +129,9 @@ The legends follow her goals. The first pilgrimage was coast to coast. In 1955 t
    - "WALKING 25,000" → 1959–64 (Dec 1958 to early 1965).
    - "25,000 … ON FOOT FOR WORLD PEACE" → c. 1965–73.
    - "25,000 … ON FOOT FOR PEACE" → 1973–81.
-2. **Front only?** The front never changed its words, but the lettering style did. These are weaker clues that point a direction:
+2. **Front only?** The front never changed its words, but the lettering style did (table above). These are weaker clues that point a direction:
+   - **Tall letters filling the chest** → Jan 1953.
+   - **Wide, squared letters** → 1967–68.
    - **Small hand-painted letters**, sometimes set high on the chest, irregular → 1953–58.
    - **Stencil-cut letters with bridges** (gaps inside the letters) → about 1959 – early 1960s (131 says the 1959 lettering was stencilled; 177 says "stenciled" in 1965).
    - **Neat block letters, factory-made or felt**, larger and evenly spaced → late 1960s onward.
@@ -136,7 +156,7 @@ The legends follow her goals. The first pilgrimage was coast to coast. In 1955 t
 | With young friend (wagon) | side, front letters and part of the back; short sleeves; dark hair | 1950s, summer | hair, sleeves; back not readable |
 | 1968 – Virginia (two copies) | front, block letters, ragged hem | 1968 | FoPP date; agrees with 187 |
 | 1969 – Portland, OR | front, large clean block letters | 1969 | FoPP date |
-| 1972 – Virginia / Mirror Image | back: 25,000 MILES ON FOOT FOR WORLD PEACE; front in the mirror | 1972 | legend 5; latest "World" photo |
+| 1972 – Virginia / Mirror Image | back: 25,000 MILES ON FOOT FOR WORLD PEACE; front in the mirror | 1972 | legend 5; but the wide lettering points to 1967–68 |
 | Stillwater, OK (tying shoe on a car) | front, block letters, white hair | Dec 1970 or Mar 1975 | her two Stillwater visits (212–213) |
 | On the road / Peace Pilgrim on the Road | front, white hair, walking on a rural road | 1970s | hair, letter style |
 | 1970s (with girl) | front, block letters | 1970s | FoPP date |
@@ -155,7 +175,7 @@ The legends follow her goals. The first pilgrimage was coast to coast. In 1955 t
 | FoPP caption | What's visible | Our estimate | Basis |
 |---|---|---|---|
 | (no caption) with a garden globe | back: WALKING COAST TO COAST FOR PEACE | 1953–54 | legend 1 |
-| first tunic, full-length portrait (sepia) | front, small painted letters | 1952–53 | FoPP's file name; letter style |
+| first tunic, full-length portrait (sepia) | front, small letters | mid-1953 or later | the tunic she set out in had tall letters (003, 005, 011) |
 | 1954 – North Carolina (while fasting) | front, painted letters | 1954 | FoPP date; agrees with style |
 | 1956 (walking, back view) | back: WALKING 10,000 MILES FOR WORLD DISARMAMENT | 1955–56 | legend 2; agrees |
 | 1956 (walking, front) | front, painted letters | 1955–56 | FoPP date |
@@ -165,7 +185,8 @@ The legends follow her goals. The first pilgrimage was coast to coast. In 1955 t
 | 1957 – Oregon (street, colour) | back: 10,000 MILES ON FOOT FOR WORLD PEACE | 1957–58 | legend 3; agrees |
 | **1960s** (pulling a wagon) | front, small painted letters, short sleeves, dark hair | **probably 1955–58** | FoPP's own file name ends "_10K"; same boy and wagon as "With young friend"; 1950s letter style and hair. Front only, so weaker. |
 | 1950s (with an elderly couple) | front, short sleeves | 1955–58 | FoPP's file name ends "10k" |
-| PP with map, sitting; PP talking | front, stencil-style block letters, grey hair | 1960s? | letter style only |
+| PP with map, sitting | front, large round letters low on a light tunic | 1959–64, perhaps 1961 | matches St. Paul, Jun 1961 (159) |
+| PP talking | front, block letters with cut corners, white hair | 1969–81 | letter style E |
 | 1972 – Buffalo, NY; 1972 – Indiana | front, block letters | 1972 | FoPP date |
 | **1973** (flyer, back side) | back: 25,000 MILES ON FOOT FOR PEACE | 1973 | legend 6; "World" gone, so late 1973 if FoPP's year is right (compare 205, Dec 1973) |
 | 1973 (flyer, front side) | front | 1973 | FoPP date |
