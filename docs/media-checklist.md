@@ -3,9 +3,9 @@
 Everything linked from peacepilgrim.org (63 pages checked, Dec 13 2026), plus the full Friends of Peace Pilgrim
 SoundCloud account and YouTube channel. Tick a box (`[x]`) when you have listened or watched.
 Columns: **T** = transcribed by Claude ([x] done, ⏳ in progress, 🕒 queued), **L** = listened/watched (you).
-Transcripts are private: they live in `transcripts/` on this computer only (not on GitHub), so the transcript links work only locally.
+Transcripts are in `transcripts/`; the raw ones are uncorrected machine output.
 
-**Status, Dec 14 2026:** All 44 items are machine-transcribed (private, in `transcripts/raw/`). Cleaned transcripts (private, in `transcripts/`) exist for the last interview, Salt Lake City 1955, the Campbell House tape (San Jacinto 1959), WSRE-TV Pensacola 1978, the Cal State LA talk and class (1979), Dallas (1980–81) and the Rockford interview (1981). What each recording adds to the map, and which recordings duplicate each other, is in [notes/recordings.md](../notes/recordings.md). FoPP's transcripts of the 1973 New Port Richey talks and the 1979 Whittier conversation each added a map point; its "Dallas Churches 1980" PDF is really the 1979 Cal State LA class. Of the talks by others, only the 2021 Barnegat Quaker talk added map points (a listener hosted her near Newark, Delaware, twice in the 1960s).
+**Status, Dec 14 2026:** All 44 items are machine-transcribed (in `transcripts/raw/`). Cleaned transcripts (in `transcripts/`) exist for the last interview, Salt Lake City 1955, the Campbell House tape (San Jacinto 1959), WSRE-TV Pensacola 1978, the Cal State LA talk and class (1979), Dallas (1980–81) and the Rockford interview (1981). What each recording adds to the map, and which recordings duplicate each other, is in [notes/recordings.md](../notes/recordings.md). FoPP's transcripts of the 1973 New Port Richey talks and the 1979 Whittier conversation each added a map point; its "Dallas Churches 1980" PDF is really the 1979 Cal State LA class. Of the talks by others, only the 2021 Barnegat Quaker talk added map points (a listener hosted her near Newark, Delaware, twice in the 1960s).
 
 Lengths are as the host reports them; "?" means not yet measured.
 

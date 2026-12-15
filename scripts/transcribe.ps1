@@ -1,5 +1,5 @@
 # Transcribe one recording: fetch audio with yt-dlp, convert to 16 kHz mono WAV with ffmpeg,
-# then run whisper.cpp. Raw output goes to transcripts\raw\<slug>.txt / .srt (private, gitignored).
+# then run whisper.cpp. Raw output goes to transcripts\raw\<slug>.txt / .srt.
 #   .\scripts\transcribe.ps1 -Url <page url> -Slug <short-name> [-Model small.en]
 param(
   [Parameter(Mandatory)] [string]$Url,

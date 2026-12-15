@@ -1,6 +1,6 @@
 ﻿# Clipping notes, 1954–1956
 
-Close-reading notes in our own words; verbatim text is in `transcripts/1954-1956.md` (private, gitignored). Status figures go to `data/status_obs.csv`. Source ids match `peace-pilgrim-sources.csv`.
+Close-reading notes in our own words; verbatim text is in `transcripts/1954-1956.md`. Status figures go to `data/status_obs.csv`. Source ids match `peace-pilgrim-sources.csv`.
 
 ---
 

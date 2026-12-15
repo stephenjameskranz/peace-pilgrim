@@ -1,6 +1,6 @@
 ﻿# Clipping notes, 1970–1981
 
-Close-reading notes in our own words; verbatim text in `transcripts/1970-1981.md` (private, gitignored). Status figures go to `data/status_obs.csv`. After 1964 she no longer counted miles, so status here means clothing, possessions, health, routine, travel and plans.
+Close-reading notes in our own words; verbatim text in `transcripts/1970-1981.md`. Status figures go to `data/status_obs.csv`. After 1964 she no longer counted miles, so status here means clothing, possessions, health, routine, travel and plans.
 
 ---
 

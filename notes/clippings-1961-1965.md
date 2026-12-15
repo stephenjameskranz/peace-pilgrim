@@ -1,6 +1,6 @@
 ﻿# Clipping notes, 1961–1965
 
-Close-reading notes in our own words; verbatim text is in `transcripts/1961-1965.md` (private, gitignored). Status figures go to `data/status_obs.csv`.
+Close-reading notes in our own words; verbatim text is in `transcripts/1961-1965.md`. Status figures go to `data/status_obs.csv`.
 
 ---
 

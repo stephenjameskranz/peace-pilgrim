@@ -2,7 +2,7 @@
 
 These are close-reading notes in our own words, not transcripts. Each entry records everything usable from the clipping: facts, figures, people, places, what she said (paraphrased), how the paper framed her, and anything to cross-check. Status figures (miles, shoes, money, age and so on) also go into `data/status_obs.csv`, one row per figure.
 
-Verbatim transcripts are kept in `transcripts/` (private, not in git, because the articles are copyrighted). Source ids match `peace-pilgrim-sources.csv`. Where several index entries point to the same scan, the notes appear once and the other ids refer to them.
+Verbatim transcripts are kept in `transcripts/`. Source ids match `peace-pilgrim-sources.csv`. Where several index entries point to the same scan, the notes appear once and the other ids refer to them.
 
 ---
 

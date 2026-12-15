@@ -1,6 +1,6 @@
 # Recordings of her voice: what each one is, and what it adds
 
-*Notes from the machine transcripts made in December 2026. The transcripts themselves are private (`transcripts/raw/`, not on GitHub). These notes are in our own words, with only short quotes. The listening checklist is `docs/media-checklist.md`.*
+*Notes from the machine transcripts made in December 2026. The transcripts themselves are in `transcripts/` (cleaned) and `transcripts/raw/` (machine output). These notes are in our own words, with only short quotes. The listening checklist is `docs/media-checklist.md`.*
 
 Machine transcripts mishear names. Where a name matters (Rockford, Forest Lane), it was checked against the rest of the recording.
 

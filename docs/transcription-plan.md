@@ -24,7 +24,7 @@ Claude cannot hear audio. Transcription has to be done by a speech-to-text progr
    - yt-dlp fetches SoundCloud tracks and YouTube audio, and ffmpeg converts them.
    - Before transcribing a YouTube video, check whether it already has captions, and use them when it does.
 3. **Claude's part:** fix names and places (Cologne NJ, Mildred Norman, towns she visited) and add paragraphs, speaker labels and rough timestamps. Then add a short header to each transcript: source, date, place, length and link.
-4. **Storage:** transcripts go in the private `transcripts/` folder (gitignored), never published. Each transcript is one Markdown file.
+4. **Storage:** transcripts go in the `transcripts/` folder, which is public on GitHub since December 14, 2026. Each transcript is one Markdown file.
 
 ### Needs your OK before starting
 

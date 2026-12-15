@@ -2,7 +2,8 @@
 clippings/
 # Office lock files
 ~$*
-transcripts/
+# Transcripts are public; only the transcription logs (local file paths) are left out
+transcripts/raw/*.log
 # Transcription tools and downloaded audio (large, local only)
 tools/
 audio/

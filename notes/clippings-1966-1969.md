@@ -1,6 +1,6 @@
 ﻿# Clipping notes, 1966–1969
 
-Close-reading notes in our own words; verbatim text is in `transcripts/1966-1969.md` (private, gitignored). Status figures go to `data/status_obs.csv`.
+Close-reading notes in our own words; verbatim text is in `transcripts/1966-1969.md`. Status figures go to `data/status_obs.csv`.
 
 Context: after reaching 25,000 counted miles at Washington on Oct 28, 1964, **she stopped counting**. From here on, the "status" figures are about clothing, possessions, health, habits and plans, not mileage.
 

@@ -1,6 +1,6 @@
 ﻿# Clipping notes: undated entries and after 1981
 
-Close-reading notes in our own words; verbatim text in `transcripts/undated-and-later.md` (private, gitignored).
+Close-reading notes in our own words; verbatim text in `transcripts/undated-and-later.md`.
 
 ---
 
