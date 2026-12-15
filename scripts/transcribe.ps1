@@ -8,8 +8,10 @@ param(
   [string]$Prompt = 'Peace Pilgrim. Mildred Norman. Cologne, New Jersey. Friends of Peace Pilgrim. Steps toward inner peace.'
 )
 $root  = Split-Path $PSScriptRoot -Parent
-$tools = "$root\tools"
-$audio = "$root\audio"; $raw = "$root\transcripts\raw"
+# audio and tools are large, so they live outside Documents (which Google Drive backs up)
+$media = "$env:USERPROFILE\Peace Pilgrim Media"
+$tools = "$media\tools"
+$audio = "$media\audio"; $raw = "$root\transcripts\raw"
 New-Item -ItemType Directory -Force $audio, $raw | Out-Null
 $ytdlp   = "$tools\yt-dlp.exe"
 $ffmpeg  = (Get-ChildItem "$tools\ffmpeg" -Recurse -Filter ffmpeg.exe | Select-Object -First 1).FullName
