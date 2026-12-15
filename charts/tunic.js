@@ -442,17 +442,18 @@
   const VERDICT = { agrees: 'agrees', narrows: 'narrowed', fix: 'FoPP date doubtful' };
   document.getElementById('tunic-photos').innerHTML = `<table><thead><tr><th>FoPP photo</th><th>What the tunic shows</th><th>Date</th><th>Evidence</th></tr></thead><tbody>${P.map(p => `<tr><td>${img(p.file, esc(p.cap))}<br><a href="${p.g === 1 ? G1 : G2}" target="_blank" rel="noopener" style="font-size:12px">gallery ${p.g}</a></td><td>${esc(p.see)}</td><td><b>${esc(p.est)}</b><br><span class="tu-tag${p.v === 'fix' ? ' fix' : ''}">${VERDICT[p.v]}</span></td><td>${esc(p.why)}</td></tr>`).join('')}</tbody></table>`;
 
-  // ---- photo timeline: local preview only. The crops live in clippings/ (gitignored), so the public site never has them. ----
-  // To hide it, delete this block and <div id="tunic-strip"> in index.html.
+  // ---- photo timeline (crops and manifest in charts/tunic-photos/) ----
+  // Set to false to hide it.
+  const SHOW_PHOTOS = true;
   const strip = document.getElementById('tunic-strip');
-  if (strip && ['localhost', '127.0.0.1'].includes(location.hostname)) {
-    const DIR = '../clippings/tunic-crops/';
+  if (strip && SHOW_PHOTOS) {
+    const DIR = 'tunic-photos/';
     fetch(DIR + 'manifest.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(list => {
       if (!list) return;
       const years = [...new Set(list.map(q => q.d.slice(0, 4)))].sort((a, b) => (a || '9').localeCompare(b || '9'));
       const pic = q => { const name = q.k ? (q.side === 'F' ? F : L)[q.k - 1].short : '', side = q.side === 'F' ? 'Front' : 'Back';
         return `<figure><a href="${esc(q.url)}" target="_blank" rel="noopener"><img loading="lazy" src="${DIR + q.f}" alt="${side} of the tunic, ${esc(q.date)}"></a><figcaption><b>${esc(q.date)}</b>${q.place ? '<br>' + esc(q.place) : ''}<br>${name ? esc(name) + ' · ' : ''}${esc(q.src)}</figcaption></figure>`; };
-      strip.innerHTML = `<h3 class="tu-h">Every photo of the tunic, front and back</h3><p class="sub">${list.length} photos in date order, cropped to the tunic, from the clippings and FoPP's galleries. Click one for the source. Mirror shots are flipped so they read the right way. <strong>Only visible in the local preview, not on the public site.</strong></p><div class="tu-strip"><div class="tu-yr tu-yh" aria-hidden="true"><span></span><span>Front</span><span>Back</span></div>${years.map(y => { const of = s => list.filter(q => q.d.slice(0, 4) === y && q.side === s).map(pic).join('') || '<span class="tu-none">no photo</span>'; return `<div class="tu-yr"><h4>${y || 'Undated'}</h4><div>${of('F')}</div><div>${of('B')}</div></div>`; }).join('')}</div>`;
+      strip.innerHTML = `<h3 class="tu-h">Every photo of the tunic, front and back</h3><p class="sub">${list.length} photos in date order, cropped to the tunic, from the clippings and FoPP's galleries. Click one for the source. Mirror shots are flipped so they read the right way. The photos belong to the newspapers and photographers who took them, and to Friends of Peace Pilgrim.</p><div class="tu-strip"><div class="tu-yr tu-yh" aria-hidden="true"><span></span><span>Front</span><span>Back</span></div>${years.map(y => { const of = s => list.filter(q => q.d.slice(0, 4) === y && q.side === s).map(pic).join('') || '<span class="tu-none">no photo</span>'; return `<div class="tu-yr"><h4>${y || 'Undated'}</h4><div>${of('F')}</div><div>${of('B')}</div></div>`; }).join('')}</div>`;
     }).catch(() => {});
   }
 

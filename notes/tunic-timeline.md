@@ -211,7 +211,7 @@ Read from the photos in December 2026. The groups are our reading; she wore out 
   - Disarmament tunics come in at least three layouts. Thin letters with "10,000 MILES" on one line (074, Jan 1955). Widely spaced letters with "10,000 / MILES" on two lines (088, 089, 103, Nov 1955 – May 1956). Heavy letters, again with "10,000 MILES" on one line (107, 108, Jul – Aug 1956), with matching heavy fronts (105, 106).
   - In Nov – Dec 1956 the widely spaced kind is back, front and back (112, 114). So she probably had more than one tunic in use at a time.
   - The wide letters (181, 182, 184) and the block letters (189) also appear on both sides.
-- **Photo strip:** crops of every tunic photo are in `clippings/tunic-crops/` (not published). The Charts page shows them only in the local preview. Rebuild the list with `node clippings/tunic-crops/build-manifest.js`.
+- **Photo strip:** crops of every tunic photo are in `charts/tunic-photos/` and shown on the Charts page (published December 2026). To hide the strip, set `SHOW_PHOTOS` to `false` in `charts/tunic.js`. Rebuild the list with `node scripts/build-tunic-photos.js`.
 - **Why the tunic:** it made people notice her and come over to talk. She later called it a selective device that screened out the scoffers (192, Pine Bluff, 1971).
 - **Pockets:** a band of pockets around the hem, "like a carpenter's apron". In them she carried a comb, a folding toothbrush, a pen, a map, her mail and copies of her message. Late in life the pockets also held the clippings she was collecting for Swarthmore.
 - **Where one survives:** the **Swarthmore College Peace Collection** holds one of her tunics and a pair of her sneakers (270–271, Hemet 1984).

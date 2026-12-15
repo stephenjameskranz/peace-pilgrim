@@ -92,4 +92,4 @@ The clippings are being re-read year by year for her status over time (miles, sh
 
 ## Copyright
 
-The clippings are copyrighted newspaper articles. The scans stay out of this repository, and the data here records facts and short descriptions, not article text.
+The clippings are copyrighted newspaper articles. The full scans stay out of this repository. The exception is `charts/tunic-photos/`: small crops of her tunic from clipping photos and Friends of Peace Pilgrim photos, each linked to its source; rights stay with their owners. The data here records facts and short descriptions, not article text.
